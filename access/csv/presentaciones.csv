@@ -1,0 +1,291 @@
+id_presentacion,id_producto,producto_qqp,presentacion,tamano,unidad
+1,1,Aceite,Botella 1 Lt. Canola,1.0,L
+2,1,Aceite,Botella 1 Lt. Vegetal,1.0,L
+3,1,Aceite,Botella 500 Ml. Vegetal,0.5,L
+4,1,Aceite,Botella 750 Ml. Canola,0.75,L
+5,1,Aceite,Botella 765 Ml. Maíz,0.765,L
+6,1,Aceite,Botella 800 Ml. Vegetal,0.8,L
+7,1,Aceite,Botella 825 Ml. Cártamo,0.825,L
+8,1,Aceite,Botella 840 Ml. Canola,0.84,L
+9,1,Aceite,Botella 840 Ml. Soya,0.84,L
+10,1,Aceite,Botella 845 Ml. Canola,0.845,L
+11,1,Aceite,Botella 850 Ml. Soya,0.85,L
+12,1,Aceite,Botella 850 Ml. Vegetal,0.85,L
+13,1,Aceite,Botella 850 Ml. Vegetal. Sabor Mantequilla,0.85,L
+14,1,Aceite,Botella 900 Ml. Maíz,0.9,L
+15,1,Aceite,Botella 900 Ml. Vegetal,0.9,L
+16,1,Aceite,Botella 946 Ml. Canola,0.946,L
+17,1,Aceite,Botella 946 Ml. Soya,0.946,L
+18,1,Aceite,Botella 946 Ml. Vegetal,0.946,L
+19,2,Arroz,1 Kg. Granel. Chico Quebrado,1.0,kg
+20,2,Arroz,1 Kg. Granel. Grande Entero,1.0,kg
+21,2,Arroz,1 Kg. Granel. Super Extra. Grano Largo,1.0,kg
+22,2,Arroz,Bolsa 1 Kg.,1.0,kg
+23,2,Arroz,Bolsa 1 Kg. Super Extra,1.0,kg
+24,2,Arroz,Bolsa 1 Kg. Super Extra. Grano Largo,1.0,kg
+25,2,Arroz,Bolsa 1 Kg. Super Extra. Integral,1.0,kg
+26,2,Arroz,Bolsa 1 Kg. al 5%,1.0,kg
+27,2,Arroz,Bolsa 750 Gr. Integral,0.75,kg
+28,2,Arroz,Bolsa 900 Gr.,0.9,kg
+29,2,Arroz,Bolsa 900 Gr. Extra,0.9,kg
+30,2,Arroz,Bolsa 900 Gr. Extra. Grano Largo,0.9,kg
+31,2,Arroz,Bolsa 900 Gr. Grano Extra Largo,0.9,kg
+32,2,Arroz,Bolsa 900 Gr. Super Extra,0.9,kg
+33,2,Arroz,Bolsa 900 Gr. Super Extra. Grano Grueso,0.9,kg
+34,2,Arroz,Bolsa 900 Gr. Super Extra. Grano Largo,0.9,kg
+35,2,Arroz,Bolsa 900 Gr. Super Extra. Verde,0.9,kg
+36,2,Arroz,Bolsa 907 Gr. Extra,0.907,kg
+37,2,Arroz,Bolsa 907 Gr. Extra. Grano Largo,0.907,kg
+38,2,Arroz,Bolsa 907 Gr. Super Extra,0.907,kg
+39,2,Arroz,Bolsa 907 Gr. Super Extra. Grano Grueso,0.907,kg
+40,2,Arroz,Caja 750 Gr. Super Extra,0.75,kg
+41,3,Atún,Bolsa 110 Gr. Ensalada,110.0,g
+42,3,Atún,Bolsa 74 Gr. Aleta Amarilla en Trozos en Agua,74.0,g
+43,3,Atún,Bolsa 78 Gr. Aleta Amarilla en Trozos en Aceite con Agua,78.0,g
+44,3,Atún,Bolsa 78 Gr. Aleta Amarilla. en Trozos en Agua,78.0,g
+45,3,Atún,Lata 120 Gr. Aleta Amarilla en Hojuelas en Agua. Libre de Soya,120.0,g
+46,3,Atún,Lata 130 Gr. (clásico). en Hojuelas en Agua,130.0,g
+47,3,Atún,Lata 130 Gr. (clásico). en Hojuelas en Agua con Aceite,130.0,g
+48,3,Atún,Lata 130 Gr. Aleta Amarilla en Hojuelas en Agua,130.0,g
+49,3,Atún,Lata 130 Gr. Aleta Amarilla en Hojuelas en Agua con Aceite,130.0,g
+50,3,Atún,Lata 130 Gr. en Agua,130.0,g
+51,3,Atún,Lata 130 Gr. en Agua con Aceite. Sin Soya,130.0,g
+52,3,Atún,Lata 130 Gr. en Agua. Sin Soya,130.0,g
+53,3,Atún,Lata 130 Gr. en Desmenuzado en Agua,130.0,g
+54,3,Atún,Lata 130 Gr. en Hojuelas en Agua,130.0,g
+55,3,Atún,Lata 130 Gr. en Hojuelas en Agua con Aceite,130.0,g
+56,3,Atún,Lata 133 Gr. Aleta Amarilla en Hojuelas en Agua,133.0,g
+57,3,Atún,Lata 135 Gr. Aleta Amarilla con 4% de Soya en Aceite con Agua,135.0,g
+58,3,Atún,Lata 140 Gr. (clásico). Aleta Amarilla en Hojuelas en Agua,140.0,g
+59,3,Atún,Lata 140 Gr. (clásico). Aleta Amarilla en Hojuelas en Agua con Aceite,140.0,g
+60,3,Atún,Lata 140 Gr. Aleta Amarilla en Agua,140.0,g
+61,3,Atún,Lata 140 Gr. Aleta Amarilla en Hojuelas en Agua,140.0,g
+62,3,Atún,Lata 140 Gr. Aleta Amarilla en Hojuelas en Agua con Aceite,140.0,g
+63,3,Atún,Lata 140 Gr. Desmenuzado en Aceite. Standard. Sin Soya,140.0,g
+64,3,Atún,Lata 140 Gr. Desmenuzado en Agua,140.0,g
+65,3,Atún,Lata 140 Gr. Desmenuzado en Agua con Aceite,140.0,g
+66,3,Atún,Lata 140 Gr. Desmenuzado en Agua. Standard. Sin Soya,140.0,g
+67,3,Atún,Lata 140 Gr. en Agua,140.0,g
+68,3,Atún,Lata 140 Gr. en Hojuelas en Agua,140.0,g
+69,3,Atún,Lata 140 Gr. en Hojuelas en Agua con Aceite,140.0,g
+70,4,Azúcar,1 Kg. Granel. Estándar Morena,1.0,kg
+71,4,Azúcar,Bolsa Plástico 1 Kg. Estándar,1.0,kg
+72,4,Azúcar,Bolsa Plástico 1 Kg. Estándar Morena,1.0,kg
+73,4,Azúcar,Bolsa Plástico 1 Kg. Estándar o Morena,1.0,kg
+74,4,Azúcar,Bolsa Plástico 1.8 Kg. Estándar,1.8,kg
+75,4,Azúcar,Bolsa Plástico 1800 Gr. Estándar o Morena,1.8,kg
+76,4,Azúcar,Bolsa Plástico 2 Kg. Estándar,2.0,kg
+77,4,Azúcar,Bolsa Plástico 2 Kg. Estándar Morena,2.0,kg
+78,4,Azúcar,Bolsa Plástico 2 Kg. Estándar o Morena,2.0,kg
+79,4,Azúcar,Bolsa Plástico 900 Gr. Estándar,0.9,kg
+80,4,Azúcar,Bolsa Plástico 900 Gr. Estándar o Morena,0.9,kg
+81,4,Azúcar,Bolsa Plástico 907 Gr. Estándar,0.907,kg
+82,5,Carne Res,1 Kg. Granel. Milanesa o de Corte Delgado o de Pulpa Blanca,1.0,kg
+83,6,Cebolla,1 Kg. Granel. Blanca Sin Rabo,1.0,kg
+84,6,Cebolla,1 Kg. Granel. Blanca Sin Rabo. en Malla,1.0,kg
+85,6,Cebolla,1 Kg. Granel. Blanca con Cáscara,1.0,kg
+86,6,Cebolla,1 Kg. Granel. Blanca. Primera,1.0,kg
+87,7,Chiles,Lata 220 Gr. Jalapeños Rajas,1.0,lata
+88,8,Carne Cerdo,1 Kg. Granel. Chuleta o Chuleta Natural o Fresca/chuleta de Puerco Entrecortada o Lomo Deshuesado de Puerco o Chuleta Natural Lomo de Puerco,1.0,kg
+89,9,Frijol,1 Kg. Granel. Bayo,1.0,kg
+90,9,Frijol,1 Kg. Granel. Flor de Mayo,1.0,kg
+91,9,Frijol,1 Kg. Granel. Mayo Coba/peruano,1.0,kg
+92,9,Frijol,1 Kg. Granel. Negro,1.0,kg
+93,9,Frijol,1 Kg. Granel. Negro. Querétaro,1.0,kg
+94,9,Frijol,1 Kg. Granel. Peruano,1.0,kg
+95,9,Frijol,1 Kg. Granel. Pinto,1.0,kg
+96,9,Frijol,1 Kg. Granel. Pinto. Saltillo,1.0,kg
+97,9,Frijol,900 Gr. Granel. Negro,0.9,kg
+98,9,Frijol,Bolsa 1 Kg. Flor de Mayo,1.0,kg
+99,9,Frijol,Bolsa 1 Kg. Negro,1.0,kg
+100,9,Frijol,Bolsa 1 Kg. Negro. Jamapa,1.0,kg
+101,9,Frijol,Bolsa 1 Kg. Negro. San Luis,1.0,kg
+102,9,Frijol,Bolsa 1 Kg. Pinto,1.0,kg
+103,9,Frijol,Bolsa 750 Gr. Flor de Mayo,0.75,kg
+104,9,Frijol,Bolsa 900 Gr. Bayo,0.9,kg
+105,9,Frijol,Bolsa 900 Gr. Flor de Mayo,0.9,kg
+106,9,Frijol,Bolsa 900 Gr. Negro,0.9,kg
+107,9,Frijol,Bolsa 900 Gr. Negro. Jamapa,0.9,kg
+108,9,Frijol,Bolsa 900 Gr. Negro. Querétaro,0.9,kg
+109,9,Frijol,Bolsa 900 Gr. Peruano,0.9,kg
+110,9,Frijol,Bolsa 900 Gr. Pinto,0.9,kg
+111,9,Frijol,Bolsa 900 Gr. Pinto (nacional),0.9,kg
+112,9,Frijol,Bolsa 906 Gr. Negro,0.906,kg
+113,9,Frijol,Bolsa 906 Gr. Pinto,0.906,kg
+114,9,Frijol,Bolsa 907 Gr. Negro,0.907,kg
+115,9,Frijol,Bolsa 907 Gr. Negro. Querétaro,0.907,kg
+116,9,Frijol,Bolsa 907 Gr. Pinto,0.907,kg
+117,9,Frijol,Bolsa 908 Gr. Negro,0.908,kg
+118,9,Frijol,Bolsa 908 Gr. Pinto,0.908,kg
+119,10,Huevo,Cartera C/30 Blanco,30.0,pieza
+120,10,Huevo,Paquete C/12 Blanco,12.0,pieza
+121,10,Huevo,Paquete C/12 Rojo,12.0,pieza
+122,10,Huevo,Paquete C/18 Blanco,18.0,pieza
+123,10,Huevo,Paquete C/18 Blanco. Jumbo,18.0,pieza
+124,10,Huevo,Paquete C/18 Blanco. Mediano,18.0,pieza
+125,10,Huevo,Paquete C/18 Rojo,18.0,pieza
+126,10,Huevo,Paquete C/30 Blanco,30.0,pieza
+127,11,Jabón de Tocador,Barra 120 Gr. Dermolimpiador,1.0,pieza
+128,11,Jabón de Tocador,Barra 120 Gr. Sensación Humectante. Oliva y Aloe,1.0,pieza
+129,11,Jabón de Tocador,Barra 135 Gr.,1.0,pieza
+130,11,Jabón de Tocador,Barra 135 Gr. Aloe Vera,1.0,pieza
+131,11,Jabón de Tocador,Barra 135 Gr. Antibacterial. (rosa),1.0,pieza
+132,11,Jabón de Tocador,Barra 135 Gr. Aqua,1.0,pieza
+133,11,Jabón de Tocador,Barra 135 Gr. Coco,1.0,pieza
+134,11,Jabón de Tocador,Barra 135 Gr. Menta & Hierbabuena,1.0,pieza
+135,11,Jabón de Tocador,Barra 135 Gr. Neutro,1.0,pieza
+136,11,Jabón de Tocador,Barra 150 Gr.,1.0,pieza
+137,11,Jabón de Tocador,Barra 150 Gr. (rosa),1.0,pieza
+138,11,Jabón de Tocador,Barra 150 Gr. Amarillo,1.0,pieza
+139,11,Jabón de Tocador,Barra 150 Gr. Antibacterial,1.0,pieza
+140,11,Jabón de Tocador,Barra 150 Gr. Antibacterial. (rosa),1.0,pieza
+141,11,Jabón de Tocador,Barra 150 Gr. Antibacterial. Protección Neutra,1.0,pieza
+142,11,Jabón de Tocador,Barra 150 Gr. Avena,1.0,pieza
+143,11,Jabón de Tocador,Barra 150 Gr. Blanco,1.0,pieza
+144,11,Jabón de Tocador,Barra 150 Gr. Brisa Radiante,1.0,pieza
+145,11,Jabón de Tocador,Barra 150 Gr. Equilibrio Neutro,1.0,pieza
+146,11,Jabón de Tocador,Barra 150 Gr. Hidratación Natural,1.0,pieza
+147,11,Jabón de Tocador,Barra 150 Gr. Rosa,1.0,pieza
+148,11,Jabón de Tocador,Barra 150 Gr. Siente la Frescura,1.0,pieza
+149,11,Jabón de Tocador,Barra 150 Gr. Verde,1.0,pieza
+150,11,Jabón de Tocador,Barra 160 Gr. Antibacterial. (rosa),1.0,pieza
+151,11,Jabón de Tocador,Barra 175 Gr.,1.0,pieza
+152,11,Jabón de Tocador,Barra 200 Gr. Neutro,1.0,pieza
+153,11,Jabón de Tocador,Caja C/barra 200 Gr. Neutro,1.0,pieza
+154,11,Jabón de Tocador,Caja con Barra 135 Gr. Original,1.0,pieza
+155,12,Jitomate,1 Kg. Granel. Saladette/huaje o Tomate Saladette/huaje,1.0,kg
+156,12,Jitomate,1 Kg. Granel. Saladette/huaje o Tomate Saladette/huaje. Primera,1.0,kg
+157,12,Jitomate,1 Kg. Granel. Saladette/huaje o Tomate Saladette/huaje. Segunda,1.0,kg
+158,12,Jitomate,1 Kg. en Malla. Saladette/huaje o Tomate Saladette/huaje,1.0,kg
+159,13,Leche Ultrapasteurizada,Bolsa 1 Lt. Entera,1.0,L
+160,13,Leche Ultrapasteurizada,Caja 1 Lt. Entera,1.0,L
+161,13,Leche Ultrapasteurizada,Caja 1 Lt. Light,1.0,L
+162,13,Leche Ultrapasteurizada,Caja 1 Lt. Light. Deslactosada,1.0,L
+163,13,Leche Ultrapasteurizada,Caja 1 Lt. Parcialmente Descremada. Azul,1.0,L
+164,13,Leche Ultrapasteurizada,Caja 1 Lt. Parcialmente Descremada. Light,1.0,L
+165,13,Leche Ultrapasteurizada,Caja 1 Lt. Parcialmente Descremada. Light. Baja en Grasa,1.0,L
+166,13,Leche Ultrapasteurizada,Caja 1 Lt. Parcialmente Descremada. Semi,1.0,L
+167,13,Leche Ultrapasteurizada,Caja 1 Lt. Semidescremada,1.0,L
+168,13,Leche Ultrapasteurizada,Caja 1 Lt. Semidescremada. Reducida en Grasa,1.0,L
+169,13,Leche Ultrapasteurizada,Caja 200 Ml. Parcialmente Descremada,0.2,L
+170,13,Leche Ultrapasteurizada,Envase o Caja 1 Lt. Entera,1.0,L
+171,14,Limón,1 Kg. Agrio con Semilla,1.0,kg
+172,14,Limón,1 Kg. Agrio con Semilla o Colima,1.0,kg
+173,14,Limón,1 Kg. Agrio con Semilla o Colima. Upc 4306. en Malla,1.0,kg
+174,14,Limón,1 Kg. Agrio con Semilla o Colima. en Malla,1.0,kg
+175,14,Limón,1 Kg. Granel. Agrio Sin Semilla o Persa,1.0,kg
+176,14,Limón,1 Kg. Granel. Agrio Sin Semilla. en Malla,1.0,kg
+177,14,Limón,1 Kg. Granel. Agrio con Semilla o Colima,1.0,kg
+178,14,Limón,1 Kg. Granel. Mexicano con Semilla,1.0,kg
+179,14,Limón,1 Kg. Granel. Persa. Primera,1.0,kg
+180,14,Limón,1.5 Kg. Agrio con Semilla o Colima. en Malla,1.5,kg
+181,15,Manzana,1 Kg. Granel. Gala. en Bolsa,1.0,kg
+182,15,Manzana,1 Kg. Granel. Golden,1.0,kg
+183,15,Manzana,1 Kg. Granel. Golden Delicious,1.0,kg
+184,15,Manzana,1 Kg. Granel. Golden. Escolar,1.0,kg
+185,15,Manzana,1 Kg. Granel. Golden. Mediana,1.0,kg
+186,15,Manzana,1 Kg. Granel. Golden. Primera,1.0,kg
+187,15,Manzana,1 Kg. Granel. Granny Smith,1.0,kg
+188,15,Manzana,1 Kg. Granel. Red Delicious. Primera,1.0,kg
+189,15,Manzana,1 Kg. Granel. Red Delicious/roja/roja Mediana/roja Americana,1.0,kg
+190,15,Manzana,1 Kg. Granel. Roja,1.0,kg
+191,15,Manzana,1 Kg. Granel. Roja Chihuahua,1.0,kg
+192,15,Manzana,1 Kg. Granel. Roja Delicia,1.0,kg
+193,15,Manzana,1 Kg. Granel. Roja de Importación,1.0,kg
+194,15,Manzana,1 Kg. Granel. Roja. en Bolsa,1.0,kg
+195,15,Manzana,1 Kg. Granel. Roja. en Malla,1.0,kg
+196,15,Manzana,1 Kg. Granel. Rome Beauty,1.0,kg
+197,15,Manzana,1 Kg. Granel. Royal Gala,1.0,kg
+198,15,Manzana,1 Kg. Red Delicious,1.0,kg
+199,15,Manzana,1.36 Kg. Golden. en Bolsa,1.36,kg
+200,15,Manzana,1.36 Kg. Red Delicious. en Bolsa,1.36,kg
+201,16,Plátano,1 Kg. Granel. Tabasco. Primera,1.0,kg
+202,16,Plátano,1 Kg. Granel. Tabasco/chiapas/roatán/portalimón,1.0,kg
+203,16,Plátano,1 Kg. Penca. Tabasco/chiapas/roatán/portalimón,1.0,kg
+204,17,Pan de Caja,Paquete 210 Gr. Tostado. Clásico,210.0,g
+205,17,Pan de Caja,Paquete 567 Gr. Rebanado Blanco,567.0,g
+206,17,Pan de Caja,Paquete 612 Gr. Rebanado Natural,612.0,g
+207,17,Pan de Caja,Paquete 680 Gr. Blanco,680.0,g
+208,17,Pan de Caja,Paquete 680 Gr. Blanco. Pan de Barra,680.0,g
+209,17,Pan de Caja,Paquete 680 Gr. Rebanado. Blanco,680.0,g
+210,17,Pan de Caja,Paquete 680.37 Gr. Blanco,680.37,g
+211,17,Pan de Caja,Paquete Chico 350 Gr. Rebanado Blanco,350.0,g
+212,17,Pan de Caja,Paquete Chico 350 Gr. Rebanado Integral,350.0,g
+213,17,Pan de Caja,Paquete Grande 620 Gr. Rebanado Blanco,620.0,g
+214,17,Pan de Caja,Paquete Grande 620 Gr. Rebanado Blanco. Rinde,620.0,g
+215,17,Pan de Caja,Paquete Grande 620 Gr. Rebanado Integral,620.0,g
+216,17,Pan de Caja,Paquete Grande 624 Gr. Rebanado Blanco,624.0,g
+217,17,Pan de Caja,Paquete Grande 625 Gr. Rebanado Blanco,625.0,g
+218,17,Pan de Caja,Paquete Grande 640 Gr. Rebanado Blanco,640.0,g
+219,17,Pan de Caja,Paquete Grande 680 Gr. Rebanado Integral. con Masa Madre,680.0,g
+220,17,Pan de Caja,Paquete Mediano 454 Gr. Rebanado Blanco,454.0,g
+221,18,Papa,1 Kg. Granel. Alfa/blanca,1.0,kg
+222,18,Papa,1 Kg. Granel. Alfa/blanca. Primera,1.0,kg
+223,18,Papa,1 Kg. Granel. Alfa/blanca. en Malla,1.0,kg
+224,19,Papel Higiénico,Paquete 12 Rollos. 200 Hojas Dobles,12.0,rollo
+225,19,Papel Higiénico,Paquete 12 Rollos. 320 Hojas Dobles,12.0,rollo
+226,19,Papel Higiénico,Paquete 16 Rollos. 200 Hojas Dobles,16.0,rollo
+227,19,Papel Higiénico,Paquete 18 Rollos. Hoja Doble,18.0,rollo
+228,19,Papel Higiénico,Paquete 24 Rollos. 200 Hojas Dobles,24.0,rollo
+229,19,Papel Higiénico,Paquete 24 Rollos. 300 Hojas Dobles,24.0,rollo
+230,19,Papel Higiénico,Paquete 32 Rollos. 200 Hojas Dobles,32.0,rollo
+231,19,Papel Higiénico,Paquete 32 Rollos. 247 Hojas Dobles,32.0,rollo
+232,19,Papel Higiénico,Paquete 4 Rollos 160 Hojas Dobles,4.0,rollo
+233,19,Papel Higiénico,Paquete 4 Rollos. 180 Hojas Triples,4.0,rollo
+234,19,Papel Higiénico,Paquete 4 Rollos. 185 Hojas Dobles,4.0,rollo
+235,19,Papel Higiénico,Paquete 4 Rollos. 195 Hojas Dobles,4.0,rollo
+236,19,Papel Higiénico,Paquete 4 Rollos. 200 Hojas,4.0,rollo
+237,19,Papel Higiénico,Paquete 4 Rollos. 200 Hojas Dobles,4.0,rollo
+238,19,Papel Higiénico,Paquete 4 Rollos. 250 Hojas Dobles,4.0,rollo
+239,19,Papel Higiénico,Paquete 4 Rollos. 280 Hojas Dobles. Lavanda,4.0,rollo
+240,19,Papel Higiénico,Paquete 4 Rollos. 285 Hojas Dobles,4.0,rollo
+241,19,Papel Higiénico,Paquete 4 Rollos. 300 Hojas Dobles,4.0,rollo
+242,19,Papel Higiénico,Paquete 4 Rollos. 300 Hojas Dobles. Regular,4.0,rollo
+243,19,Papel Higiénico,Paquete 4 Rollos. 341 Hojas Dobles,4.0,rollo
+244,19,Papel Higiénico,Paquete 4 Rollos. 400 Hojas Dobles,4.0,rollo
+245,19,Papel Higiénico,Paquete 4 Rollos. Xxl Hojas Dobles,4.0,rollo
+246,19,Papel Higiénico,Paquete 8 Rollos. 280 Hojas Dobles,8.0,rollo
+247,20,Pasta para Sopa,1 Kg. Granel. Incluye Pasta Larga,1000.0,g
+248,20,Pasta para Sopa,Bolsa 200 Gr. Fideo Cortado,200.0,g
+249,20,Pasta para Sopa,Bolsa 200 Gr. Spaghetti,200.0,g
+250,20,Pasta para Sopa,Paquete 180 Gr. Spaghetti,180.0,g
+251,20,Pasta para Sopa,Paquete 200 Gr. Codo,200.0,g
+252,20,Pasta para Sopa,Paquete 200 Gr. Codo 2,200.0,g
+253,20,Pasta para Sopa,Paquete 200 Gr. Codo Mediano,200.0,g
+254,20,Pasta para Sopa,Paquete 200 Gr. Espaguetti,200.0,g
+255,20,Pasta para Sopa,Paquete 200 Gr. Estrella,200.0,g
+256,20,Pasta para Sopa,Paquete 200 Gr. Fideo,200.0,g
+257,20,Pasta para Sopa,Paquete 200 Gr. Fideo 0,200.0,g
+258,20,Pasta para Sopa,Paquete 200 Gr. Fideo 1,200.0,g
+259,20,Pasta para Sopa,Paquete 200 Gr. Fideo 2,200.0,g
+260,20,Pasta para Sopa,Paquete 200 Gr. Fideo Cortado No. 1,200.0,g
+261,20,Pasta para Sopa,Paquete 200 Gr. Fideo Mediano,200.0,g
+262,20,Pasta para Sopa,Paquete 200 Gr. Fideo No. 2,200.0,g
+263,20,Pasta para Sopa,Paquete 200 Gr. Lengua,200.0,g
+264,20,Pasta para Sopa,Paquete 200 Gr. Lengüita,200.0,g
+265,20,Pasta para Sopa,Paquete 200 Gr. Letra,200.0,g
+266,20,Pasta para Sopa,Paquete 200 Gr. Letras,200.0,g
+267,20,Pasta para Sopa,Paquete 200 Gr. Munición,200.0,g
+268,20,Pasta para Sopa,Paquete 200 Gr. Pluma,200.0,g
+269,20,Pasta para Sopa,Paquete 200 Gr. Spaghetti,200.0,g
+270,20,Pasta para Sopa,Paquete 200 Gr. Spaghetti No. 5,200.0,g
+271,20,Pasta para Sopa,Paquete 220 Gr. Fideo 2,220.0,g
+272,20,Pasta para Sopa,Paquete 220 Gr. Fideo Mediano,220.0,g
+273,20,Pasta para Sopa,Paquete 220 Gr. Moñito,220.0,g
+274,20,Pasta para Sopa,Paquete 220 Gr. Spaghetti,220.0,g
+275,21,Carne Pollo,1 Kg. Granel. Entero,1.0,kg
+276,21,Carne Pollo,1 Kg. Granel. Entero. con Vísceras o Tipo Super o Entero Supermercado o Canal Entera,1.0,kg
+277,21,Carne Pollo,1 Kg. Granel. Entero. con Vísceras. Amarillo. Fresco,1.0,kg
+278,22,Sardina,Lata 425 Gr. en Tomate,1.0,lata
+279,23,Tortilla de Maíz,1 Kg. Granel,1.0,kg
+280,23,Tortilla de Maíz,1 Kg. Granel. Amarilla,1.0,kg
+281,23,Tortilla de Maíz,1 Kg. Granel. Amarilla. Chica,1.0,kg
+282,23,Tortilla de Maíz,1 Kg. Granel. Blanca. Chica,1.0,kg
+283,23,Tortilla de Maíz,Bolsa 1 Kg.,1.0,kg
+284,23,Tortilla de Maíz,Bolsa 1 Kg. Amarilla,1.0,kg
+285,23,Tortilla de Maíz,Bolsa 1 Kg. Blanca,1.0,kg
+286,24,Zanahoria,1 Kg. Granel,1.0,kg
+287,24,Zanahoria,1 Kg. Granel. Grande,1.0,kg
+288,24,Zanahoria,1 Kg. Granel. Mediana,1.0,kg
+289,24,Zanahoria,1 Kg. Granel. Primera,1.0,kg
+290,24,Zanahoria,1 Kg. en Malla,1.0,kg

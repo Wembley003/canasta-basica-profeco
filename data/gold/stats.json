@@ -1,0 +1,16 @@
+{
+  "filas_csv_octubre_leidas": 1168187,
+  "precios_invalidos_descartados": 0,
+  "filas_canasta_dos_semanas": 57274,
+  "productos": 24,
+  "presentaciones": 290,
+  "ciudades": 69,
+  "estados": 30,
+  "tiendas": 1088,
+  "precios_semanales": 44506,
+  "canasta_tienda_semana": 1914,
+  "canastas_completas": 167,
+  "precio_min": 3.5,
+  "precio_max": 279.0,
+  "precio_mediana_global": 30.0
+}

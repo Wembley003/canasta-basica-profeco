@@ -1,0 +1,25 @@
+id_producto,producto_canasta,producto_qqp,unidad,cantidad_canasta,nota
+1,Aceite vegetal comestible,Aceite,L,0.946,"Todas las botellas (vegetal, canola, soya, maíz, cártamo). El precio se normaliza por litro; la canasta lleva 0.946 L."
+2,Arroz en grano,Arroz,kg,1.0,Todas las bolsas y el granel (750 g a 1 kg). Precio por kilo; la canasta lleva 1 kg.
+3,Atún en hojuela,Atún,g,280.0,"Latas y bolsas en hojuelas, trozos o desmenuzado. Se excluyen las de 30% y 20% de soya: la canasta exige máximo 5% de soya. También se excluye el atún fresco de 1 kg (otro producto). Precio por gramo; la canasta lleva 280 g (2 latas de 140 g)."
+4,Azúcar estándar,Azúcar,kg,1.0,Solo azúcar estándar (se excluyen mascabado y refinada: son otro producto). Precio por kilo; la canasta lleva 1 kg.
+5,Carne de res,Carne Res,kg,1.0,"Solo milanesa, el corte de referencia. Los cortes tienen precios muy distintos (menudo, falda, filete) y mezclarlos sería comparar cosas distintas; la canasta no especifica corte. 1 kg."
+6,Cebolla blanca,Cebolla,kg,1.0,"Solo cebolla blanca (se excluyen morada, amarilla y cambray). 1 kg."
+7,Chile jalapeño,Chiles,lata,1.0,"La canasta pide jalapeño fresco (1 kg), pero en octubre de 2026 el QQP solo monitorea chiles en lata. Se usa la lata de 220 g de rajas como sustituto, como permite la propia presentación de PROFECO. La canasta lleva 1 lata."
+8,Carne de cerdo,Carne Cerdo,kg,1.0,"Solo chuleta, el corte de referencia, por la misma razón que la res. 1 kg."
+9,Frijol negro,Frijol,kg,0.9,"Todas las variedades (negro, pinto, flor de mayo, peruano, bayo) en bolsa o granel. Precio por kilo; la canasta lleva 0.9 kg."
+10,Huevo de gallina,Huevo,pieza,18.0,"Paquetes y carteras de 12, 18 y 30 piezas, blanco y rojo. Se excluye el huevo a granel por kilo: sin el peso por pieza no se puede pasar a precio por pieza. Precio por pieza; la canasta lleva 18."
+11,Jabón de tocador,Jabón de Tocador,pieza,1.0,"Todas las barras (120 a 200 g). La canasta cuenta piezas, no gramos: una barra es una pieza. 1 pieza."
+12,Jitomate saladet,Jitomate,kg,1.0,Solo saladet (se excluye el bola y el tomatito salsero). 1 kg.
+13,Leche de vaca,Leche Ultrapasteurizada,L,5.0,"Todas las cajas y bolsas de 1 L (entera, light, descremadas) y la caja de 200 ml descremada. Se excluye la leche chocolatada. Precio por litro; la canasta lleva 5 L."
+14,Limón,Limón,kg,1.0,"Persa y colima, a granel o en malla, de 1 kg (y una malla de 1.5 kg). Se excluye el limón real amarillo. 1 kg."
+15,Manzana,Manzana,kg,1.0,"Todas las variedades (red delicious, granny smith, royal gala, golden, roja) de 1 kg, y las bolsas de 1.36 kg. 1 kg."
+16,Plátano,Plátano,kg,1.0,"Solo plátano Tabasco (se excluye el macho, que es otro producto). 1 kg."
+17,Pan blanco de caja,Pan de Caja,g,680.0,"Todos los paquetes (210 a 680 g), blanco e integral, tostado o de barra. Precio por gramo; la canasta lleva 680 g."
+18,Papa blanca,Papa,kg,1.0,Solo papa alfa/blanca (se excluyen russet y morena americana). 1 kg.
+19,Papel higiénico,Papel Higiénico,rollo,4.0,"Todos los paquetes (4 a 32 rollos). La canasta cuenta rollos, no hojas: el precio se normaliza por rollo. La canasta lleva 4 rollos."
+20,Pasta para sopa,Pasta para Sopa,g,220.0,Todos los paquetes (180 a 220 g) y el granel de 1 kg. Precio por gramo; la canasta lleva 220 g.
+21,Carne de pollo,Carne Pollo,kg,1.0,"Solo pollo entero (se excluyen pierna, pechuga y muslo: otros precios). 1 kg."
+22,Sardina en tomate,Sardina,lata,1.0,Lata de 425 g en tomate. 1 lata.
+23,Tortilla de maíz,Tortilla de Maíz,kg,4.0,"Todas las de 1 kg, a granel o en bolsa, blanca o amarilla. Precio por kilo; la canasta lleva 4 kg."
+24,Zanahoria,Zanahoria,kg,1.0,"Todas las de 1 kg (mediana, grande, primera, en malla). 1 kg."

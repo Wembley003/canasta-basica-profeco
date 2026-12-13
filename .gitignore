@@ -1,0 +1,20 @@
+# Entorno y artefactos que se reconstruyen
+.venv/
+.venv
+__pycache__/
+.pytest-tmp/
+.pytest_cache/
+access/build/
+access/*.accdb
+
+# Datos fuente: el RAR de 71 MB y los CSV de octubre (367 MB) viven
+# solo en local. El repo lleva el diccionario y los metadatos
+# (data/raw/*.csv, pocos KB); quien clone el repo descarga el RAR
+# de https://datos.profeco.gob.mx/docs/qqp/2026.rar y extrae los
+# dos CSV de octubre con unrar (ver README, "Reproducir").
+data/raw/2026.rar
+data/extracted/
+data/gold/
+output/
+tools/unrar-pkg/
+tools/mdbtools-pkg/

@@ -1,0 +1,269 @@
+{
+  "tables": [
+    {
+      "name": "productos",
+      "rows": 24,
+      "columns": [
+        {
+          "name": "id_producto",
+          "type": "LONG"
+        },
+        {
+          "name": "producto_canasta",
+          "type": "TEXT",
+          "length": 50
+        },
+        {
+          "name": "producto_qqp",
+          "type": "TEXT",
+          "length": 50
+        },
+        {
+          "name": "unidad",
+          "type": "TEXT",
+          "length": 50
+        },
+        {
+          "name": "cantidad_canasta",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "nota",
+          "type": "TEXT",
+          "length": 243
+        }
+      ],
+      "csv": "/home/hatch/workspace/canasta-basica-profeco/access/csv/productos.csv",
+      "pk": "id_producto",
+      "relationships": []
+    },
+    {
+      "name": "presentaciones",
+      "rows": 290,
+      "columns": [
+        {
+          "name": "id_presentacion",
+          "type": "LONG"
+        },
+        {
+          "name": "id_producto",
+          "type": "LONG"
+        },
+        {
+          "name": "producto_qqp",
+          "type": "TEXT",
+          "length": 50
+        },
+        {
+          "name": "presentacion",
+          "type": "TEXT",
+          "length": 140
+        },
+        {
+          "name": "tamano",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "unidad",
+          "type": "TEXT",
+          "length": 50
+        }
+      ],
+      "csv": "/home/hatch/workspace/canasta-basica-profeco/access/csv/presentaciones.csv",
+      "pk": "id_presentacion",
+      "relationships": [
+        {
+          "from_column": "id_producto",
+          "to_table": "productos",
+          "to_column": "id_producto",
+          "name": "presentaciones_productos"
+        }
+      ]
+    },
+    {
+      "name": "ciudades",
+      "rows": 69,
+      "columns": [
+        {
+          "name": "id_ciudad",
+          "type": "LONG"
+        },
+        {
+          "name": "estado",
+          "type": "TEXT",
+          "length": 50
+        },
+        {
+          "name": "municipio",
+          "type": "TEXT",
+          "length": 50
+        }
+      ],
+      "csv": "/home/hatch/workspace/canasta-basica-profeco/access/csv/ciudades.csv",
+      "pk": "id_ciudad",
+      "relationships": []
+    },
+    {
+      "name": "tiendas",
+      "rows": 1088,
+      "columns": [
+        {
+          "name": "id_tienda",
+          "type": "LONG"
+        },
+        {
+          "name": "cadena_comercial",
+          "type": "TEXT",
+          "length": 50
+        },
+        {
+          "name": "nombre_comercial",
+          "type": "TEXT",
+          "length": 64
+        },
+        {
+          "name": "direccion",
+          "type": "TEXT",
+          "length": 161
+        },
+        {
+          "name": "giro",
+          "type": "TEXT",
+          "length": 50
+        },
+        {
+          "name": "id_ciudad",
+          "type": "LONG"
+        },
+        {
+          "name": "latitud",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "longitud",
+          "type": "DOUBLE"
+        }
+      ],
+      "csv": "/home/hatch/workspace/canasta-basica-profeco/access/csv/tiendas.csv",
+      "pk": "id_tienda",
+      "relationships": [
+        {
+          "from_column": "id_ciudad",
+          "to_table": "ciudades",
+          "to_column": "id_ciudad",
+          "name": "tiendas_ciudades"
+        }
+      ]
+    },
+    {
+      "name": "precios",
+      "rows": 44506,
+      "columns": [
+        {
+          "name": "id_precio",
+          "type": "LONG"
+        },
+        {
+          "name": "id_tienda",
+          "type": "LONG"
+        },
+        {
+          "name": "id_producto",
+          "type": "LONG"
+        },
+        {
+          "name": "id_presentacion",
+          "type": "LONG"
+        },
+        {
+          "name": "semana",
+          "type": "TEXT",
+          "length": 50
+        },
+        {
+          "name": "precio_mediana",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "precio_min",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "precio_max",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "precio_por_unidad",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "n_observaciones",
+          "type": "LONG"
+        }
+      ],
+      "csv": "/home/hatch/workspace/canasta-basica-profeco/access/csv/precios.csv",
+      "pk": "id_precio",
+      "relationships": [
+        {
+          "from_column": "id_tienda",
+          "to_table": "tiendas",
+          "to_column": "id_tienda",
+          "name": "precios_tiendas"
+        },
+        {
+          "from_column": "id_producto",
+          "to_table": "productos",
+          "to_column": "id_producto",
+          "name": "precios_productos"
+        },
+        {
+          "from_column": "id_presentacion",
+          "to_table": "presentaciones",
+          "to_column": "id_presentacion",
+          "name": "precios_presentaciones"
+        }
+      ]
+    },
+    {
+      "name": "canasta_tienda_semana",
+      "rows": 1914,
+      "columns": [
+        {
+          "name": "id_canasta_tienda",
+          "type": "LONG"
+        },
+        {
+          "name": "id_tienda",
+          "type": "LONG"
+        },
+        {
+          "name": "semana",
+          "type": "TEXT",
+          "length": 50
+        },
+        {
+          "name": "costo_canasta",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "productos_encontrados",
+          "type": "LONG"
+        },
+        {
+          "name": "canasta_completa",
+          "type": "BOOLEAN"
+        }
+      ],
+      "csv": "/home/hatch/workspace/canasta-basica-profeco/access/csv/canasta_tienda_semana.csv",
+      "pk": "id_canasta_tienda",
+      "relationships": [
+        {
+          "from_column": "id_tienda",
+          "to_table": "tiendas",
+          "to_column": "id_tienda",
+          "name": "canasta_tiendas"
+        }
+      ]
+    }
+  ]
+}

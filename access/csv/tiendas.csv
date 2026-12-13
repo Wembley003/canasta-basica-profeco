@@ -1,0 +1,1089 @@
+id_tienda,cadena_comercial,nombre_comercial,direccion,giro,id_ciudad,latitud,longitud
+1,7 Eleven,7 Eleven Sucursal Alfonso Reyes,Atlixco 165. Esq. Alfonso Reyes. Col. Hipodromo Condesa. Cp. 06170,Tienda de Conveniencia,11,19.408894,-99.176846
+2,7 Eleven,7 Eleven Sucursal Atlixco,Atlixco 100 l-a. Entre Vicente Suárez y Campeche. Col. Hipodromo Condesa. Cp. 06170,Tienda de Conveniencia,11,19.411336,-99.175054
+3,7 Eleven,7 Eleven Sucursal Pablo Neruda,Ruben Dario. Esq. Pablo Neruda. Col. Providencia Sector Hidalgo. Cp. 45110,Tienda de Conveniencia,41,20.69736,-103.382544
+4,7 Eleven,7 Eleven Sucursal Simón Bolívar,Av.simón Bolívar 1248. Entre Av.moisés Saénz y Calle Celaya. Col. Mitras Centro. Cp. 64460,Tienda de Conveniencia,49,25.690242,-100.344364
+5,Abarrotera Sanchez,Abarrotera Sanchez Mercado Sucursal Primavera,Primavera 131. Entre Zozaya y Pedro Fuentes. Col. Centro. Cp. 86000,Tienda de Conveniencia,61,17.996025,-92.914774
+6,Abarrotes Super Cabrera Class,Abarrotes Super Cabrera Class,Lira y Ortega 37. Entre Alonso de Escalona y Zitlalpopocatl. Col. Centro. Cp. 90000,Tienda de Conveniencia,64,19.321724,-98.236174
+7,Alsuper Fresh Market,Alsuper Fresh Market Sucursal Distrito 925,Av. Pedro Coronel 158. Esq. Av. Solidaridad. Col. Zona de los Colegios e Infraestructura. Cp. 98610,Supermercado / Tienda de Autoservicio,68,22.772836,-102.536886
+8,Aprecio,Aprecio Sucursal Capistrano,Av. Cochimies No. 18480 Int. 821d. Entre Mar de Cortés y Av. Puente Miguel Alemán Valdez. Col. Guaycura. Cp. 22216,Supermercado / Tienda de Autoservicio,2,32.488506,-116.918011
+9,Aprecio,Aprecio Sucursal Jardines,Prol. Díaz Ordaz Km. 14.5. Int. Plaza Jardines. Col. Jardines de la Mesa. Cp. 22680,Supermercado / Tienda de Autoservicio,2,32.460721,-116.927128
+10,Benavides,Farmacia Benavides Sucursal Olachea,Calz. Gral. Agustin Olachea S/n. Entre Cormoranes y Tijeretas. Col. Residencial las Garzas. Cp. 23079,Farmacias,3,24.130103,-110.326953
+11,Benavides,Farmacia Benavides Sucursal Paseo de la Asuncion,Convencion 710. Esq. Fundicion. Col. Olivares Santana. Cp. 20010,Farmacias,1,21.895229,-102.311384
+12,Benavides,Farmacias Benavides Sucursal Nueva Vizcaya,20 de Noviembre 700. Esq. Lázaro Cárdenas. Col. Nueva Vizcaya. Cp. 34080,Farmacias,21,24.027998,-104.652827
+13,Bodega Aurrera,Bodega Aurrera,Central Poniente 677. Entre 6a Poniente y 5 Poniente. Col. el Cerrito. Cp. 29066,Supermercado / Tienda de Autoservicio,5,16.754378,-93.121102
+14,Bodega Aurrera,Bodega Aurrera,Convencion 1914 Pte. 1101. Entre a. de los Arellano y Gpe.. Col. Guadalupe. Cp. 20180,Supermercado / Tienda de Autoservicio,1,21.886051,-102.312284
+15,Bodega Aurrera,Bodega Aurrera Sucursal 11 Sur,11 Sur 3104. Entre 31 Pte. y 33 Pte.. Col. Insurgentes Chulavista. Cp. 72420,Supermercado / Tienda de Autoservicio,54,19.036369,-98.213034
+16,Bodega Aurrera,Bodega Aurrera Sucursal 1o. de Mayo,1o. de Mayo 200. Esq. San Andres Atoto. Col. San Andres Atoto. Cp. 53500,Supermercado / Tienda de Autoservicio,32,19.46574,-99.233357
+17,Bodega Aurrera,Bodega Aurrera Sucursal 2224,Manuel J. Clouthier 10110. Casi Esq. Hiedra. Col. Infonavit Ampliación Aeropuerto. Cp. 32587,Supermercado / Tienda de Autoservicio,7,31.659331,-106.389823
+18,Bodega Aurrera,Bodega Aurrera Sucursal 3767,Blvd. Everardo Marquez 101. Plaza Bella. Col. Periodistas. Cp. 42060,Supermercado / Tienda de Autoservicio,40,20.11419,-98.746576
+19,Bodega Aurrera,Bodega Aurrera Sucursal 3869,Cuauhtemoc 186 Entre Bajada de Chapultepec y Plan de Ayala. Col. Chapultepec. Cp. 62450,Supermercado / Tienda de Autoservicio,46,18.922895,-99.21048
+20,Bodega Aurrera,Bodega Aurrera Sucursal 5713,Julian Carrillo 7. Esq. 20 de Noviembre. Col. Centro. Cp. 90000,Supermercado / Tienda de Autoservicio,64,19.320694,-98.237885
+21,Bodega Aurrera,Bodega Aurrera Sucursal Aeropuerto,Blvd. Juan Pablo Ii No. 10110. Esq. Av. Equss. Col. Parque Industrial Aeropuerto. Cp. 31384,Supermercado / Tienda de Autoservicio,6,28.670938,-105.99794
+22,Bodega Aurrera,Bodega Aurrera Sucursal Arboledas,Paseo Arboledas 2500. Entre Isla Sotaviento y Nuez. Col. Bosque de la Victoria. Cp. 44570,Supermercado / Tienda de Autoservicio,41,20.649604,-103.386393
+23,Bodega Aurrera,Bodega Aurrera Sucursal Av. Central,Hank Gonzalez 104 y 106. Col. Bosques de Aragon. Cp. 57170,Supermercado / Tienda de Autoservicio,33,19.478184,-99.0531
+24,Bodega Aurrera,Bodega Aurrera Sucursal Bolivar,Bolivar No. 190. Esq. Chimalpopoca. Col. Obrera. Cp. 06800,Supermercado / Tienda de Autoservicio,11,19.422021,-99.139943
+25,Bodega Aurrera,Bodega Aurrera Sucursal Camino del Seri,Blvd. Camino del Seri S/n. Esq. Quintero Arce. Col. Paseo San Angel. Cp. 83287,Supermercado / Tienda de Autoservicio,60,29.059734,-111.003909
+26,Bodega Aurrera,Bodega Aurrera Sucursal Cantil,Aztecas 221. Entre Eje 10 y Rey Moctezuma. Col. los Reyes. Cp. 04330,Supermercado / Tienda de Autoservicio,10,19.330481,-99.154328
+27,Bodega Aurrera,Bodega Aurrera Sucursal Cd. Industrial,Prolongación Av. Universidad 634. Casi Esq. Periferico. Col. Casa Blanca. Cp. 86060,Supermercado / Tienda de Autoservicio,61,18.018284,-92.909692
+28,Bodega Aurrera,Bodega Aurrera Sucursal Centro,Blvd. Miguel Hidalgo S/n. Esq. Praxedis Balboa.. Col. Hidalgo. Cp. 88650,Supermercado / Tienda de Autoservicio,62,26.0813,-98.303529
+29,Bodega Aurrera,Bodega Aurrera Sucursal Centro Constituyentes,Constituyentes Oriente 334. Entre Pasteur y Manuel Ponce. Col. Mercurio. Cp. 76040,Supermercado / Tienda de Autoservicio,55,20.586349,-100.382801
+30,Bodega Aurrera,Bodega Aurrera Sucursal Cuautitlan 1,P de la Constitucion Lt. 1 Mz. C - 34-b. Col. Cumbria. Cp. 54740,Supermercado / Tienda de Autoservicio,26,19.654503,-99.206484
+31,Bodega Aurrera,Bodega Aurrera Sucursal Diaz Miron,Diaz Miron 1428 Entre Ignacio de la Llave y Collado. Col. Centro. Cp. 91700,Supermercado / Tienda de Autoservicio,66,19.180861,-96.134706
+32,Bodega Aurrera,Bodega Aurrera Sucursal Emilio Carranza,Presidente Cardenas S/n Esq. Emilio Carranza. Col. Zona Centro. Cp. 25000,Supermercado / Tienda de Autoservicio,20,25.434632,-101.004524
+33,Bodega Aurrera,Bodega Aurrera Sucursal Estadio,Blvd. Enrique Sanchez a. 402. Frente a Gas. Julio Cesar Chavez. Col. Desarrollo Urbano Tres Rios. Cp. 80030,Supermercado / Tienda de Autoservicio,59,24.832389,-107.399082
+34,Bodega Aurrera,Bodega Aurrera Sucursal Ferrocarril Hidalgo,Venturina 354. Entre Tesoro y Victoria. Col. Estrella. Cp. 07810,Supermercado / Tienda de Autoservicio,12,19.472338,-99.114061
+35,Bodega Aurrera,Bodega Aurrera Sucursal Fuentes del Valle,Av. José López Portillo 149. Esq. Blvd. Fuentes del Valle. Col. Fuentes del Valle. Cp. 54910,Supermercado / Tienda de Autoservicio,37,19.620882,-99.070681
+36,Bodega Aurrera,Bodega Aurrera Sucursal Gobernadora,Gobernadora 50-e. Esquina con Av. R-1. Col. Industrias Tulpetlac. Cp. 55108,Supermercado / Tienda de Autoservicio,28,19.558407,-99.025819
+37,Bodega Aurrera,Bodega Aurrera Sucursal Hilario Medina (3804),Hilario Medina No.902 Esquina Vicente Valtierra. Col. Candelaria. Cp. 37250,Supermercado / Tienda de Autoservicio,38,21.132543,-101.659225
+38,Bodega Aurrera,Bodega Aurrera Sucursal Itzaes,Calle 86 a 644 e. y Itzaes. Col. los Reyes. Cp. 97269,Supermercado / Tienda de Autoservicio,67,20.953825,-89.643309
+39,Bodega Aurrera,Bodega Aurrera Sucursal Iztapalapa,Calz. Ermita Iztapalapa 875. Entre Tlahuac y Diagona. Col. Santa Isabel Industrial. Cp. 09820,Supermercado / Tienda de Autoservicio,14,19.355698,-99.103891
+40,Bodega Aurrera,Bodega Aurrera Sucursal Lomas de la Presa,Blvd. Gustavo Díaz Ordaz No. 17813. Entre Av. de las Presas y Av. García. Col. los Reyes. Cp. 22125,Supermercado / Tienda de Autoservicio,2,32.456034,-116.92224
+41,Bodega Aurrera,Bodega Aurrera Sucursal López Mateos,Blvd. Adolfo López Mateos 2515. Esq. Av. Barrio de Guadalupe. Col. San Pedro de los Hernández. Cp. 37280,Supermercado / Tienda de Autoservicio,38,21.111791,-101.647188
+42,Bodega Aurrera,Bodega Aurrera Sucursal Mariano Escobedo,Lago Como 160. Esq. Mariano Escobedo. Col. Anahuac. Cp. 11320,Supermercado / Tienda de Autoservicio,15,19.446077,-99.182898
+43,Bodega Aurrera,Bodega Aurrera Sucursal Morelia Este,Perif. Paseo de la República 495. Entre Durango y Carlos Gálvez Betancourt. Col. Isaac Arriaga. Cp. 58210,Supermercado / Tienda de Autoservicio,45,19.71196,-101.17014
+44,Bodega Aurrera,Bodega Aurrera Sucursal Observatorio,Observatorio 457. Col. las Americas. Cp. 01120,Supermercado / Tienda de Autoservicio,19,,
+45,Bodega Aurrera,Bodega Aurrera Sucursal Patricio Trueba,Patricio Trueba de Regil 189. Entre Niebla y Casa de Justicia. Col. Fracciorama 2000. Cp. 24090,Supermercado / Tienda de Autoservicio,4,19.826717,-90.53463
+46,Bodega Aurrera,Bodega Aurrera Sucursal Plaza Aragon,Carlos Hank Gonzalez 120. Col. Rinconada de Aragon. Cp. 55120,Supermercado / Tienda de Autoservicio,28,19.530151,-99.028912
+47,Bodega Aurrera,Bodega Aurrera Sucursal Plaza Atizapan,Carr Tlane-atizapan 30. Entre Zafiro y Pdte. a L. Col. Lomas Lindas. Cp. 52947,Supermercado / Tienda de Autoservicio,23,19.570466,-99.254464
+48,Bodega Aurrera,Bodega Aurrera Sucursal Plaza Churubusco,Rio Churubusco 1120. Esq. Apatlaco. Col. Iztacalco Infonavit. Cp. 08900,Supermercado / Tienda de Autoservicio,13,19.380448,-99.101768
+49,Bodega Aurrera,Bodega Aurrera Sucursal Salero 4042,Garcia Salinas S/n. Esq. Callejon del Chavero. Col. Salero. Cp. 98600,Supermercado / Tienda de Autoservicio,69,22.752156,-102.527606
+50,Bodega Aurrera,Bodega Aurrera Sucursal San Juanico,Carr Mex-pachuca Km. 8 Entre Rio de los Remedios y Emil. Col. la Laguna. Cp. 54190,Supermercado / Tienda de Autoservicio,35,,
+51,Bodega Aurrera,Bodega Aurrera Sucursal Santa Anita,Ferrocarril 517 Rumbo a Zachila. Col. Santa Anita. Cp. 68160,Supermercado / Tienda de Autoservicio,52,17.045399,-96.730589
+52,Bodega Aurrera,Bodega Aurrera Sucursal Santa Lucia,Santa Lucia 185. Esq. Rosa Blanca. Col. Alfonso Xiii. Cp. 01460,Supermercado / Tienda de Autoservicio,19,19.378523,-99.199154
+53,Bodega Aurrera,Bodega Aurrera Sucursal Santo Domingo,Av.santo Domingo S/n. Esq. Sofia Bassi. Col. San Isidro. Cp. 66430,Supermercado / Tienda de Autoservicio,50,25.755196,-100.281143
+54,Bodega Aurrera,Bodega Aurrera Sucursal Tacubaya,Parque Lira 145. Esq. Jalisco. Col. Tacubaya. Cp. 11870,Supermercado / Tienda de Autoservicio,15,19.404703,-99.18729
+55,Bodega Aurrera,Bodega Aurrera Sucursal Unidad Camino Real 3119,Calzada Camino Real S/n. Esq. Carr. Transpenisular la Paz- los Cabos. Col. Camino Real. Cp. 23088,Supermercado / Tienda de Autoservicio,3,24.053961,-110.300954
+56,Bodega Aurrera,Bodega Aurrera Sucursal Universidad,Av. Universidad 112. Entre Ctra. Guadalupe Zacatecas y Blvd. Adolfo Lopez Mateos. Col. Progreso. Cp. 98066,Supermercado / Tienda de Autoservicio,69,22.765687,-102.557953
+57,Bodega Aurrera,Bodega Aurrera Sucursal Universidad,Av. Universidad 1802. Entre el Morro y del Fraile. Col. Fracc. Magallanes. Cp. 39670,Supermercado / Tienda de Autoservicio,39,16.863465,-99.875491
+58,Bodega Aurrera,Bodega Aurrera Sucursal Valle de Aragon,Valle de Santiago 102. Esq. Valle del Yukon. Col. Valle de Aragon 1ra. Secc. Cp. 57100,Supermercado / Tienda de Autoservicio,33,19.489199,-99.054657
+59,Bodega Aurrera,Bodega Aurrera Sucursal Villa Coapa,Av. Canal de Miramontes No. 7620. Entre Acoxpa y Periférico. Col. Santa Cruz Acayucan. Cp. 14390,Supermercado / Tienda de Autoservicio,16,19.291641,-99.12561
+60,Bodega Aurrera,Bodega Aurrera Sucursal Villahermosa Guayabal,Prol. Paseo Usumacinta 409. Entre Carlos Pellicer y Periferico. Col. Guayabal. Cp. 86090,Supermercado / Tienda de Autoservicio,61,17.973176,-92.923695
+61,Bodega Aurrera,Bodega Aurrera Sucursal la Viga,Calz. de la Viga 136 Esq. del Taller. Col. Lorenzo Boturini. Cp. 15820,Supermercado / Tienda de Autoservicio,17,19.414749,-99.127874
+62,Bodega Aurrera,Bodega Aurrera Sucursal las Fuentes,Calle 20 S/n. Esq. Blvd. las Fuentes. Col. las Fuentes. Cp. 88710,Supermercado / Tienda de Autoservicio,62,26.06138,-98.317712
+63,Bodega Aurrera,Bodega Aurrera Sucursal los Angeles,Calz. Ermita Iztapalapa 2001. Esq. Margaritas. Col. los Angeles. Cp. 09830,Supermercado / Tienda de Autoservicio,14,19.348101,-99.068941
+64,Bodega Aurrera Express,Bodega Aurrera Express Sucursal Francisco Sarabia,Gral. Pedro Maria Anaya 2015-2021. Entre Francisco Sarabia y Ventura Anaya. Col. Progreso. Cp. 44730,Supermercado / Tienda de Autoservicio,41,20.66869,-103.30555
+65,Bodega Aurrera Express,Bodega Aurrera Express Sucursal Parque el Retiro,Alameda 828. Entre Pipila y Brillante. Col. el Retiro. Cp. 44280,Supermercado / Tienda de Autoservicio,41,20.68649,-103.33883
+66,Bodega Aurrera Express,Bodega Aurrera Express Sucursal Poniente 140,Poniente 140 No. 237. Entre Norte 27 y Norte 25 a. Col. Lindavista Vallejo Iii Sección. Cp. 07720,Supermercado / Tienda de Autoservicio,12,19.494097,-99.14998
+67,Bodega Aurrera Express,Bodega Aurrera Express Sucursal Unidad Niños Heroes,Eje Central 754. Entre Eje Central y Galicia. Col. Niños Heroes. Cp. 03440,Supermercado / Tienda de Autoservicio,9,19.389016,-99.146738
+68,Bodega Aurrera Express,Bodega Aurrera Express Sucursal los Gallos,Flores Magon 523. Esq. Circuito Interior. Col. Santa Maria la Ribera. Cp. 06400,Supermercado / Tienda de Autoservicio,11,19.455788,-99.162735
+69,Central de Abasto,Abarrotera San Jorge,Blvd. Hermanos Aldama No. 4102 (int. Modulo I Loc. 11). Int. Ceda León. Col. Ciudad Industrial. Cp. 37490,Central de Abasto,38,21.075152,-101.684975
+70,Central de Abasto,Abarrotes Casa Vargas (ecatepec),Avenida Central. Esq. Jose Lopez Portillo S/n Bod 314 Nave C. Col. Santa Cruz Venta de Carpio. Cp. 55060,Central de Abasto,28,19.614073,-99.005579
+71,Central de Abasto,Abarrotes Comercial Treviño,Chapultepec 700 Bodegas 106 y 107. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+72,Central de Abasto,Abarrotes Eco,Nuez 2140. Entre Mandarina y Av. del Mercado (mercado de Abastos). Col. Jardines de la Cruz. Cp. 44950,Central de Abasto,41,20.650348,-103.381964
+73,Central de Abasto,Abarrotes Hermanos Nava Sucursal Mercado Fco. Villa,Blvd. Fco. Villa S/n Bodega 6 Block Aa. Int. Mercado Central de Abastos No. 1. Col. Fracc. Guadalupe. Cp. 34220,Central de Abasto,21,24.038519,-104.630152
+74,Central de Abasto,Abarrotes Paez Hermanos,Chapultepec 700 Bodega 240. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+75,Central de Abasto,Abarrotes Sahuayo Sucursal Central de Abastos,Calle 59 B No. 238. Int. Central de Abastos. Col. Yucalpeten . Cp. 97238,Central de Abasto,67,20.985917,-89.665537
+76,Central de Abasto,Abarrotes Surticoma Sucursal Abastos,Calle 59 B S/n. Int. Central de Abastos por Av. Merida 2000. Col. Yucalpeten. Cp. 97238,Central de Abasto,67,20.986058,-89.664528
+77,Central de Abasto,Abastos Pollería,Betabel S/n. Calle 2 Local 125. Col. Mercado de Abastos. Cp. 44530,Central de Abasto,41,20.655836,-103.385195
+78,Central de Abasto,Aliser Sucursal Mercado de Abasto,Calzada Agustin Olachea Km.. Interior Central de Abasto. Col. Puesta de Sol. Cp. 23090,Central de Abasto,3,24.127617,-110.330054
+79,Central de Abasto,Carniceria Cristina (ecatepec),Avenida Central. Esq. Jose Lopez Portillo S/n Bod 254-256 B. Col. Santa Cruz Venta de Carpio. Cp. 55060,Central de Abasto,28,19.614073,-99.005579
+80,Central de Abasto,Carniceria Division del Norte,Luis Echeverria Alvarez S/n. Esq. Fundadores. Local 55. Int. Central de Abastos. Col. San Ramón. Cp. 25020,Central de Abasto,20,25.422751,-100.968089
+81,Central de Abasto,Carniceria Mr Soria,Blvd. Francisco Villa S/n Bodega 2 Block C. Int. Mercado Central de Abastos No. 1. Col. Fracc. Guadalupe. Cp. 34220,Central de Abasto,21,24.038519,-104.630152
+82,Central de Abasto,Carniceria San Rafael,Calzada Agustin Olachea Km. 3.5. Local 3. Int. Central de Abastos. Col. Puesta del Sol. Cp. 23090,Central de Abasto,3,24.127068,-110.330697
+83,Central de Abasto,Carniceria la Canadiense,Betabel S/n (calle 2 Local 114 y 116). Entre Av. Paseo de la Arboleda y Av. del Mercado (int. Mercado de Abastos 1ra Seccion). Col. Mercado de Abastos. Cp. 44530,Central de Abasto,41,20.655836,-103.385195
+84,Central de Abasto,Carnicería Chuy Sucursal 10,Blvd. Hermanos Aldama No. 4102 (modulo C Complementarios Loc. 43). Int. Ceda León. Col. Ciudad Industrial. Cp. 37490,Central de Abasto,38,21.075152,-101.684975
+85,Central de Abasto,Carnicería Pryca,Chapultepec 700 Bodega 111. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+86,Central de Abasto,Casa Angel (iztapalapa),Eje 6 Sur 560. Local 101 Pasillo 2. Col. San Jose Aculco. Cp. 09410,Central de Abasto,14,19.374706,-99.0973
+87,Central de Abasto,Casa Lucero Abarrotes y Chiles Secos Sucursal Única (iztapalapa),Canal de Río Churubusco S/n. Bodega J 74. Int. Central de Abasto. Col. Central de Abasto. Cp. 09040,Central de Abasto,14,19.37424,-99.090289
+88,Central de Abasto,Casa Vazquez Leyva (iztapalapa),Eje 6 Sur 560. Local 165-c Pasillo 2. Col. San Jose Aculco. Cp. 09410,Central de Abasto,14,19.374706,-99.0973
+89,Central de Abasto,Central de Abasto,Av. Mahatma Gandhi S/n. Salida a México. Col. Central de Abasto. Cp. 20280,Central de Abasto,1,21.832072,-102.292976
+90,Central de Abasto,Central de Abasto (iztapalapa),Prol. Eje 6 Sur 520. Esq. Canal de Apatlaco. Col. Ejidos del Moral. Cp. 09030,Central de Abasto,14,19.378897,-99.086721
+91,Central de Abasto,Central de Abasto Ecatepec,Av. Central con Blvd. José Lopez Portillo S/n. Entre Av. de las Bombas y Lechería Texcoco. Col. Santa Cruz Venta de Carpio. Cp. 55060,Central de Abasto,28,19.614073,-99.005579
+92,Central de Abasto,Central de Abasto Sucursal Villahermosa,Perif. Carlos Pellicer Camara S/n. Int. Central de Abasto. Col. Carrizal. Cp. 86108,Central de Abasto,61,17.989701,-92.965351
+93,Central de Abasto,Central de Abasto de Merida,Calle 132 No. 241. Int. Central de Abastos. Col. Yucalpeten. Cp. 97238,Central de Abasto,67,20.986073,-89.664367
+94,Central de Abasto,Central de Abastos,Blvd. Hermanos Aldama No. 4102. Int. Ceda León. Col. Ciudad Industrial. Cp. 37490,Central de Abasto,38,21.075152,-101.684975
+95,Central de Abasto,Central de Abastos,Calzada Agustin Olachea Km. 3.5. Int. Central de Abastos. Col. Puesta del Sol. Cp. 23090,Central de Abasto,3,24.127068,-110.330697
+96,Central de Abasto,Central de Abastos,Chapultepec 700. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+97,Central de Abasto,Central de Abastos,Luis Echeverria Alvarez S/n. Esq. Fundadores. Central de Abastos. Col. San Ramón. Cp. 25020,Central de Abasto,20,25.422751,-100.968089
+98,Central de Abasto,Centro de Carnes Garcia,Luis Echeverria Alvarez S/n. Esq. Fundadores. Local 32. Int. Central de Abastos. Col. San Ramón. Cp. 25020,Central de Abasto,20,25.422751,-100.968089
+99,Central de Abasto,Cremeria Kesos y Kosas,Chapultepec 700 Bodega 238. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+100,Central de Abasto,Cremeria Quessisimo,Calzada Agustin Olachea Km. 3.5. Int. Central de Abastos. Col. Puesta del Sol. Cp. 23090,Central de Abasto,3,24.127068,-110.330697
+101,Central de Abasto,Cremeria Salchilacteos,Luis Echeverria Alvarez S/n. Esq. Fundadores. Local 45. Int. Central de Abastos. Col. San Ramón. Cp. 25020,Central de Abasto,20,25.422751,-100.968089
+102,Central de Abasto,Cremeria Santa Fe,Betabel S/n (calle 3 Local 304 y 306 Bloque B). Esq. Avenida Lazaro Cardenas (int. Mercado de Abastos). Col. Mercado de Abastos. Cp. 44530,Central de Abasto,41,20.655836,-103.385195
+103,Central de Abasto,Cremeria Zapopan,Calzada Agustin Olachea Km. 3.5. Local 1. Int. Central de Abastos. Col. Puesta del Sol. Cp. 23090,Central de Abasto,3,24.127068,-110.330697
+104,Central de Abasto,Cremeria de Alba Sucursal Central de Abasto,Av. Mahatma Gandhi S/n. Block C Local 1 y 2. Int. Central de Abasto Aguascalientes. Col. Central de Abasto. Cp. 20280,Central de Abasto,1,21.832072,-102.292976
+105,Central de Abasto,Cremería Mas Queso,Luis Echeverria Alvarez S/n. Esq. Fundadores. Local 73 y 74. Int. Central de Abastos. Col. San Ramón. Cp. 25020,Central de Abasto,20,25.421017,-100.970143
+106,Central de Abasto,Especias Gil,Blvd. Francisco Villa S/n Bodega 7 Block Aaa. Int. Mercado Central de Abastos No. 1. Col. Fracc. Guadalupe. Cp. 34220,Central de Abasto,21,24.038519,-104.630152
+107,Central de Abasto,Especias Moy,Del Mercado 1185. Entre Lazaro Cardenas y Calle Oriente (mercado de Abastos). Col. Mercado de Abastos. Cp. 44530,Central de Abasto,41,20.655261,-103.380339
+108,Central de Abasto,Franco Solo Calidad Sucursal Central de Abasto,Av. Mahatma Gandhi S/n. Block H Local 20. Int. Central de Abasto Aguascalientes. Col. Central de Abasto. Cp. 20280,Central de Abasto,1,21.832072,-102.292976
+109,Central de Abasto,Granos y Semillas la Mexicana Sucursal Abastos,Calle 59 B No. 366. Int. Central de Abastos. Col. Yucalpeten. Cp. 97238,Central de Abasto,67,20.986073,-89.664367
+110,Central de Abasto,Granos y Semillas la Morena,Calle 59 B No. 361 a. Int. Central de Abastos. Col. Yucalpeten. Cp. 97238,Central de Abasto,67,20.986073,-89.664367
+111,Central de Abasto,Grupo Zorro Abarrotero S.A. de C.V. (iztapalapa),Eje 6 Sur 560. Pasillo G-h Anden H Local 2b. Col. Ejido del Moral. Cp. 09032,Central de Abasto,14,19.374706,-99.0973
+112,Central de Abasto,Impulsora Sahuayo,Rio Churubusco S/n Esq. Canal de Apatlaco Pasillo F. Zona 1 Locales F26 y F28. Central de Abasto Iztapalapa. Col. Ejido del Moral. Cp. 09040,Central de Abasto,14,19.375462,-99.087976
+113,Central de Abasto,La Gallina Feliz,Del Mercado 1097. Esq. Avenida Lazaro Cardenas (mercado de Abastos). Col. Mercado de Abastos. Cp. 44530,Central de Abasto,41,20.656556,-103.380111
+114,Central de Abasto,La Ii (iztapalapa),Central de Abastos de Iztpa. Pas. G-h Anden H Bedega 26. Col. Ejido del Moral. Cp. 09410,Central de Abasto,14,19.374706,-99.0973
+115,Central de Abasto,La Molinera (iztapalapa),Eje 6 Sur 560. Local 132 Pasillo 2. Col. San Jose Aculco. Cp. 09410,Central de Abasto,14,19.374706,-99.0973
+116,Central de Abasto,La Molinera (iztapalapa),Eje 6 Sur 560. Local 176 Pasillo 2. Col. San Jose Aculco. Cp. 09410,Central de Abasto,14,19.374706,-99.0973
+117,Central de Abasto,La Norteña (ecatepec),Avenida Central. Esq. Jose Lopez Portillo S/n Bod 251 Nave B. Col. Santa Cruz Venta de Carpio. Cp. 55060,Central de Abasto,28,19.614073,-99.005579
+118,Central de Abasto,La Surtidora (ecatepec),Avenida Central. Esq. Jose Lopez Portillo S/n Bod 249 Nave B. Col. Santa Cruz Venta de Carpio. Cp. 55060,Central de Abasto,28,19.614073,-99.005579
+119,Central de Abasto,Ldr el Mundo del Queso,Chapultepec 700 Bodega 56. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+120,Central de Abasto,Los Canastos Sucursal Matriz,Blvd. Fco. Villa S/n Bodega 8 Block B . Int. Mercado Central de Abastos No. 1. Col. Fracc. Guadalupe. Cp. 34220,Central de Abasto,21,24.038519,-104.630152
+121,Central de Abasto,Maxi Carnes Sucursal Abastos,Calle 59 B No. 351. Int. Central de Abastos. Col. Yucalpeten. Cp. 97238,Central de Abasto,67,20.986073,-89.664367
+122,Central de Abasto,Mercado Abastos,Betabel S/n. Entre Paseo de la Arboleda y del Mercado (mercado de Abastos). Col. Mercado de Abastos. Cp. 44530,Central de Abasto,41,20.655836,-103.385195
+123,Central de Abasto,Mercado Central de Abastos No. 1,Blvd. Fco. Villa S/n. Int. Mercado Central de Abastos No. 1. Col. Fracc. Guadalupe. Cp. 34220,Central de Abasto,21,24.038519,-104.630152
+124,Central de Abasto,Mini Super (ecatepec),Avenida Central S/n. Nave H Bodega 2. Esq. Blvd. Adolfo López Portillo (interior Central de Abasto). Col. Santa Cruz Venta de Carpio. Cp. 55060,Central de Abasto,28,19.614073,-99.005579
+125,Central de Abasto,Nutricarnes,Pasillo 2(i-j) Local 168. Esq. con Canal de Apatlaco. Col. Ejido del Moral. Cp. 09030,Central de Abasto,14,19.374706,-99.0973
+126,Central de Abasto,Pacic Central de Abasto Aguascalientes,Av. Mahatma Gandhi S/n. Salida a México. Col. Central de Abasto. Cp. 20280,Central de Abasto,1,21.832072,-102.292976
+127,Central de Abasto,Pacic Central de Abasto Iztapalapa,Av. Canal de Río Churubusco S/n. Col. Central de Abasto. Cp. 09040,Central de Abasto,14,19.379432,-99.08789
+128,Central de Abasto,Pacic Central de Abasto Monterrey,Chapultepec 700. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+129,Central de Abasto,Pacic Central de Abasto Mérida,Calle 132 No. 241. Col. Yucalpeten. Cp. 97238,Central de Abasto,67,20.986073,-89.664367
+130,Central de Abasto,Pacic Central de Abasto la Paz,Calzada Agustin Olachea Km. 3.5. Entre Tonatiuh y Tuparam. Col. Puesta del Sol. Cp. 23090,Central de Abasto,3,24.127068,-110.330697
+131,Central de Abasto,Pacic Mercado Central de Abastos No. 1,Blvd. Francisco Villa S/n. Int. Mercado Central de Abastos No. 1. Col. Fracc. Guadalupe. Cp. 34220,Central de Abasto,21,24.038519,-104.630152
+132,Central de Abasto,Plasticos y Semillas Cabrera,Calzada Agustin Olachea Km. 3.5. Local 6. Int. Central de Abastos. Col. Puesta del Sol. Cp. 23090,Central de Abasto,3,24.127068,-110.330697
+133,Central de Abasto,Polleria el Pollito,Calle 2 y 4. Int. Central de Abastos. Col. Mercado de Abastos. Cp. 44530,Central de Abasto,41,20.65639,-103.38189
+134,Central de Abasto,Ricos Moles Conchita (ecatepec),Avenida Central Nave B Bodega 24. Central de Abasto Ecatepec. Col. Santa Cruz Venta de Carpio. Cp. 55065,Central de Abasto,28,19.614073,-99.005579
+135,Central de Abasto,San Gabriel Abastecedora de Carnes,Chapultepec 700 Bodega 70. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+136,Central de Abasto,San Mateo Granos y Semillas,Chapultepec 700 Bodega 72. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+137,Central de Abasto,Scorpion,Av. Central S/n. Nave D. L-428. Esq. Blvd. Adolfo López Portillo (interior Central de Abasto Ecatepec). Col. Santa Cruz Venta de Carpio. Cp. 55060,Central de Abasto,28,19.61803,-99.004454
+138,Central de Abasto,Scorpión,Av. Central S/n Nave C Bodega 316 y 318. Central de Abasto Ecatepec. Col. Santa Cruz Venta de Carpío. Cp. 05506,Central de Abasto,28,19.614149,-99.005544
+139,Central de Abasto,Semillas Crismag Sucrsal Central de Abasto,Perif. Carlos Pellicer Camara S/n. Nave 2. Bodega 23. 24 y 25. Int. Central de Abasto. Col. Carrizal. Cp. 86108,Central de Abasto,61,17.989701,-92.965351
+140,Central de Abasto,Semillas Grupo Luisfer Sucursal Central de Abasto,Perif. Carlos Pellicer Camara S/n. Nave 1. Bodega 12. Int. Central de Abasto. Col. Carrizal. Cp. 86108,Central de Abasto,61,17.989701,-92.965351
+141,Central de Abasto,Semillas Rg,Chapultepec 700 Bodega 113. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+142,Central de Abasto,Semillas la Providencia,Calzada Agustin Olachea Km. 3.5. Local 8. Int. Central de Abastos. Col. Puesta del Sol. Cp. 23090,Central de Abasto,3,24.127068,-110.330697
+143,Central de Abasto,Semillas y Cereales el Cipres Sucursal Central de Abasto,Av. Mahatma Gandhi S/n. Block C Local 20 Y21. Interior Central de Abasto Aguascalientes. Col. Central de Abasto. Cp. 20280,Central de Abasto,1,21.832072,-102.292976
+144,Central de Abasto,Sukarne Sucursal Mercado Central de Abastos No. 1,Blvd. Francisco Villa S/n. Int. Mercado Central de Abastos No. 1. Col. Fracc. Guadalupe. Cp. 34220,Central de Abasto,21,24.038519,-104.630152
+145,Central de Abasto,Super Carniceria San Juan Sucursal Central de Abasto,Av. Mahatma Gandhi S/n. Block B Local del 5 al 7. Int. Central de Abasto de Aguascalientes. Col. Central de Abasto. Cp. 20280,Central de Abasto,1,21.832072,-102.292976
+146,Central de Abasto,Super Cheo,Chicalote 2528 B. Entre Paseo de la Arboleda y del Mercado (int. Mercado de Abastos 1ra Seccion). Col. Mercado de Abastos. Cp. 45067,Central de Abasto,41,20.652512,-103.3813
+147,Central de Abasto,Super Sanchez Sucursal Central de Abasto,Perif. Carlos Pellicer Camara S/n. Bodega 19 y 20. Int. Central de Abasto. Col. Carrizal. Cp. 86108,Central de Abasto,61,17.989701,-92.965351
+148,Central de Abasto,Surti Tienda Única (iztapalapa),Canal de Río Churubusco S/n. Bodega e 001. Int. Central de Abasto. Col. Central de Abasto. Cp. 09040,Central de Abasto,14,19.374206,-99.090289
+149,Central de Abasto,Un Mundo de Queso,Blvd. Francisco Villa S/n Bodega 3 Block Aaa. Int. Mercado Central de Abastos No. 1. Col. Fracc. Guadalupe. Cp. 34220,Central de Abasto,21,24.038519,-104.630152
+150,Central de Abasto,Viveres la Española Sucursal Central de Abasto,Blvd. Hermanos Aldama No. 4102 (modulo 1 Loc 9). Int. Ceda León. Col. Ciudad Industrial. Cp. 37490,Central de Abasto,38,21.075152,-101.684975
+151,Central de Abasto,Zorro Sucursal Zq6,Rio Churubusco S/n Bodega Q6 Pasillo I-j. Esq. Canal de Apatlaco (interior Ceda Iztapalapa). Col. Ejido del Moral. Cp. 09030,Central de Abasto,14,19.374728,-99.097935
+152,Central de Abasto,¡que Pollo!,Chapultepec 700 Bodega 101. Int. Central de Abastos Monterrey. Col. Central de Abastos. Cp. 67140,Central de Abasto,48,25.666731,-100.264491
+153,Chedraui,Chedraui,Tulum 260 Sm. 7 Mz. 4 y 9. Plaza las Americas. Col. Centro. Cp. 77500,Supermercado / Tienda de Autoservicio,56,21.145757,-86.824104
+154,Chedraui,Chedraui Selecto Sucursal la Paz Colima,Madero S-n. Entre Colima y Abasolo. Col. Pueblo Nuevo. Cp. 23060,Supermercado / Tienda de Autoservicio,3,24.143278,-110.331394
+155,Chedraui,Chedraui Sucursal Acapulco Costera Hamacas,Av. Costera Miguel Alemán 243. Esq. Tadeo Arredondo Villanueva. Col. Centro. Cp. 39300,Supermercado / Tienda de Autoservicio,39,16.853654,-99.900318
+156,Chedraui,Chedraui Sucursal Aguascalientes,Blvd. Jose Ma. Chavez 1809. Entre Valente Quintana y Angel Gzlz.. Col. Prados de Villasunción. Cp. 20280,Supermercado / Tienda de Autoservicio,1,21.854349,-102.294259
+157,Chedraui,Chedraui Sucursal Altozano Morelia,Av. Montaña Monarca 1000. Entre Av. Paseo Altozano y Av. Juan Pablo Ii. Col. Altozano. Cp.58350,Supermercado / Tienda de Autoservicio,45,19.674391,-101.161778
+158,Chedraui,Chedraui Sucursal Anfora,Anfora 71. Esq. Eje 1 Norte. Col. Madero. Cp. 15320,Supermercado / Tienda de Autoservicio,17,19.437353,-99.110088
+159,Chedraui,Chedraui Sucursal Apizaco,Carret. Apizaco-huamantla 2407. Int. Plaza Apizaco. Col. la Cienega. Cp. 90347,Supermercado / Tienda de Autoservicio,63,19.412166,-98.133511
+160,Chedraui,Chedraui Sucursal Atizapan,San Mateo 17. Entre Comonfort y Rio Sn Javier. Col. Centro. Cp. 52900,Supermercado / Tienda de Autoservicio,23,19.562065,-99.245189
+161,Chedraui,Chedraui Sucursal Campeche,Gobernadores 418. Entre Venezuela y Argentina. Col. Santa Ana. Cp. 24050,Supermercado / Tienda de Autoservicio,4,19.843213,-90.524974
+162,Chedraui,Chedraui Sucursal Centro,Diaz Miron 400 Entre Abasolo y Paso Troncoso. Col. Centro. Cp. 91700,Supermercado / Tienda de Autoservicio,66,19.190629,-96.13477
+163,Chedraui,Chedraui Sucursal Centro Sur,Blvd. Bernardo Quintana 502. Carr. con Direccion a Centro Civico. Col. Centro Sur. Cp. 76087,Supermercado / Tienda de Autoservicio,55,20.569354,-100.358831
+164,Chedraui,Chedraui Sucursal Cuernavaca Flores Magon,Plan de Ayala (cart. Jiu-cue) Km 1.5 Entre Jacaranda y H. Nacozar. Col. Flores Magon. Cp. 66237,Supermercado / Tienda de Autoservicio,46,18.920935,-99.197705
+165,Chedraui,Chedraui Sucursal Durango (125),Blvd. Domingo Arrieta 601. Entre Teresa de Calcuta y Juan Escutia. Col. el Refugio. Cp. 34170,Supermercado / Tienda de Autoservicio,21,24.011236,-104.661718
+166,Chedraui,Chedraui Sucursal Impulsora Neza,Av. Plaza Central No. 53. Entre Valle de las Zapatas y Plazuela de Andaluciaentre Rubens y Holbein. Col. Plazas de Aragón. Cp. 57139,Supermercado / Tienda de Autoservicio,33,19.482731,-99.036229
+167,Chedraui,Chedraui Sucursal León Poliforum,Blvd. Francisco Villa 105. Esq. Blvd. Adolfo López Mateos. Col. el Tlacoache. Cp. 37500,Supermercado / Tienda de Autoservicio,38,21.113105,-101.65289
+168,Chedraui,Chedraui Sucursal Mina,Fco. Javier Mina S/n Entre Lamberto Castellanos. y Ruiz Cortinez. Col. Centro. Cp. 86000,Supermercado / Tienda de Autoservicio,61,17.997836,-92.920929
+169,Chedraui,Chedraui Sucursal Playa del Carmen Centro,45 Avenida Sur S/n. Esq. Calle 3. Col. Centro. Cp. 77710,Supermercado / Tienda de Autoservicio,57,20.625203,-87.083758
+170,Chedraui,Chedraui Sucursal Plaza America,Benito Juarez 117. Entre Division del Norte y Eucalipto. Col. Exhacienda de Coapa. Cp. 04850,Supermercado / Tienda de Autoservicio,10,19.312707,-99.13542
+171,Chedraui,Chedraui Sucursal Rio Nilo,Rio Nilo 7540. Entre Patria y Camellon. Col. Villas del Oriente. Cp. 45525,Supermercado / Tienda de Autoservicio,43,20.641575,-103.277887
+172,Chedraui,Chedraui Sucursal San Luis Potosi,Nereo Rodriguez Barragan 450. Esq. Barrio de Tlxcala. Col. del Valle. Cp. 78206,Supermercado / Tienda de Autoservicio,58,22.156352,-100.998533
+173,Chedraui,Chedraui Sucursal Selecto Merida,C. 60 No.301 a. Av. Xcumpich X Prol C. 21. Col. Cordemex. Cp. 97110,Supermercado / Tienda de Autoservicio,67,21.030049,-89.629555
+174,Chedraui,Chedraui Sucursal Tuxtla Crystal,Belisario Dominguez 1691. Entre Bugambilias y Ciro Ferrera. Col. Teran. Cp. 29000,Supermercado / Tienda de Autoservicio,5,16.755374,-93.149762
+175,Chedraui,Chedraui Sucursal Upaep (077),9 Poniente No. 1901. 19 Sur y 21 Sur. Col. Barrio de Santiago. Cp. 72000,Supermercado / Tienda de Autoservicio,54,19.047743,-98.214047
+176,Chedraui Selecto,Chedraui Selecto Sucursal Mundo e,Blvd. M. Avila Camacho No. 1007. Interior Plaza Comercial Mundo e. Entre Calle Benito Juarez y Cuauhtemoc. Col. San Lucas Tepetlacalco. Cp. 54055,Supermercado / Tienda de Autoservicio,35,19.525309,-99.230042
+177,Chedraui Selecto,Chedraui Selecto Sucursal Oaxaca Reforma,Heroica Escuela Naval Militar 917. Esq. Alamos. Col. Reforma. Cp. 68050,Supermercado / Tienda de Autoservicio,51,17.078111,-96.708134
+178,Chedraui Selecto,Chedraui Selecto Sucursal Universidad,Universidad 740. Esq. Pilares. Col. Santa Cruz Atoyac. Cp. 03100,Supermercado / Tienda de Autoservicio,9,19.373284,-99.163
+179,City Market,City Market Sucursal Interlomas,Blvd. Magnocentro No. 26 Mz. 1 Lote 2. Int. Magnocentro. Col. San Fernando la Herradura. Cp. 52765,Supermercado / Tienda de Autoservicio,29,19.40647,-99.272067
+180,City Market,City Market Sucursal Solesta,Via Atlixcayotl 4931. Esq. Osa Mayor. Col. Unidad Territorial Atlixcayotl. Cp. 72197,Supermercado / Tienda de Autoservicio,54,19.033302,-98.228414
+181,El Pitico,Pitico Reforma,Calle Naranjos No.407 Esquina Jazmin. Col. Reforma. Cp. 68050,Supermercado / Tienda de Autoservicio,51,17.080579,-96.713419
+182,Farmacia Guadalajara,Farmacia Guadalajara,Blvd Belisario Dominguez 2040 . Entre Laureles y Primavera. Col. Jardines de Tuxtla. Cp. 29020,Farmacias,5,16.755949,-93.151031
+183,Farmacia Guadalajara,Farmacia Guadalajara Sucursal 1454,Reforma 191. Entre Ventura G. Tena y Almada. Col. Balderrama. Cp. 83180,Farmacias,60,29.102709,-110.968883
+184,Farmacia Guadalajara,Farmacia Guadalajara Sucursal 216,5 de Febrero 200 Ote.. Esq. Carlos Leon de la Peña. Col. Centro. Cp. 34000,Farmacias,21,24.024314,-104.663929
+185,Farmacia Guadalajara,Farmacia Guadalajara Sucursal 31 Poniente (1222),31 Poniente 2709. Entre Calle 27 Sur y Calle 29 Sur. Col. Benito Juarez. Cp. 72014,Farmacias,54,19.042917,-98.225747
+186,Farmacia Guadalajara,Farmacia Guadalajara Sucursal 388,Cuauhtemoc 207. Entre 16 de Septiembre y 5 de Febrero. Col. Centro. Cp. 90300,Farmacias,63,19.416414,-98.140097
+187,Farmacia Guadalajara,Farmacia Guadalajara Sucursal Av. Gregorio Mendez,Coronel Greorio Mendez Magaña 1521-b. Alfonso Taracena y Alijadores. Col. Nueva Villahermosa. Cp. 86070,Supermercado / Tienda de Autoservicio,61,17.994024,-92.931147
+188,Farmacia Guadalajara,Farmacia Guadalajara Sucursal Bandera,Revolucion No.845 Esquina Calzada del Ejercito. Col. Analco. Cp. 44450,Farmacias,41,20.665491,-103.333025
+189,Farmacia Guadalajara,Farmacia Guadalajara Sucursal Carranza,Mariano Otero 600. Esq. Venustiano Carranza. Col. Tequisquiapan. Cp. 78230,Farmacias,58,22.150058,-100.993146
+190,Farmacia Guadalajara,Farmacia Guadalajara Sucursal Diaz Miron,Salvador Diaz Miron 2900. Esq. Salubridad. Col. Fraccionamiento Moderno. Cp. 91918,Farmacias,66,19.167175,-96.133507
+191,Farmacia Guadalajara,Farmacia Guadalajara Sucursal Hidalgo,Miguel Hidalgo S/n. Entre Eduardo Gonzalez y P y Morelos. Col. la Merced y Alameda. Cp. 50080,Farmacias,36,19.289809,-99.663308
+192,Farmacia Guadalajara,Farmacia Guadalajara Sucursal Miguel Aleman,Av. Miguel Alemán No. 140. Entre Alvaro Obregón y Josefa Ortíz de Domínguez. Col. Zona Centro. Cp. 37000,Farmacias,38,21.124324,-101.685945
+193,Farmacia Guadalajara,Farmacia Guadalajara Sucursal Misiones,Av. Paseo de la Victoria 3552. Esq. Av. Ejercito Nacional. Col. Partido Senecu. Cp. 32528,Farmacias,7,31.693112,-106.404169
+194,Farmacia Guadalajara,Farmacia Guadalajara Sucursal del Valle,Aguascalientes Pte. 908. Esq. Dinamarca. Col. del Valle 2a. Seccion. Cp. 20080,Farmacias,1,21.876563,-102.318612
+195,Farmacia Guadalajara,Farmacia Guadalajara Sucursal el Sabinal,Carr. Ocotlan-santa Ana 17. Entre Esq. Arquitectos. Col. Ocotlan. Cp. 90100,Farmacias,64,19.317214,-98.216646
+196,Farmacia Guadalajara,Farmacias Guadalajara Sucursal Casa de Justicia,Patricio Trueba y Regil 312. Entre Privada Patricio Trueba y Casa de Justicia. Col. San Rafael. Cp. 24090,Farmacias,4,19.82429,-90.533377
+197,Farmacia San Pablo,Farmacia San Pablo Sucursal Aragón,Bosques de Canakry No. 207. Esq. Av. Universidad Nacional. Col. Bosques de Aragón. Cp. 57170,Farmacias,33,19.478571,-99.051614
+198,Farmacia Yza,Farmacias Yza Sucursal Colosio,Colosio 321. Esq. Prolongacion Allende. Col. San Rafael. Cp. 24001,Farmacias,4,19.831161,-90.540326
+199,Farmacias Especializadas,Farmacias Especializadas Sucursal Cuernavaca,Plan de Ayala 604. Entre Teopanzolco y Piñanonas. Col. Fraccionamiento Jacarandas. Cp. 62420,Farmacias,46,18.924391,-99.222695
+200,Fresko la Comer,Fresko Sucursal la Herradura,Bosques de Moctezuma No. 1-b. Esq. Paseo de la Herradura. Col. Bosques de la Herradura. Cp. 52784,Supermercado / Tienda de Autoservicio,29,19.416881,-99.248822
+201,Fresko la Comer,Fresko la Comer Sucursal Cumbres,Av. Paseo de los Leones 1261. Entre Av. Pedro Infante y Av. Hda. de Peñuelas. Col. Cumbres Mediterráneo. Cp. 64619,Supermercado / Tienda de Autoservicio,49,25.733026,-100.400169
+202,Fresko la Comer,Fresko la Comer Sucursal Fresko Bugambilia,Rio Balsas 2-a. Esq. Vicente Guerrero. Col. Lomas de la Selva. Cp. 62270,Supermercado / Tienda de Autoservicio,46,18.932997,-99.228417
+203,Fresko la Comer,Fresko la Comer Sucursal San Luis Potosí,Blvd. Antonio Rocha Cordero 392. Esq. de la Marquesa. Col. Villantigua. Cp. 78214,Supermercado / Tienda de Autoservicio,58,22.129447,-101.022511
+204,H.e.b.,H e B Sucursal Saltillo Republica,Blvd. Luis Echeverria 851 Casi Esq. Blvd. de los Fundadores. Col. Republica Norte. Cp. 25280,Supermercado / Tienda de Autoservicio,20,25.429962,-100.970321
+205,H.e.b.,H.e.b. Sucursal 2984,Blvd. Adolfo Lopez Mateos 2102. Esq. Blvd. Campestre. Col. Jardines del Moral. Cp. 37160,Supermercado / Tienda de Autoservicio,38,21.146492,-101.684757
+206,H.e.b.,H.e.b. Sucursal San Luis Potosi,Himno Nacional 100. Entre Niño Artillero y Jose Arlegui. Col. Virreyes. Cp. 78240,Supermercado / Tienda de Autoservicio,58,22.146738,-101.014015
+207,H.e.b.,H.e.b. Sucursal San Nicolas,Universidad No. 101 Nte.. Entre Av. Parque Anáhuac y Av. Jorge Treviño. Col. Anáhuac. Cp. 64259,Supermercado / Tienda de Autoservicio,50,25.735586,-100.304031
+208,H.e.b.,Heb Sucursal las Fuentes,Blvd. Hidalgo 101. Esq. Blvd. las Fuentes. Col. las Fuentes. Cp. 88743,Supermercado / Tienda de Autoservicio,62,26.076106,-98.315849
+209,Hipermercado Soriana,Soriana Hiper Sucursal 044,Blvd. Lopez Portillo 1 Entre G. Salinas y R. Robles. Col. Tres Cruces. Cp. 98600,Supermercado / Tienda de Autoservicio,69,22.76247,-102.548028
+210,Hipermercado Soriana,Soriana Hiper Sucursal 197,Miguel Aleman 55. Esq. Blvd. Aeropuerto. Col. Parque Industrial. Cp. 52000,Supermercado / Tienda de Autoservicio,30,19.290063,-99.55324
+211,Hipermercado Soriana,Soriana Hiper Sucursal 20 de Noviembre (35),20 de Noviembre 209 Ote. Entre Carlos Leon de la Peña y Miguel de Cervantes. Col. Centro. Cp. 34000,Supermercado / Tienda de Autoservicio,21,24.026078,-104.662577
+212,Hipermercado Soriana,Soriana Hiper Sucursal 86,Blvd. Luis D. Colosio 501. Int. Plaza del Valle. Col. Venta Prieta Ejido. Cp. 42080,Supermercado / Tienda de Autoservicio,40,20.096742,-98.7619
+213,Hipermercado Soriana,Soriana Hiper Sucursal Acapulco Costera (274),Costera Miguel Aleman 240. Entre Juan S. Cano y Gabriel Aviles. Col. Fraccionamiento Hornos. Cp. 39350,Supermercado / Tienda de Autoservicio,39,16.858598,-99.89027
+214,Hipermercado Soriana,Soriana Hiper Sucursal Aragon (268),Avenida Central 263. Entre Valle de Elba y Valle del Garona. Col. Valle de Aragon. Cp. 55235,Supermercado / Tienda de Autoservicio,28,19.498837,-99.043792
+215,Hipermercado Soriana,Soriana Hiper Sucursal Boca del Rio,Calz. Juan Pablo Ii No. 1350. Ciencias Exactas y Medico M.. Col. Fraccionamiento Sutsem. Cp. 94299,Supermercado / Tienda de Autoservicio,65,19.160524,-96.109202
+216,Hipermercado Soriana,Soriana Hiper Sucursal Campeche Central 971,Av. Central 91. Entre Republica del Salvador y Av. Central. Col. Santa Ana. Cp. 24050,Supermercado / Tienda de Autoservicio,4,19.83747,-90.53483
+217,Hipermercado Soriana,Soriana Hiper Sucursal Cancún (126),Av. Coba Sm. 21 L. 2. Entre Av. Andrés Quintana Roo y Kabah. Col. Centro. Cp. 77500,Supermercado / Tienda de Autoservicio,56,21.153407,-86.843973
+218,Hipermercado Soriana,Soriana Hiper Sucursal Cantil (419),Aztecas 270. Esq. Rey Moctezuma. Col. los Reyes. Cp. 04330,Supermercado / Tienda de Autoservicio,10,19.329484,-99.154197
+219,Hipermercado Soriana,Soriana Hiper Sucursal Centro Maya,Carretera Fed. Chetumal Cancun 2100 Lt. 1. Int. Centro Comercial. Col. Ejido. Cp. 77712,Supermercado / Tienda de Autoservicio,57,20.619229,-87.096498
+220,Hipermercado Soriana,Soriana Hiper Sucursal Cimatario,Ctra. a Huimilpan 1001. Int. del Centro Comercial Plaza del Sol. Col. Plazas del Sol. Iii Seccion. Cp. 76099,Supermercado / Tienda de Autoservicio,55,20.563227,-100.375284
+221,Hipermercado Soriana,Soriana Hiper Sucursal Coapa (tec),Calle Puente No. 186. Esq. Prolongación. Col. Amsa. Cp. 14380,Supermercado / Tienda de Autoservicio,16,19.285731,-99.137824
+222,Hipermercado Soriana,Soriana Hiper Sucursal Consulado (418),Rio Consulado 2355. Esq. Carlos Marx. Col. Simon Bolivar. Cp. 15410,Supermercado / Tienda de Autoservicio,17,19.449572,-99.100376
+223,Hipermercado Soriana,Soriana Hiper Sucursal Coss,Blvd. Francisco Coss S/n. Isidro Lopez Zertuche y Purcell. Col. Zona Centro. Cp. 25000,Supermercado / Tienda de Autoservicio,20,25.435185,-101.003065
+224,Hipermercado Soriana,Soriana Hiper Sucursal Cuitlahuac (253),Cuitlahuac 372. Entre Pantaco y Rabai. Col. Jardín Azpetia. Cp. 02530,Supermercado / Tienda de Autoservicio,8,19.470441,-99.170551
+225,Hipermercado Soriana,Soriana Hiper Sucursal Echegaray (260),Via Gustavo Baz 250. Esq. Hacienda de la Encarnacion. Col. Hacienda de Echegaray. Cp. 53300,Supermercado / Tienda de Autoservicio,32,19.491341,-99.227567
+226,Hipermercado Soriana,Soriana Hiper Sucursal Floresta,Paseo de la Armada 430 Entre Paseo Floresta Ote. y Miguel Aleman. Col. Malibran. Cp. 91947,Supermercado / Tienda de Autoservicio,66,19.163107,-96.13728
+227,Hipermercado Soriana,Soriana Hiper Sucursal Fuentes Mares,Blvd. Jose Fuentes Mares 300. Esq. Independencia. Col. Santa Rosa 10o. Sector. Cp. 31050,Supermercado / Tienda de Autoservicio,6,28.621375,-106.049685
+228,Hipermercado Soriana,Soriana Hiper Sucursal Gran Terraza Coapa,Calz. Acoxpa 1666 Entre Canal de Miramontes y Av. División del Norte. Col. Ejidos de Villacoapa. Cp. 14390,Supermercado / Tienda de Autoservicio,16,19.294331,-99.129139
+229,Hipermercado Soriana,Soriana Hiper Sucursal Guadalajara,Rafael Sancio 55. Entre Debussy y Juan Sebastiab Bach. Col. Residencial la Estancia. Cp. 45030,Supermercado / Tienda de Autoservicio,44,20.67571,-103.42897
+230,Hipermercado Soriana,Soriana Hiper Sucursal Iztapalapa (262),Ermita Iztapalapa 1863. Esq. San Lorenzo. Col. los Angeles. Cp. 09830,Supermercado / Tienda de Autoservicio,14,19.350303,-99.074585
+231,Hipermercado Soriana,Soriana Hiper Sucursal Lopez Mateos,Peri. C. Amaya 2125. Entre a. L. Mateos. y Blvd. Oscar F.. Col. Partido Iglesias. Cp. 32380,Supermercado / Tienda de Autoservicio,7,31.711804,-106.452212
+232,Hipermercado Soriana,Soriana Hiper Sucursal Malecon 30,Blvd. Mariano Escobedo Oriente 3002. Entre Bulevar Mariano Escobedo y Malecón. Col. el Tlacoache. Cp. 37500,Supermercado / Tienda de Autoservicio,38,21.107162,-101.660872
+233,Hipermercado Soriana,Soriana Hiper Sucursal Mixcoac (250),Miguel Angel Buonarroti 170. Esq. San Antonio. Col. Mixcoac. Cp. 03910,Supermercado / Tienda de Autoservicio,9,19.385018,-99.188852
+234,Hipermercado Soriana,Soriana Hiper Sucursal Miyana (252),Ejercito Nacional 769. Esq. Moliere. Col. Polanco. Cp. 11529,Supermercado / Tienda de Autoservicio,15,19.43861,-99.199841
+235,Hipermercado Soriana,Soriana Hiper Sucursal No. 74,Blvd. Ocotlan No. 20 Carr. Sta. Ana Ocotlan Esq. Volcanes. Col. Ocotlan. Cp. 90100,Supermercado / Tienda de Autoservicio,64,19.31713,-98.221111
+236,Hipermercado Soriana,Soriana Hiper Sucursal Oaxaca (105),Avenida Jorge L Tamayo # 500. Esq. Av. Universidad. Col. Ex Hacienda Candiani. Cp. 68130,Supermercado / Tienda de Autoservicio,51,17.043637,-96.714849
+237,Hipermercado Soriana,Soriana Hiper Sucursal Pabellon Azcapotzalco,Av. Aquiles Serdan 400. Esq. Camino a Nextengo. Col. Nextengo. Cp. 02070,Supermercado / Tienda de Autoservicio,8,19.473202,-99.189433
+238,Hipermercado Soriana,Soriana Hiper Sucursal Parque Delta (397),Cuauhtemoc 462. Col. Piedad Narvarte. Cp. 03000,Supermercado / Tienda de Autoservicio,9,19.402604,-99.155099
+239,Hipermercado Soriana,Soriana Hiper Sucursal Perinorte (281),Circuito Hacienda de Sierra Vieja Mz. 32 Lt. 1. Entre Hda. Sierra Vieja y Hda. del Parque. Col. Hacienda del Parque. Cp. 54769,Supermercado / Tienda de Autoservicio,27,19.601616,-99.190592
+240,Hipermercado Soriana,Soriana Hiper Sucursal Plaza Canek 110,Jacinto Canek 277 C. Esq. Av. 128 Plaza Canek. Col. Frac. Yucalpeten. Cp. 97248,Supermercado / Tienda de Autoservicio,67,20.990601,-89.662171
+241,Hipermercado Soriana,Soriana Hiper Sucursal Poliforum,Blvd. Andrés Serra Rojas 250. Esq. Blvd. Ángel Albino Corzo. Col. el Retiro. Cp. 29040,Supermercado / Tienda de Autoservicio,5,16.74855,-93.081344
+242,Hipermercado Soriana,Soriana Hiper Sucursal Rio,Paseo de los Heroes 95. Centro Comercial Plaza Río. Col. Zona Rio. Cp. 22010,Supermercado / Tienda de Autoservicio,2,32.52737,-117.021026
+243,Hipermercado Soriana,Soriana Hiper Sucursal Rio Nilo,Rio Nilo 1000. Esq. Patria. Col. Lomas del Nilo. Cp. 44860,Supermercado / Tienda de Autoservicio,43,20.644516,-103.280736
+244,Hipermercado Soriana,Soriana Hiper Sucursal San Marcos,Convencion S/n. Entre Carlos Sagredo y Fundicion. Col. San Cayetano. Cp. 20010,Supermercado / Tienda de Autoservicio,1,21.895718,-102.310368
+245,Hipermercado Soriana,Soriana Hiper Sucursal Sol Tuxtla Gutierrez,5a Norte Poniente 2650. Esq. Libramiento Norte. Col. 1o. de Mayo. Cp. 29000,Supermercado / Tienda de Autoservicio,5,16.762938,-93.13955
+246,Hipermercado Soriana,Soriana Hiper Sucursal Soriana Río 293,Solidaridad 350. Esq. Soriana Río. Col. Felix Ireta. Cp. 58070,Supermercado / Tienda de Autoservicio,45,19.68874,-101.18638
+247,Hipermercado Soriana,Soriana Hiper Sucursal Tacubaya (257),Gobernador General Jose Moran 3. Entre Gobernador Vicente Eguia y Gobernador Ignacio Esteva. Col. San Miguel Chapultepec. Cp. 11850,Supermercado / Tienda de Autoservicio,15,19.409108,-99.183761
+248,Hipermercado Soriana,Soriana Hiper Sucursal Vado del Rio,Blvd. Paseo Rio Sonora Norte 218. Col. Proyecto Rio Sonora. Cp. 83000,Supermercado / Tienda de Autoservicio,60,29.064224,-110.967512
+249,Hipermercado Soriana,Soriana Hiper Sucursal Zapata,Blvd. Emiliano Zapata S/n.. Esq. Manuel J. Clouthier. Col. Francisco Villa. Cp. 80180,Supermercado / Tienda de Autoservicio,59,24.791079,-107.423672
+250,Hipermercado Soriana,Soriana Hiper Sucursal del Rio,Americo Villarreal 136. Entre Ayuntamiento y Paseo de las Jacaran. Col. Antonio J. Bermudez. Cp. 88727,Supermercado / Tienda de Autoservicio,62,26.055973,-98.291343
+251,Hipermercado Soriana,Soriana Hiper Sucursal la Paz Bc,Forjadores de Sud California No 4390. Esq. Luis Donaldo Colosio. Col. Centro. Cp. 23000,Supermercado / Tienda de Autoservicio,3,24.125121,-110.311812
+252,Hipermercado Soriana,Soriana Hiper Sucursal la Villa (255),Calz. de Guadalupe 192. Esq. Misterios. Col. Vallejo. Cp. 07870,Supermercado / Tienda de Autoservicio,12,19.464602,-99.125366
+253,Hipermercado Soriana,Soriana Híper Sucursal Lincoln (10),Abraham Lincoln S/n. Entre Jose e. Gonzalez y San Fernando. Col. Mitras Norte. Cp. 64320,Supermercado / Tienda de Autoservicio,49,25.715014,-100.348923
+254,Hipermercado Soriana,Soriana Híper Sucursal Villahermosa Guayabal,Carlos Pellicer Camara S/n. Esq. Paseo Usumacinta y Periferico. Col. Guayabal. Cp. 86090,Supermercado / Tienda de Autoservicio,61,18.00156,-92.95895
+255,La Comer,Lacomer,Av. Camelinas 3315. Centro Comercial Plaza Morelia. Col. Ocolusen. Cp. 58270,Supermercado / Tienda de Autoservicio,45,19.688534,-101.150254
+256,La Comer,Lacomer Sucursal Coyoacán,Av. Miguel Ángel de Quevedo No. 443. Entre Av. Melchor Ocampo y Psi. Col. Monte de Piedad. Cp. 04310,Supermercado / Tienda de Autoservicio,10,19.345444,-99.172181
+257,La Comer,Lacomer Sucursal Insurgentes (002),Perpetua 35. Esq. Insurgentes Sur. Col. San Jose Insurgentes. Cp. 03900,Supermercado / Tienda de Autoservicio,9,19.366903,-99.181344
+258,La Comer,Lacomer Sucursal Queretaro Estadio,Luis M. Vega y Monroy 1300. Esq.cimatario . Col. Cimatario. Cp. 76090,Supermercado / Tienda de Autoservicio,55,20.577804,-100.373626
+259,La Comer,Lacomer Sucursal Santa Maria la Ribera,Nogal 212. Esq. Carpio. Col. Santa Maria la Ribera. Cp. 06400,Supermercado / Tienda de Autoservicio,11,19.450874,-99.16366
+260,La Comer,Lacomer Sucursal el Dorado,Atenas 106. Esq. Boulevard de los Continentes. Col. Valle Dorado. Cp. 54020,Supermercado / Tienda de Autoservicio,35,19.552177,-99.209474
+261,La Comer,Lacomer Sucursal el Olivar,De las Torres 446. Entre San Pablo y San Pedro. Col. San Jose del Olivar. Cp. 01770,Supermercado / Tienda de Autoservicio,19,19.33546,-99.227253
+262,Ley,Ley Sucursal Blvd. Kino,Blvd. Eusebio Kino y Revolucion S/n. Esq. Revolucion. Col. Cinco de Mayo. Cp. 83270,Supermercado / Tienda de Autoservicio,60,29.097565,-110.949496
+263,Ley,Ley Sucursal Hidalgo (1102),Blvd. Hidalgo No. 1405. Entre Blvd. Campespre y del Avio. Col. Fracc. de los Gómez. Cp. 37148,Supermercado / Tienda de Autoservicio,38,21.148746,-101.673078
+264,Ley,Ley Sucursal Juventud (1110),Blvd. de la Juventud 1110. Entre Galdomio y Paladio. Col. Luis Echeverria. Cp. 35250,Supermercado / Tienda de Autoservicio,21,24.031904,-104.62836
+265,Ley,Ley Sucursal Ley Praderas,Blvd. Valdez Sanchez 659 Entre Abasolo y Dionisio Garcia Fuentes. Col. las Praderas. Cp. 25290,Supermercado / Tienda de Autoservicio,20,25.436219,-100.985308
+266,Ley,Ley Sucursal Otay (1051),Blvd. Lazaro Cardenas y Calz. Tecnologico S/n. Col. Hipodromo. Cp. 22390,Supermercado / Tienda de Autoservicio,2,32.532672,-116.953121
+267,Ley,Ley Sucursal Tres Ríos,Teofilo Noris 1421. Frente a Plaza Forum. Col. Desarrollo Urbano Tres Ríos. Cp. 80020,Supermercado / Tienda de Autoservicio,59,24.81447,-107.40377
+268,Ley,Ley Sucursal Vado del Rio,Periferico Poniente. Esq. Vado del Rio. Col. Proyecto Rio Sonora. Cp. 83000,Supermercado / Tienda de Autoservicio,60,29.066052,-110.969103
+269,Ley,Ley Sucursal la Paz 1079,Agustin Olachea 595. Esq. Tenochtitlan. Col. Puesta del Sol. Cp. 23070,Supermercado / Tienda de Autoservicio,3,24.125375,-110.33276
+270,Ley Express,Ley Express Sucursal Lola Beltran,Lola Beltran 2892. Entre Calle Voluntad y Calle Montecarlo. Col. Juntas de Humaya. Cp. 80050,Supermercado / Tienda de Autoservicio,59,24.816621,-107.426316
+271,Mega Soriana,Mega Soriana,Artilleros de 47 No. 1520. Entre Enrique Ramirez y Curtidores. Col. Chapultepec Oriente. Cp. 58260,Supermercado / Tienda de Autoservicio,45,19.690208,-101.161756
+272,Mega Soriana,Mega Soriana Sucursal 934,Ejercito Mexicano 102. Entre Quintin Arauz y Velodromo de la Ciudad Deportiva. Col. Atasta de Serra. Cp. 86100,Supermercado / Tienda de Autoservicio,61,17.979685,-92.943815
+273,Mega Soriana,Mega Soriana Sucursal Aguascalientes,Aguascalientes Nte. 802. Esq. Blvd. a Zacatecas. Col. Trojes de Alonso. Cp. 20116,Supermercado / Tienda de Autoservicio,1,21.916001,-102.290779
+274,Mega Soriana,Mega Soriana Sucursal Aragon,Avenida Central S/n. Esq. Blvd. Bosques de las Naciones. Col. Bosques de Aragon. Cp. 57170,Supermercado / Tienda de Autoservicio,33,19.463971,-99.05624
+275,Mega Soriana,Mega Soriana Sucursal Arboledas,Gustavo Baz 4001. Col. Industrial San Nicolas. Cp. 54030,Supermercado / Tienda de Autoservicio,35,19.547802,-99.207503
+276,Mega Soriana,Mega Soriana Sucursal Coacalco,Lopez Portillo 37. Esq. Entrada Tultepec. Col. Periodistas. Cp. 55700,Supermercado / Tienda de Autoservicio,25,19.636893,-99.113957
+277,Mega Soriana,Mega Soriana Sucursal Leon Insurgentes,Paseo de los Insurgentes No. 1100. Entre Niebla y Blvd. López Mateos Pte.. Col. Jardines del Moral. Cp. 37160,Supermercado / Tienda de Autoservicio,38,21.141389,-101.687397
+278,Mega Soriana,Mega Soriana Sucursal León,Blvd. J. J. Torres Landa Ote. No. 4137. Int. Centro Max. Col. Jardines de Jerez. Cp. 37530,Supermercado / Tienda de Autoservicio,38,21.098934,-101.633559
+279,Mega Soriana,Mega Soriana Sucursal Lopez Portillo (874),Lopez Portillo Mz - 57. 58. 59 y 60. Entre Kabah y Calle 79. Col. Sm. 92. Cp. 77516,Supermercado / Tienda de Autoservicio,56,21.16333,-86.848971
+280,Mega Soriana,Mega Soriana Sucursal Mega Corazon Gran Patio,Paseo Tollocan 52. Esq. 28 de Octubre. Col. Vertice. Cp. 50090,Supermercado / Tienda de Autoservicio,36,19.285124,-99.635772
+281,Mega Soriana,Mega Soriana Sucursal Multiplaza Alamedas,Blvd. Adolfo Lopez Mateos 100 Esq. Paseo de las Alamedas. Col. las Alamedas. Cp. 52970,Supermercado / Tienda de Autoservicio,23,19.552448,-99.241107
+282,Mega Soriana,Mega Soriana Sucursal Playa del Carmen,Constituyentes S/n. Esq. 30 Avenida Norte. Col. Gonzalo Guerrero. Cp. 77710,Supermercado / Tienda de Autoservicio,57,20.632634,-87.074171
+283,Mega Soriana,Mega Soriana Sucursal Plaza San Pedro,Blvd. Nte. Heroes del 5 de Mayo 2410. Blvd. Norte Esq. 15 de Mayo. Col. Fracc. las Hadas. Cp. 72070,Supermercado / Tienda de Autoservicio,54,19.065396,-98.213587
+284,Mega Soriana,Mega Soriana Sucursal San Jeronimo,San Jeronimo 630. Esq. Periferico. Col. San Jeronimo Lidice. Cp. 10200,Supermercado / Tienda de Autoservicio,19,19.330694,-99.210175
+285,Mega Soriana,Mega Soriana Sucursal Tangamanga (878),Dr. Salvador Nava S/n. Esq. Manuel J. Clouthier. Col. Tangamanga. Cp. 78269,Supermercado / Tienda de Autoservicio,58,22.134912,-100.979387
+286,Mega Soriana,Mega Soriana Sucursal la Diana,Farallon del Obispo 216. Entre Navegante Juan Perez y Ruben Figueroa. Col. Farallon. Cp. 39690,Supermercado / Tienda de Autoservicio,39,16.861329,-99.870535
+287,Mega Soriana,Mega Soriana Sucursal la Selva,Vicente Guerrero 205. Entre Pericon y de la Selva. Col. Lomas de la Selva. Cp. 62270,Supermercado / Tienda de Autoservicio,46,18.932109,-99.232111
+288,Mega Soriana,Mega Soriana Sucursal la Viga,Calz. de la Viga 1381. Entre Eje 6 y Porto Alegre. Col. el Retoño. Cp. 09440,Supermercado / Tienda de Autoservicio,14,19.460236,-99.193576
+289,Mega Soriana,Mega Soriana Sucursal la Villa (008),Prol. Calz- de los Misterios No. 62. Esq. Cantera. Col. Guadalupe Tepeyac. Cp. 07840,Supermercado / Tienda de Autoservicio,12,19.489672,-99.118784
+290,Mercado Adolfo Lopez Mateos,Mercado Adolfo Lopez Mateos,Adolfo Lopez Mateos S/n. Entre Clavijero y Plan de Ayala. Col. Centro. Cp. 62000,Mercados,46,18.925991,-99.233172
+291,Mercado Central de Acapulco,Mercado Central de Acapulco,Diego Hurtado de Mendoza S/n. Esq. Constituyentes. Col. Progreso. Cp. 39350,Mercados,39,16.858408,-99.902993
+292,Mercado Emilio Sanchez Piedras,Mercado Emilio Sanchez Piedras,Emilio Sanchez Piedras S/n Esq. Alonso de Escalona. Col. Centro. Cp. 90000,Mercados,64,19.322306,-98.236582
+293,Mercado Malibran,Mercado Malibran,Av. Miguel Alemán No. 2879. Entre Calle 4 y Abelardo Rodríguez. Col. Fracc. Floresta. Cp. 91778,Mercados,66,19.16026,-96.139022
+294,Mercado Miguel Hidalgo,Mercado Miguel Hidalgo,Blvd. Sanchez Taboada 9351. Entre Calz. Independencia y J. Mina. Col. Zona Rio Tijuana. Cp. 22010,Mercados,2,32.527633,-117.025532
+295,Mercado Publico,Carniceria el Bistec de Oro,Calle 4 Locales 101.102 y 103. 1a. Seccion. Col. Mercado de Abastos. Cp. 44530,Mercados,41,20.655926,-103.382904
+296,Mercado Publico,Mercado 16 de Septiembre,Gomez Pedraza S/n. Esq. Sor Juana Ines de la Cruz. Col. Barrio Zopilocalco. Cp. 50050,Mercados,36,19.294861,-99.65165
+297,Mercado Publico,Mercado Aeropuerto,Aeronautica 6910. Esq. Panamericana. Col. Jardines del Aeropuerto. Cp. 32695,Mercados,7,31.61951,-106.4401
+298,Mercado Publico,Mercado Ajusco Montserrat,Reyna Ixtlixóchitl S/n. Entre Mixtecas y Totonacas. Col. Ajusco. Cp. 04300,Mercados,10,19.324007,-99.156967
+299,Mercado Publico,Mercado Alcalde,Liceo Entre Herrera y Cairo y Pino Suarez. Col. Centro Barranquitas. Cp. 44270,Mercados,41,20.681978,-103.346367
+300,Mercado Publico,Mercado Aldama,Josefa Ortiz de Dominguez S/n. Entre Miguel Aleman y Comonfort. Col. Zona Centro. Cp. 37000,Mercados,38,21.122775,-101.685398
+301,Mercado Publico,Mercado Arroyo de la Plata,Calle Arroyo de la Plata S/n. Entre Independencia y Justo Sierra. Col. Centro. Cp. 98000,Mercados,69,22.771099,-102.572428
+302,Mercado Publico,Mercado Benito Juarez,Flores Magon S/n. Entre Casas y Aldama. Col. Centro. Cp. 68000,Mercados,51,17.058487,-96.726388
+303,Mercado Publico,Mercado Benito Juarez,Venustiano Carranza 300. Entre Viaducto Nuevo Hidalgo y Julian Villagrán. Col. Centro. Cp. 42000,Mercados,40,20.130678,-98.730288
+304,Mercado Publico,Mercado Carro Verde,Calle Nueva S/n. Entre Circuito Exterior y Acceso Sur. Col. San Juan de Dios. Cp. 37004,Mercados,38,21.114127,-101.68305
+305,Mercado Publico,Mercado Constitucion,Constitucion 675. Entre Francisco Silva Romero y Privada Catalan. Col. Centro. Cp. 44550,Mercados,41,20.667303,-103.335957
+306,Mercado Publico,Mercado Ejidal,Queretaro S/n. Entre Republica del Salvador y Avenida Central. Col. Santa Ana. Cp. 24050,Mercados,4,19.836345,-90.534611
+307,Mercado Publico,Mercado Francisco I. Madero,Revolucion S/n. Entre Ocampo y Degollado. Col. Centro. Cp. 23000,Mercados,3,24.15842,-110.315521
+308,Mercado Publico,Mercado Garmendia,Domingo Rubi S/n. Esq. Angeles Flores. Col. Centro. Cp. 80000,Mercados,59,24.808279,-107.396078
+309,Mercado Publico,Mercado Genaro Codina,Callejon del Trafico S/n. Entre Independencia y Plaza Genaro Codina. Col. Centro. Cp. 98000,Mercados,69,22.772769,-102.573348
+310,Mercado Publico,Mercado General Emiliano Zapata,Carretera Federal Cuernavaca Mexico S/n. Esq. Av. Universidad. Col. Buena Vista. Cp. 62130,Mercados,46,18.966211,-99.246856
+311,Mercado Publico,Mercado Guillermo Prieto,Carlos Sagredo 615-b. Esq. Guillermo Prieto. Col. Altavista. Cp. 20040,Mercados,1,21.89275,-102.305703
+312,Mercado Publico,Mercado Hidalgo,Hidalgo S/n. Esq. Mier y Teran. Col. Centro. Cp. 78000,Mercados,58,22.154893,-100.976583
+313,Mercado Publico,Mercado Hidalgo,Palmeras S/n. Esq. Emilio Carranza. Col. Reforma. Cp. 68000,Mercados,51,17.068441,-96.725346
+314,Mercado Publico,Mercado Independencia,Lazaro Cardenas S/n. Entre Vicente Santa Maria y Andres del Rio. Col. Centro. Cp. 58000,Mercados,45,19.696411,-101.188852
+315,Mercado Publico,Mercado Jose Maria Pino Suarez,Jose Ma. Pino Suarez. Entre Bastar Zozoya y Amado Nervo. Col. Centro. Cp. 86000,Mercados,61,17.996366,-92.91506
+316,Mercado Publico,Mercado Juarez,Presa de la Amistad 130. Entre Isidro Fabela y 5 de Mayo. Col. Valle Verde. Cp. 50140,Mercados,36,19.27919,-99.640233
+317,Mercado Publico,Mercado Lomas de Casablanca,Avenida 10. Esq. Calle 23. Col. Lomas de Casa Blanca. Cp. 76080,Mercados,55,20.603024,-100.396263
+318,Mercado Publico,Mercado Martinez Dominguez,Porfirio Diaz 403. Entre Anastacio Bustamante y Gral. Francisco Naranjo. Col. Centro. Cp. 66400,Mercados,50,25.755157,-100.294742
+319,Mercado Publico,Mercado Melchor Ocampo,Campeche 69. Entre Medellin y Monterrey. Col. Roma Sur. Cp. 06760,Mercados,11,19.410377,-99.163221
+320,Mercado Publico,Mercado Morelos,General Venustiano Carranza S/n. Entre Jose Luis Alamo y Elena Cardenas. Col. Morelos (primera Seccion). Cp. 50120,Mercados,36,19.27919,-99.668332
+321,Mercado Publico,Mercado Municipal 2,Rafaela Rodriguez S/n. Entre 14 de Abril y 12 de Octubre. Col. Balderrama. Cp. 83180,Mercados,60,29.1043,-110.9726
+322,Mercado Publico,Mercado Municipal No. 1,Matamoros. Entre Elias Calles y Monterrey. Col. Centro. Cp. 83000,Mercados,60,29.078216,-110.952436
+323,Mercado Publico,Mercado Municipal Valentin Gomez Farias,Juan de Dios Robledo 427. Entre Industria y Republica. Col. Blanco y Cuellar. Cp. 44731,Mercados,41,20.67505,-103.312688
+324,Mercado Publico,Mercado Narciso Mendoza,Centenario de la Independencia S/n. Entre Amado Nervo y Felipe Carrillo Puerto. Col. Carolina. Cp. 62190,Mercados,46,18.933019,-99.241394
+325,Mercado Publico,Mercado Nicolas Bravo,Nicolas Bravo S/n. Esq. Guillermo Prieto. Col. Centro. Cp. 23000,Mercados,3,24.155802,-110.3148
+326,Mercado Publico,Mercado Paz Migueles,Proletariado Mexicano S/n. Entre Martires de Cananea y Mexico 68. Col. Unidad Habitacional Infonavit 1o. de Mayo. Cp. 68020,Mercados,51,17.088161,-96.711079
+327,Mercado Publico,Mercado Plaza Abastos Humaya,Enrique Cabrera S/n. Esq. Villa Lombardo Toledano. Col. Infonavit Humaya. Cp. 80020,Mercados,59,24.820717,-107.418848
+328,Mercado Publico,Mercado Principal Pedro Sainz de Baranda,Circuito Baluarte S/n. Entre Tabasco y Costa Rica. Col. Centro. Cp. 24000,Mercados,4,19.842076,-90.533207
+329,Mercado Publico,Mercado Publico Tabasco Avanza,Calle Buena Vista S/n. Francisco J. Mujica y Niños Heroes. Col. Atasta de Serra. Cp. 86100,Mercados,61,17.985254,-92.947224
+330,Mercado Publico,Mercado Rafael Buelna,Hidalgo S/n .esq. Granados. Col. Centro. Cp. 80000,Mercados,59,24.808815,-107.387919
+331,Mercado Publico,Mercado Republica,Reforma 405-a. Entre 16 de Sptiembre y Pedro Montoya. Col. Centro. Cp. 78000,Mercados,58,22.159577,-100.976394
+332,Mercado Publico,Mercado Revolucion,12 de Octubre de 1492 No. 210. Entre Revolucion y Vicente Segura. Col. Revolucion. Cp. 42060,Mercados,40,20.117336,-98.741605
+333,Mercado Publico,Mercado Revolucion San Juan,Plan de Ayala S/n. Entre Revolucion y 20 de Noviembre. Col. Centro. Cp. 58000,Mercados,45,19.705589,-101.184273
+334,Mercado Publico,Mercado San Juan,El Pensil S/n. Casi Esq. Av. Juan Sabines Gutierrez. Col. los Choferes. Cp. 29078,Mercados,5,16.745462,-93.09068
+335,Mercado Publico,Mercado Sanchez Pascuas,Joaquin Amaro S/n. Entre Abraham Castellanos y Quetzalcoatl. Col. Figueroa. Cp. 68000,Mercados,51,17.068441,-96.725346
+336,Mercado Publico,Mercado Victoria de las Democracias,Pimienta S/n. Esq. Toronjil. Col. Ignacio Allende. Cp. 02810,Mercados,8,19.388643,-99.066708
+337,Mercado Publico,Mercado Voy Abastos Sucursal Pradera Dorada,Tecnologico 3145 L-10. Int. de Plaza del Sol. Col. del Marquez. Cp. 32618,Mercados,7,31.700746,-106.425986
+338,Mercado Publico,Mercado de Abastos el Refugio,Nicolas Luna S/n. Entre Batallon San Francisco y Providencia. Col. el Refugio. Cp. 34170,Mercados,21,24.015382,-104.661992
+339,Mercado Publico,Mercado de Samula,Calle 19 S/n. Esq. Calle 8. Col. Samula. Cp. 24090,Mercados,4,19.816301,-90.547794
+340,Mercado Publico,Mercado de San Francisco,Calle 10 No. 72. Esq. Calle 39 a. Col. Barrio de San Francisco. Cp. 24010,Mercados,4,19.850583,-90.522323
+341,Mercado Publico,Mercado de San Roman,Calle 14 S/n. Esq. Prolongacion Allende. Col. Barrio de San Roman. Cp. 24040,Mercados,4,19.83831,-90.544728
+342,Mercado Publico,Mercado de la Cabecera Municipal de Naucalpan,Av. Estacas. Esq. José María Morelos. Col. Naucalpan Centro. Cp. 53000,Mercados,32,19.471476,-99.237171
+343,Mercado Publico,Mercado de la Sierra,Paseo de la Sierra S/n. Paseo de la Sierra Esq. Esperanza Iris. Col. Reforma. Cp. 86080,Mercados,61,17.978909,-92.927804
+344,Mercado Publico,Mercado de los Ancianos,13 Ote Sur L 1067. Entre 8a y 9a Sur. Col. Barrio Santa Cruz. Cp. 29019,Mercados,5,16.736944,-93.093444
+345,Mercado Publico 5 de Mayo,Mercado Publico 5 de Mayo,Calle 4 Norte S/n. Entre Calle 11 Poniente y Calle 12 Poniente. Col. Hidalgo. Cp. 29040,Mercados,5,16.754228,-93.106215
+346,Mercado Soriana,Mercado Soriana Sucursal 226,Carr. Sauceda de la Borda 36. Entre Camino Real y del Derecho. Col. Spauaz. Cp. 98600,Supermercado / Tienda de Autoservicio,69,22.758443,-102.504926
+347,Mercado Soriana,Mercado Soriana Sucursal Atizapan (222),Carretera Progreso Industrial 3. Int. Plaza Punto Atizapan. Col. Ex Hacienda Elpedregal Atizapan. Cp. 52948,Supermercado / Tienda de Autoservicio,23,19.56806,-99.251586
+348,Mercado Soriana,Mercado Soriana Sucursal Azcapotzalco,Azcapotzalco No. 527. Calle Libertad y 16 de Septiembre. Col. Azcapotzalco. Cp. 02000,Supermercado / Tienda de Autoservicio,8,19.47825,-99.187038
+349,Mercado Soriana,Mercado Soriana Sucursal Cd. Azteca (164),Avenida Central 65. Entre Águila y Paricutín. Col. Josefa Ortiz de Dominguez. Cp. 55117,Supermercado / Tienda de Autoservicio,28,19.55169,-99.019634
+350,Mercado Soriana,Mercado Soriana Sucursal Center Plaza,Avenida Central 50. Esq. Hacienda de la Noria. Col. Valle de Anahuac. Cp. 55210,Supermercado / Tienda de Autoservicio,28,19.51595,-99.035037
+351,Mercado Soriana,Mercado Soriana Sucursal H. Colegio Militar (296),Heroico Colegio Militar No. 1010. Entre Naranjos y Sauces. Col. Reforma. Cp. 68050,Supermercado / Tienda de Autoservicio,51,17.080718,-96.712213
+352,Mercado Soriana,Mercado Soriana Sucursal Izcalli,Jorge Jimenez Cantu S/n. Esq. Xaltenco. Col. Cuautitlan Izcalli Norte Infonavit. Cp. 54720,Supermercado / Tienda de Autoservicio,26,19.649396,-99.205278
+353,Mercado Soriana,Mercado Soriana Sucursal Lopez Portillo,Lopez Portillo 90. Casi Esq. Hermenegildo Galeana. Col. Buenavista. Cp. 54944,Supermercado / Tienda de Autoservicio,37,19.62115,-99.162534
+354,Mercado Soriana,Mercado Soriana Sucursal R-1 la Gobernadora (427),Adolfo Lopez Mateos S/n. Esq. la Gobernadora. Col. Industrial Tulpetlac. Cp. 55107,Supermercado / Tienda de Autoservicio,28,19.558491,-99.023802
+355,Mercado Soriana,Mercado Soriana Sucursal San Lorenzo Xalpa (986),Av. San Lorenzo 2171. Entre Nautla y Estrella. Col. San Juan Xalpa. Cp. 09850,Supermercado / Tienda de Autoservicio,14,19.3346,-99.074929
+356,Mercado el Meson Estrella,Mercado el Meson Estrella,Juan Mendez. Entre Ruperto Martinez y Aramberri. Col. Centro. Cp. 64000,Mercados,49,25.676501,-100.316201
+357,Mi Tienda del Ahorro,Mi Tienda del Ahorro Sucursal Aztlan,Av. Solidaridad No. 5151. Esq. Aztlan. Col. Valle del Topo Chico. Cp. 64259,Supermercado / Tienda de Autoservicio,49,25.727025,-100.343019
+358,Minisuper,Abarrey Sucursal Yañez,Gral. Jose Maria Yañez 212. Esq. Av. Tabasco. Col. San Benito. Cp. 83190,Tienda de Conveniencia,60,29.1006,-110.959609
+359,Minisuper,Circle K Sucursal 1079,Triangulo Colegio Militar 113 F. Esq. Santa Rosa. Col. Centro. Cp. 98600,Tienda de Conveniencia,68,22.753404,-102.524111
+360,Minisuper,Circle K Sucursal 1179,Aguirre Laredo 1179. Esq. Plutarco Elias Calles. Col. Partido Escobedo. Cp. 32330,Tienda de Conveniencia,7,31.716401,-106.444344
+361,Minisuper,Circle K Sucursal 7603-urdaneta,Antonio Pigafetta 6 Esq. Gabriel Aviles. Col. Fracc. Hornos. Cp. 39355,Tienda de Conveniencia,39,16.859213,-99.89138
+362,Minisuper,Mi Super Bara Sucursal Mariano Escobedo,Blvd. Mariano Escobedo Pte. No. 503. Esq. Independencia. Col. San Miguel. Cp. 37004,Tienda de Conveniencia,38,21.114618,-101.681733
+363,Minisuper,Minisuper Superette Sucursal 40,Posada Pompa 1588. Esq. Av. Adolfo López Mateos. Col. Melchor Ocampo. Cp. 32250,Tienda de Conveniencia,7,31.720196,-106.450766
+364,Minisuper,Super Willys Sucursal Central Norte,Central Norte 2310. Entre 20 Av. Norte Oriente y Herradura. Col. Pedregal San Antonio. Cp. 29014,Tienda de Conveniencia,5,16.77387,-93.11215
+365,Minisuper,Tienda Merza,Bucareli 732. Entre Calle Obrajeros de Nurio y Tejedores de Aranza. Col. Vasco de Quiroga. Cp. 58230,Tienda de Conveniencia,45,19.70265,-101.17316
+366,Neto (super Precio),Neto Sucursal Fresno,Fresno 1953. Entre Nogal y Naranjo. Col. Fresno Oriente. Cp. 44907,Tienda de Conveniencia,41,20.657255,-103.370076
+367,Neto (super Precio),Neto Sucursal Obregon,27 de Septiembre 519. Entre Cuauhtemoc e Ignacio Lopez Rayon. Col. Obregon. Cp. 37320,Tienda de Conveniencia,38,21.130531,-101.683038
+368,Neto (super Precio),Tiendas Neto Sucursal 2931,Calle 3 Norte No.214. Entre 2 Pte y 4 Pte. Col. la Libertad. Cp. 72130,Tienda de Conveniencia,54,19.071088,-98.235439
+369,Operadora Merco,Merco Sucursal Arramberri (528),Silvestre Arramberri No. 318. Esq. José Mariano Jiménez Sur. Col. Centro. Cp. 64000,Supermercado / Tienda de Autoservicio,49,25.676423,-100.317142
+370,Oxxo,Oxxo Sucursal 5 de Mayo,5 de Mayo No. 309. Esq. Blvd. a. López Mateos. Col. Centro. Cp. 37000,Tienda de Conveniencia,38,21.125166,-101.680533
+371,Oxxo,Oxxo Sucursal Avilés,Av. Cuauhtemoc 146 Esq. Gabriel Avilés. Col. Fracc. Hornos. Cp. 39355,Tienda de Conveniencia,39,16.860044,-99.891685
+372,Oxxo,Oxxo Sucursal Boca del Rio,Palmera S/n. Esq. Almacingo. a Un Costado de Plaza Mocambo. Col. Jardines de Virginia. Cp. 94294,Tienda de Conveniencia,65,19.158778,-96.113558
+373,Oxxo,Oxxo Sucursal Catastro,Calle 51 No. 1. Esq. Adolfo Ruiz Cortinez. Col. Centro. Cp. 24000,Tienda de Conveniencia,4,19.848831,-90.537471
+374,Oxxo,Oxxo Sucursal Catedral,Blvd. 16 de Septiembre 216. Esq. Av. Hidalgo. Col. Centro. Cp. 90300,Tienda de Conveniencia,63,19.41572,-98.13951
+375,Oxxo,Oxxo Sucursal Chapultepec,Chapultepec Sur 613. Esq. Francias. Col. Moderna. Cp. 44190,Tienda de Conveniencia,41,20.666402,-103.368256
+376,Oxxo,Oxxo Sucursal Chicago 505z2,Mártires de Chicago No. 8. Entre Plutón y Dolores Larios. Col. Infonavit 1ro. de Mayo. Cp. 68027,Tienda de Conveniencia,51,17.086093,-96.711613
+377,Oxxo,Oxxo Sucursal Coba,Av. Cobá Mz. 8 Lt. 9 y 11. Entre C. 5 Alcatraces y Av. Tulúm. Col. Sm-22. Cp. 77500,Tienda de Conveniencia,56,21.157802,-86.82672
+378,Oxxo,Oxxo Sucursal Colegio Militar,Av. H.colegio Militar 86. Esq. Begonia. Col. Centro. Cp. 98600,Tienda de Conveniencia,68,22.753793,-102.524468
+379,Oxxo,Oxxo Sucursal Colima,Colima 295. Esq. Aquiles Serdan. Col. Jardines de la Paz. Cp. 23090,Tienda de Conveniencia,3,24.141043,-110.329193
+380,Oxxo,Oxxo Sucursal Colon,Juan de Montoro 101. Esq. Cristobal Colon a Un Costado de Delegación Profeco Aguascalientes. Col. Centro. Cp. 20000,Tienda de Conveniencia,1,21.880475,-102.295306
+381,Oxxo,Oxxo Sucursal Constitucion,Constitucion 166 Nte.. Entre Aquiles y Coronado. Col. Centro. Cp. 34000,Tienda de Conveniencia,21,24.028246,-104.670879
+382,Oxxo,Oxxo Sucursal Corregidora 50 Cr,Circuito Moises Solana No. 128. Esq. Gertrudis Bocanegra. Col. Burocratas. Cp. 76070,Tienda de Conveniencia,55,20.57462,-100.384232
+383,Oxxo,Oxxo Sucursal Esmeralda,17 Sur 508. 17 Esq. Av. Juarez. Col. Barrio de San Sebastian. Cp. 72090,Tienda de Conveniencia,54,19.047069,-98.195797
+384,Oxxo,Oxxo Sucursal Gemelos,Nereo Rodriguez Barragan 1387. Frente a Plaza Gemelos. Col. Polanco. Cp. 78220,Tienda de Conveniencia,58,22.15157,-101.01255
+385,Oxxo,Oxxo Sucursal Heron Ramirez,Heron Ramirez S/n. Esq. Culiacan. Col. Rodriguez. Cp. 88639,Tienda de Conveniencia,62,26.075946,-98.288294
+386,Oxxo,Oxxo Sucursal Moises Saenz,Moises Saenz 608. Esq. Yuriria. Col. Mitras Centro. Cp. 64460,Tienda de Conveniencia,49,25.692353,-100.345734
+387,Oxxo,Oxxo Sucursal Montoro Aguascalientes,Juan de Montoro 201. Esquina Dr. Jesus Diaz de Leon. Col. Centro. Cp. 20000,Tienda de Conveniencia,1,21.880795,-102.294251
+388,Oxxo,Oxxo Sucursal Morelos 2,Jose Maria Morelos y Pavon 222. Entre Ignacio Allende y Francisco I. Madero. a Un Costado de Radio Grupo. Col. Centro. Cp. 20000,Tienda de Conveniencia,1,21.882488,-102.29496
+389,Oxxo,Oxxo Sucursal Nero,Av. Paseo de la Victoria 3560. Esq. Av. Ejercito Nacional. Col. Partido Senecu. Cp. 32528,Tienda de Conveniencia,7,31.693112,-106.404169
+390,Oxxo,Oxxo Sucursal Oriente,Carr. Panamericana 1901. Entre Gpe. Victoria y Vicente Guerrero. Col. Castillo Tielmans. Cp. 29070,Tienda de Conveniencia,5,16.746916,-93.08097
+391,Oxxo,Oxxo Sucursal Rayon Centro,Rayón 202. Entre Independencia y Lerdo de Tejada. Col. Centro. Cp. 50000,Tienda de Conveniencia,36,19.292515,-99.653029
+392,Oxxo,Oxxo Sucursal Tamayo,Rufino Tamayo 1. Esq. Blvd. Cuauhtemoc. Col. Zona Rio. Cp. 22000,Tienda de Conveniencia,2,32.525683,-117.016288
+393,Oxxo,Oxxo Sucursal Tlahuicole,Blvd. Mariano Sanchez 19. Esq. Miguel Hidalgo y Costilla. Col. Blvd. Mariano Sanchez 19. Esq. Miguel Hidalgo y Costilla. Col. Centro,Tienda de Conveniencia,64,19.31741,-98.242711
+394,Oxxo,Oxxo Sucursal Torre Paladio,Av. Costera Miguel Alemán 4 Frente a Galerías Acapulco. Col. Fracc. Magallanes. Cp. 39670,Tienda de Conveniencia,39,16.860691,-99.881745
+395,Oxxo,Oxxo Sucursal Tropicano,Costera Miguel Aleman No 20. Lte12 Manz 91. Esq. Horacio Nelson. Col. Fracc. Costa Azul. Cp. 39850,Tienda de Conveniencia,39,16.845349,-99.848822
+396,Oxxo,Oxxo Sucursal Zocalo,Calle 61 No. 499. Entre 58 y 60. Col. Centro. Cp. 97000,Tienda de Conveniencia,67,20.967576,-89.622745
+397,S Mart,S Mart Sucursal Fuentes Mares,Pacheco 1901. Entre Blvd. Jose Fuentes Mares y Juan Pablo Ii. Col. Fraccionamiento el Marmol. Cp. 31072,Supermercado / Tienda de Autoservicio,6,28.621573,-106.028935
+398,S Mart,S Mart Sucursal Lincoln,Abrham Lincoln 2501. Esq. Av. San José. Col. San Jorge. Cp. 64330,Supermercado / Tienda de Autoservicio,49,25.722114,-100.361207
+399,S Mart,S Mart Sucursal Lopez Mateos,Adolfo Lopez Mateos 2125. Esq. Blvd. Municipio Libre. Col. Reforma. Cp. 32380,Supermercado / Tienda de Autoservicio,7,31.715518,-106.451497
+400,Soriana Express,Soriana Express Sucursal Campeche,Agustín Melgar S/n. Esq. López Portillo (interior Plaza Universidad). Col. Bosques de Campeche. Cp. 24030,Supermercado / Tienda de Autoservicio,4,19.826951,-90.553031
+401,Soriana Super,Soriana Super Sucursal 441,Francisco I. Madero S/n. Esq. Ignacio Zaragoza. Col. Centro. Cp. 86000,Supermercado / Tienda de Autoservicio,61,17.990868,-92.917188
+402,Soriana Super,Soriana Super Sucursal Alameda Iglesias,Av. Ejercito Nacional No.5230. Entre Av. Plutarco Elías Calles y Camino Viejo a San José. Col. Benito Juárez. Cp. 32390,Supermercado / Tienda de Autoservicio,7,31.71169,-106.443397
+403,Soriana Super,Soriana Super Sucursal Central,Paris S/n. Esq. Colon. Col. Zona Centro. Cp. 88500,Supermercado / Tienda de Autoservicio,62,26.085803,-98.271513
+404,Soriana Super,Soriana Super Sucursal Eugenia (279),Eugenia 901. Esq. Gabriel Mancera. Col. del Valle. Cp. 03100,Supermercado / Tienda de Autoservicio,9,19.386065,-99.16417
+405,Soriana Super,Soriana Super Sucursal Libertad (377),Rampa Ruiz Cortinez S/n. Entre Defensores de B.c. y Ferrocarril. Col. Libertad. Cp. 22300,Supermercado / Tienda de Autoservicio,2,32.531085,-117.011188
+406,Soriana Super,Soriana Super Sucursal Toriello (284),Calzada de Tlalpan 4515. Col. Toriello Guerra. Cp. 14050,Supermercado / Tienda de Autoservicio,16,19.294432,-99.156742
+407,Soriana Super,Soriana Super Sucursal del Bosque,Niños Heroes 2546. Entre Inglaterra y la Cauda. Col. Jardines del Bosque. Cp. 44520,Supermercado / Tienda de Autoservicio,41,20.666803,-103.381362
+408,Soriana Super,Soriana Súper Sucursal Cancún Glorieta,Av. Tulum Mz-01. Lt- 37. 38 y 39. Esq. Glorieta Uxmal. Col. S.m. 2. Cp. 77500,Supermercado / Tienda de Autoservicio,56,21.164073,-86.825356
+409,Sumesa,Sumesa Sucursal Arboledas,Calz. de los Jinetes 155. Entre Av. Prolongación Parque de los Pajaros y Retorno del Condor. Col. las Arboledas. Cp. 52950,Supermercado / Tienda de Autoservicio,23,19.559765,-99.219504
+410,Sumesa,Sumesa Sucursal Bajio,Tlacotalpan 266. Esq. Bajio. Col. Roma Sur. Cp. 06760,Supermercado / Tienda de Autoservicio,11,19.403056,-99.165741
+411,Sumesa,Sumesa Sucursal San Angel,Cracovia 97 Esq. Revolucion. Col. San Angel. Cp. 01000,Supermercado / Tienda de Autoservicio,19,19.348299,-99.190362
+412,Super Aki,Super Aki,30 Avenida Norte S/n. Casi Esq. Calle 12 Norte Bis. Col. Gonzalo Guerrero. Cp. 77720,Supermercado / Tienda de Autoservicio,57,20.630947,-87.07563
+413,Super Aki,Super Aki Sucursal Crucero,Lopez Portillo Mz. 1 Lt. 31. Esq. Prolong. Tulum. Col. Supermanzana 66. Cp. 77500,Supermercado / Tienda de Autoservicio,56,21.173799,-86.827872
+414,Super Aki Xtra,Super Aki Extra,Calle 30 No. 104. por Av. 21 y Prol. Montejo. Col. Mexico. Cp. 97121,Supermercado / Tienda de Autoservicio,67,21.00757,-89.612881
+415,Super Chedraui,Super Chedraui Sucursal Viveros,Parque Central Ote. 44. Casi Esq. Circuito Viveros del Sur. Col. Adolfo Lopez Mateos. Cp. 54070,Supermercado / Tienda de Autoservicio,35,19.523096,-99.2127
+416,Super Kompras,Super Kompras Suscursal Centro,Mariano Matamoros 104. Entre Av. Hidalgo y Av. Morelos. Col. Centro. Cp. 50000,Supermercado / Tienda de Autoservicio,36,19.289513,-99.656483
+417,Superissste,Superissste Sucursal 002,Calle Vicente Eguia No. 62. Frente a la Estacion Parque Lira Metrobus Linea 2. Col. San Miguel Chapultepec. Cp. 11850,Supermercado / Tienda de Autoservicio,15,19.408038,-99.188583
+418,Superissste,Superissste Sucursal 004,Av. Coyoacan No. 521. Esq. Eje 3 Poniente. Col. del Valle. Cp. 03100,Supermercado / Tienda de Autoservicio,9,19.394148,-99.166959
+419,Superissste,Superissste Sucursal 005,Av. Melchor Ocampo No. 91 Esq. Av. Marina Nacional. Col. Tlaxpana. Cp. 11320,Supermercado / Tienda de Autoservicio,15,19.437834,-99.169271
+420,Superissste,Superissste Sucursal 007,Av. Coruña S/n Esq. Sur 65-a. Col. Viaducto Piedad. Cp. 08200,Supermercado / Tienda de Autoservicio,13,19.400879,-99.131672
+421,Superissste,Superissste Sucursal 011,Calle Peluqueros No. 310 Esquina Calle Tizayuca. Col. Michoacana. Cp. 15240,Supermercado / Tienda de Autoservicio,17,19.446139,-99.113372
+422,Superissste,Superissste Sucursal 022,Av. del Taller y Retorno No. 38 Dentro del Retorno 38. Col. Jardin Balbuena. Cp. 15900,Supermercado / Tienda de Autoservicio,17,19.412842,-99.105666
+423,Superissste,Superissste Sucursal 110,Av. Escuela Naval Militar S/n. Esq. Tepetlapa. Col. Alianza Popular Revolucionaria. Cp. 04800,Supermercado / Tienda de Autoservicio,10,19.316575,-99.123808
+424,Superissste,Superissste Sucursal 159,Calz. Ignacio Zaragoza No. 1711 Dentro de las Instalaciones de la Delegacion Oriente del ISSSTE. Col. Tepalcates. Cp. 09210,Supermercado / Tienda de Autoservicio,14,19.392164,-99.044174
+425,Superissste,Superissste Sucursal 249,Calz.mexico Xochimilco No. 5713 Esq. Av. 20 de Noviembre. Col. la Noria. Cp. 16020,Supermercado / Tienda de Autoservicio,18,19.283248,-99.140055
+426,Superissste,Superissste Sucursal 252,Manuel Tolsa No. 9 Esq. Calle Tres Guerras. Col. Centro. Cp. 06040,Supermercado / Tienda de Autoservicio,11,19.427683,-99.151234
+427,Superissste,Superissste Sucursal 265,Av. Santa Ana S/n Esq Canal Nacional. Col. San Francisco Culhuacan. Cp. 04480,Supermercado / Tienda de Autoservicio,10,19.332566,-99.108204
+428,Superissste,Superissste Sucursal 306,Av. Coyoacán No. 1435 Edif. H Local 52. Dentro del Multifamiliar Miguel Aleman. Col. del Valle . Cp. 03100,Supermercado / Tienda de Autoservicio,9,19.370913,-99.17123
+429,Supermercado Gonzalez,Supermercado Gonzalez Sucursal Altavista,Manuel J. Clouthier 7812. Entre Rosetilla y Agave. Col. Eréndira. Cp. 32690,Supermercado / Tienda de Autoservicio,7,31.668824,-106.412105
+430,Tortillerias Tradicionales,Las Tortillas de Lety,Juarez No. 514. Entre Aquiles Serdan y Francisco I. Madero. Col. Centro. Cp. 90300,Tortillerías,63,19.412374,-98.141682
+431,Tortillerias Tradicionales,Minisuper y Tortillería Colosio,Bvd. Colosio No. 4399. Entre Ignacio Ramírez y Santa Teresa. Col. Centro Comercial Californiano y Perla de la Paz. Cp. 23098,Tortillerías,3,24.134965,-110.330374
+432,Tortillerias Tradicionales,Molino para Nixtamal y Tortillería,Nicolas Bravo 412. Guerrero y Granaditas. Col. Centro. Cp. 58000,Tortillerías,45,19.699496,-101.199424
+433,Tortillerias Tradicionales,Molino y Tortillería Moreno Sucursal Centro,Calle 67 . 5. Col. Centro. Cp. 24000,Tortillerías,4,19.842515,-90.540658
+434,Tortillerias Tradicionales,Molino y Tortillería el Modelo,Emilio Carranza S/n. Entre Cuauhtémoc y Zahuatlan. Col. Tlalnepantla Centro. Cp. 54000,Tortillerías,35,19.541389,-99.190631
+435,Tortillerias Tradicionales,Molino y Tortillería la Campechanita,Calle 14. 230 a. Entre Calle Aldama y Prolongacion Allende. Col. San Roman. Cp. 24040,Tortillerías,4,19.83862,-90.54476
+436,Tortillerias Tradicionales,Molino y Tortillería la Central,Calle 8 #440. Entre Calle 19 y 21. Col. Samula. Cp. 24090,Tortillerías,4,19.81614,-90.5478
+437,Tortillerias Tradicionales,Sin Nombre,Juan Alvarez 727. Esq. Ortiz de Dominguez. Col. Centro. Cp. 50000,Tortillerías,36,19.284228,-99.646948
+438,Tortillerias Tradicionales,Tortillarama Sucursal Lomas de Casa Blanca,Av. 10 S/n Loc. 207. Int. Mercado Lomas de Casa Blanca. Col. Lomas de Casa Blanca. Cp. 76080,Tortillerías,55,20.571521,-100.392274
+439,Tortillerias Tradicionales,Tortilleria Aries Sucursal R5,San Luis Potosi 910. Esq. Monterrey. Col. Rodriguez. Cp. 88630,Tortillerías,62,26.078192,-98.285166
+440,Tortillerias Tradicionales,Tortilleria Aries Sucursal R9,Rosalinda Guerrero 560. Esq. Rodolfo Garza Cantu. Col. Prolongacion Rodriguez. Cp. 88660,Tortillerías,62,26.069404,-98.293796
+441,Tortillerias Tradicionales,Tortilleria Bahia,Oaxaca 420. Esq. San Luis. Col. Rodriguez. Cp. 88630,Tortillerías,62,26.084515,-98.281262
+442,Tortillerias Tradicionales,Tortilleria Colon,Colon S/n. Esq. Juarez. Col. Centro. Cp. 88500,Tortillerías,62,26.088201,-98.278509
+443,Tortillerias Tradicionales,Tortilleria González,México 305 Entre Rep. de Guatemala y Rep. de Honduras. Col. Américas Cárdenas. Cp. 50130,Tortillerías,36,19.282098,-99.647206
+444,Tortillerias Tradicionales,Tortilleria Juanita,Rio Mante 970. Entre 5 de Mayo y 20 de Noviembre. Col. Longoria. Cp. 88660,Tortillerías,62,26.079374,-98.293434
+445,Tortillerias Tradicionales,Tortilleria Real Maiz,Juarez Norte 423. Entre Federico Hardy y Santos Degollado. Col. Centro. Cp. 50000,Tortillerías,36,19.295186,-99.655425
+446,Tortillerias Tradicionales,Tortilleria Regia,Zaragoza 1150 Norte. Entre Colon y Reforma. Col. Centro. Cp. 64000,Tortillerías,49,25.684749,-100.308384
+447,Tortillerias Tradicionales,Tortilleria San Juan Chiquito,Manuel Gomez Pedraza 216 B. Esq. Sor Juana Ines de la Cruz. Col. Centro. Cp. 50050,Tortillerías,36,19.294796,-99.651739
+448,Tortillerias Tradicionales,Tortilleria Sin Nombre,Jesús González Ortega 312. Entre Blvd. Isidro Fabela e Isabel la Católica. Col. Reforma y Ffcc. Nacionales. Cp. 50090,Tortillerías,36,19.295048,-99.642122
+449,Tortillerias Tradicionales,Tortilleria Soto,Rayon 601-d. Entre Gomez Pedraza y Pedro Cortez. Col. Zopilocalco. Cp. 50050,Tortillerías,36,19.294962,-99.653113
+450,Tortillerias Tradicionales,Tortilleria Soto 2,Rayon 518. Entre Gómez Pedraza y Santos Degollado. Col. Centro. Cp. 50000,Tortillerías,36,19.294412,-99.652996
+451,Tortillerias Tradicionales,Tortilleria Trujillo,Isidro Fabela S/n. Casi Esq. 5 de Mayo (int. Mercado). Col. Valle Verde. Cp. 50160,Tortillerías,36,19.279324,-99.642092
+452,Tortillerias Tradicionales,Tortilleria el Carmen,Pedro Cortes S/n Esq. Benito Juárez Nte.. Col. Barrio de Zopilocalco Sur. Cp. 50050,Tortillerías,36,19.296318,-99.655095
+453,Tortillerias Tradicionales,Tortilleria el Parral,Priv.9 a Sur 701. Entre 7 Pte. y 9 Pte.. Col. Centro. Cp. 72000,Tortillerías,54,19.045218,-98.20639
+454,Tortillerias Tradicionales,Tortilleria la Azteca Sucursal Lomas de Casa Blanca,Av. 10 No. 1201 C. Esq. Calle 21. Col. Lomas de Casa Blanca. Cp. 76080,Tortillerías,55,20.570646,-100.391756
+455,Tortillerias Tradicionales,Tortilleria la Capillita,Nezahualcóyothl 105 Entre Plan de Ayala y Josefa Ortíz de D.. Col. Toluca de Lerdo. Cp. 50090,Tortillerías,36,19.286831,-99.647471
+456,Tortillerias Tradicionales,Tortilleria la Esperanza,Francisco Javier Trujillo Gurria S/n. Entre Matin Perez Frias y e. Gonzalez. Col. Jose Maria Pino Suarez. Cp. 86029,Tortillerías,61,18.023564,-92.923485
+457,Tortillerias Tradicionales,Tortilleria la Guadalupana (victoria de las Democracias),Toronjil No. 67. Entre Mejorana y Perejil. Col. Victoria de las Democracias. Cp. 02810,Tortillerías,8,19.467348,-99.163269
+458,Tortillerias Tradicionales,Tortilleria la Malinche,Saltillo 125. Esq. Heron Ramirez. Col. Rodriguez. Cp. 88630,Tortillerías,62,26.077839,-98.287726
+459,Tortillerias Tradicionales,Tortilleria la Texanita Sucursal No. 6,Blvd. Inglaterra S/n. Esq. Calle 20. Col. Cañada. Cp. 88700,Tortillerías,62,26.06145,-98.308479
+460,Tortillerias Tradicionales,Tortilleria y Molino Antoju,8 Poniente No. 1516 Loc. a. Entre 15 Nte. y 17 Nte.. Col. Centro. Cp. 72000,Tortillerías,54,19.05337,-98.20825
+461,Tortillerias Tradicionales,"Tortillería ""chayito""",Joselito Huerta Mza. 1 Lte. 58. Entre Genaro Vázquez y Cda. Jacarandas. Col. San Miguel Teotongo. Cp. 09630,Tortillerías,14,19.342204,-98.989538
+462,Tortillerias Tradicionales,"Tortillería ""cris""",Calz. México-tacuba No. 1327. Entre Sanctorum y Rio Uruguay. Col. Argentina Poniente. Cp. 11230,Tortillerías,15,19.45653,-99.20723
+463,Tortillerias Tradicionales,"Tortillería ""deshirat""",Camino a San Mateo Nopala 5. Entre Colina de la Paz y Colina de la Quebrada. Col. Boulevares. Cp. 53140,Tortillerías,32,19.488554,-99.246122
+464,Tortillerias Tradicionales,"Tortillería ""el Angel""",Calle 49 No. 487. Casi Esq. 84-a. Col. Centro. Cp. 97000,Tortillerías,67,20.977715,-89.639601
+465,Tortillerias Tradicionales,"Tortillería ""jenny""",Av. México No. 274. Entre Calle Colombia y Calle Rusia. Col. Jardines de Cerro Gordo. Cp. 55100,Tortillerías,28,19.554932,-99.022458
+466,Tortillerias Tradicionales,"Tortillería ""joselito""",Joselito Huerta Mza. 1 Lte. 24 Local No. 2. Esq. Manuel Capetillo. Col. San Miguel Teotongo. Cp. 09630,Tortillerías,14,19.341545,-98.987005
+467,Tortillerias Tradicionales,"Tortillería ""la Flor de Atlixco""",Benito Juárez Mza. 5 Lte. 3. Entre Lerdo de Tejada y 18 de Marzo. Col. San Miguel Teotongo. Cp. 09630,Tortillerías,14,19.34884,-98.99113
+468,Tortillerias Tradicionales,"Tortillería ""la Fé""",Medellin No. 213. Casi Esq. Calle Coahuila. Col. Roma Sur. Cp. 06760,Tortillerías,11,19.410595,-99.164384
+469,Tortillerias Tradicionales,"Tortillería ""las Hijas del Maíz""",Nardo No. 65. Entre Genaro Vázquez y Av. Unión de Colonos. Col. San Miguel Teotongo. Cp. 09630,Tortillerías,14,19.342676,-98.99019
+470,Tortillerias Tradicionales,"Tortillería ""méxico""",Av. México No. 280. Entre Colombia y Guatemala. Col. Jardines de Cerro Gordo. Cp. 55100,Tortillerías,28,19.55471,-99.022088
+471,Tortillerias Tradicionales,"Tortillería ""paty""",Cedros Mza. 12 Lte. 4. Esq. Pinos. Col. San Miguel Teotongo. Cp. 09630,Tortillerías,14,19.342791,-98.991773
+472,Tortillerias Tradicionales,"Tortillería ""solis""",Hacienda de Solis 99. Esq. Av de la Noria. Col. Impulsora Popular Avicola. Cp. 57130,Tortillerías,33,19.481141,-99.045542
+473,Tortillerias Tradicionales,Tortillería 100% Maiz,Cuauhtémoc No. 8. Entre Francisco Sarabia y Hda. de Emiliano Zapata. Col. Santa María Nativitas. Cp. 53338,Tortillerías,32,19.483385,-99.231705
+474,Tortillerias Tradicionales,Tortillería 2 de Abril,Calle 2 de Abril 323. Entre Mendez y Zaragoza. Col. Nueva Villahermosa. Cp. 86070,Tortillerías,61,17.99458,-92.562
+475,Tortillerias Tradicionales,Tortillería 3 Hermanos,Malecon Leandro Rovirosa Wade S/n. Entre Bastar Zozaya y Pedro Fu. Col. Centro. Cp. 86000,Tortillerías,61,17.995423,-92.913411
+476,Tortillerias Tradicionales,Tortillería 3 Marias,19 Poniente N°1730. 17 Sur y 19 Sur. Col. Barrio de Santiago. Cp. 72410,Tortillerías,54,19.04441,-98.21567
+477,Tortillerias Tradicionales,Tortillería 4 Milpas,Ignacio Zaragoza 7723 Esq. Callejon Andres Quintana Roo. Col. Zona Centro. Cp. 22000,Tortillerías,2,32.52769,-117.028766
+478,Tortillerias Tradicionales,Tortillería 4 Milpas,Telegrafos 132. Esq. San Antonio. Col. Centro. Cp. 98600,Tortillerías,68,22.752433,-102.518679
+479,Tortillerias Tradicionales,Tortillería 5 de Marzo,El Guarda 128-a. Esq. Av. Ojocaliente. Col. Ojocaliente I. Cp. 20196,Tortillerías,1,21.880173,-102.251893
+480,Tortillerias Tradicionales,Tortillería Acuario,Colegio de Niñas Lt4. Casi Esq. Belén. Col. Ex Hacienda San Juan de Dios. Cp. 14387,Tortillerías,16,19.288455,-99.131322
+481,Tortillerias Tradicionales,Tortillería Ady,Av. Plazas de Aragón No. 6a. Esq. Plaza del Estudiante. Col. Plazas de Aragón. Cp. 57139,Tortillerías,33,19.484048,-99.035906
+482,Tortillerias Tradicionales,Tortillería Agua Santa,Prolongacion 11 Sur 11505. Entre 115 Pte. y 117 Pte.. Col. San Francisco Mayorazgo. Cp. 72480,Tortillerías,54,18.990547,-98.24625
+483,Tortillerias Tradicionales,Tortillería Albania,Rio Frio 1076. Entre 20 de Noviembre y Rio Ocotla. Col. Albania Alta. Cp. 29010,Tortillerías,5,16.777324,-93.112647
+484,Tortillerias Tradicionales,Tortillería Alex,Toronjil 109. Entre Tabaqullo y Ruda. Col. Victoria de las Democracias. Cp. 02810,Tortillerías,8,19.468651,-99.163886
+485,Tortillerias Tradicionales,Tortillería Alexia,Av. Aguascalientes Pte. No. 1502. Casi Esq. Río Arno. Col. Colinas del Río. Cp. 20010,Tortillerías,1,21.89808,-102.31731
+486,Tortillerias Tradicionales,Tortillería Alondra Sucursal Lomas de Casa Blanca,Calle 25 No. 420. Esq. Av. 10. Col. Lomas de Casa Blanca. Cp. 76080,Tortillerías,55,20.570564,-100.392829
+487,Tortillerias Tradicionales,Tortillería Alvarez Sucursal Unica,Pedro Zorrila 101. Esq. Av .aztlan. Col. Valle Santa Lucia. Cp. 64140,Tortillerías,49,25.742548,-100.355423
+488,Tortillerias Tradicionales,Tortillería Anahuac,Ignacio Comonfort 10. Entre Calzada San Mateo y 5 de Mayo. Col. Centro. Cp. 52900,Tortillerías,23,19.56091,-99.244168
+489,Tortillerias Tradicionales,Tortillería Anahuac,Montes Urales 6250. Esq. Sierra de las Misiones. Col. la Cuesta. Cp. 32650,Tortillerías,7,31.670882,-106.436091
+490,Tortillerias Tradicionales,Tortillería Anahí,Viveros No. 156. Casi Esq. Granizo. Col. Garita de Jalisco. Cp. 78294,Tortillerías,58,22.133972,-101.01648
+491,Tortillerias Tradicionales,Tortillería Angelique Sucursal Uh. Flores Magón,Av. Central Oriente Poniente No. 4. Esq. Av. Central Norte Sur. Col. u. H. Ricardo Flores Magón. Cp. 68025,Tortillerías,51,17.083847,-96.696879
+492,Tortillerias Tradicionales,Tortillería Aquiahuac,Nicolas Bravo 1007. Entre Hernán Cortes y Francisco Canal. Col. Centro. Cp. 91700,Tortillerías,66,19.193401,-96.138948
+493,Tortillerias Tradicionales,Tortillería Arandas,Blvd. Hilario 441. Esq. Tito. Col. el Cortijo. Cp. 37250,Tortillerías,38,21.13589,-101.658297
+494,Tortillerias Tradicionales,Tortillería Aries,Volcan Fujiyama 39. Entre Volcan Jorullo y Volcan Cofre de Perote. Col. Colli Urbano. Cp. 45070,Tortillerías,44,20.646662,-103.438958
+495,Tortillerias Tradicionales,Tortillería Arrollo,Calle 10 S/n. Esq. Calle 12. Int.mercado San Francisco Loc. 52. Col. San Francisco. Cp. 24010,Tortillerías,4,19.850504,-90.522161
+496,Tortillerias Tradicionales,Tortillería Arteaga,Teniente Josue Azueta 18. Entre Hidalgo y Emilio Carranza Fte.a Capam. Col. Centro. Cp. 39300,Tortillerías,39,16.84742,-99.91053
+497,Tortillerias Tradicionales,Tortillería Aurora,Int. Merc. e. Sanchez Piedras Loc. 283. Esq. Lira y Ortega. Col. la Loma Xicotencatl. Cp. 90000,Tortillerías,64,19.322705,-98.236354
+498,Tortillerias Tradicionales,Tortillería Avendaño,Int. Mercado Emlio Sánchez Piedras Loc. 277. Entre Emilio Sánchez Piedras y Miguel Lira y Ortega. Col. Centro. Cp. 90000,Tortillerías,64,19.322306,-98.236582
+499,Tortillerias Tradicionales,Tortillería Avila,Polvillo No. 195. Esq. Bronce. Col. Morales. Cp. 78180,Tortillerías,58,22.156745,-101.019394
+500,Tortillerias Tradicionales,Tortillería Azteca,Blv. de los Aztecas S/n. Esq. Tlacopan. Col. Ciudad Azteca 3ra Secc.. Cp. 55120,Tortillerías,28,19.534749,-99.021447
+501,Tortillerias Tradicionales,Tortillería Aztlan,Av. 27 de Febrero 2020. Esq. Jose Ma. Morelos. Col. Atasta. Cp. 86100,Tortillerías,61,17.984402,-92.947741
+502,Tortillerias Tradicionales,Tortillería Baja Sur Sucursal Pueblo Nuevo,Josefa Ortiz de Dominguez S/n. Entre Nayarit y Oaxaca. Col. Pueblo Nuevo. Cp. 23070,Tortillerías,3,24.13966,-110.3211
+503,Tortillerias Tradicionales,Tortillería Barrio de Guadalupe 1 y 2,Av. Guadalupe No. 118. Entre Priv. 1a. de Guadalupe y Priv. 2da. de Guadalupe. Col. Barrio de Guadalupe. Cp. 37289,Tortillerías,38,21.112639,-101.646117
+504,Tortillerias Tradicionales,Tortillería Barrio de Guadalupe 2,Av. Barrio de Guadalupe 505 a. Entre España y Arbolitos. Col. Barrio de Guadalupe. Cp. 37289,Tortillerías,38,21.115088,-101.644982
+505,Tortillerias Tradicionales,Tortillería Bañuelos,Blvd. Hilario Medina No. 4930. Entre Blvd. Juan Alonso de Torres y Ageo. Col. Santa Rosa de Lima. Cp. 37210,Tortillerías,38,21.147067,-101.650833
+506,Tortillerias Tradicionales,Tortillería Belen,Queretaro 137. Esq. Nicaragua. Col. Santa Ana. Cp. 24040,Tortillerías,4,19.835851,-90.530907
+507,Tortillerias Tradicionales,Tortillería Benito,Mz. 32. Lt. 01. Col. Sm. 23. Cp. 77500,Tortillerías,56,21.167284,-86.82744
+508,Tortillerias Tradicionales,Tortillería Blanquita,Velazquez de Leon 12. Entre Parian y 2 de Abril. Col. Centro. Cp. 39300,Tortillerías,39,16.852169,-99.904163
+509,Tortillerias Tradicionales,Tortillería Bonita,Santos Degollado 1250. Entre Himno Nacional y Economia. Col. Burocratas. Cp. 78270,Tortillerías,58,22.143204,-101.000382
+510,Tortillerias Tradicionales,Tortillería Camino Real,Azucenas 268. Esq. Flor de Azalea. Col. Valle de las Flores. Cp. 25290,Tortillerías,20,25.43334,-100.96013
+511,Tortillerias Tradicionales,Tortillería Canalito,Canalito No. 16. Entre Jalapa y Ajusco. Col. Progreso. Cp. 01080,Tortillerías,19,19.339977,-99.206337
+512,Tortillerias Tradicionales,Tortillería Canchola,Citlaltepec No. 2. Entre Nevado de Toluca y Paricutin. Col. Infonavit Norte. Cp. 54720,Tortillerías,27,19.670196,-99.219622
+513,Tortillerias Tradicionales,Tortillería Canchola,Paricutin S/n Local 37. Interior del Mercado San Antonio. Col. Fracc. San Antonio. Cp. 54725,Tortillerías,27,19.675005,-99.206418
+514,Tortillerias Tradicionales,Tortillería Cancún,Av. Jabin. Mz.-31. Lt.-11. Casi Esq Jabin 9. Col. Sm- 23. Cp. 77500,Tortillerías,56,21.168345,-86.828223
+515,Tortillerias Tradicionales,Tortillería Caracas,Blvd. Saturno No. 327. Esq. Caracas. Col. el Cortijo. Cp. 37250,Tortillerías,38,21.13551,-101.660237
+516,Tortillerias Tradicionales,Tortillería Carmela,Rey Topilzin Mz. 73 Lt. 15. Entre Coras y Otomies. Col. Huayamilpas. Cp. 04300,Tortillerías,10,19.320372,-99.155701
+517,Tortillerias Tradicionales,Tortillería Carmelita,Av. Francisco I. Madero S/n. Int. Mercado 20 de Noviembre. Col. Revolución. Cp. 56370,Tortillerías,24,19.400958,-98.924918
+518,Tortillerias Tradicionales,Tortillería Carolina,Av. 1a Sur Oriente S/n. Col. Centro. Cp. 29000,Tortillerías,5,16.75143,-93.1081
+519,Tortillerias Tradicionales,Tortillería Carpen Diem (vive el Momento),Valle del Danubio No. 91. Esq. Valle del Yang-tse. Col. Valle Aragón 1a. Sección. Cp. 57100,Tortillerías,33,19.49266,-99.059103
+520,Tortillerias Tradicionales,Tortillería Casa Blanca,Amado Nervo 2da. Cerrada. Entre Pino Suarez y Constitucion. Col. Centro. Cp. 86000,Tortillerías,61,17.992639,-92.916077
+521,Tortillerias Tradicionales,Tortillería Ceci,Mercado Emilio Sanchez Piedras Loc. 281. Esq. con Lira y Ortega. Col. Centro. Cp. 90000,Tortillerías,64,19.322705,-98.236354
+522,Tortillerias Tradicionales,Tortillería Ceilan,Granjero 7629. Entre Ceilan y Egipto. Col. Oasis. Cp. 32697,Tortillerías,7,31.657936,-106.417152
+523,Tortillerias Tradicionales,Tortillería Centeno,Centeno 7036. Entre Tecnologico y Tamaulipas. Col. Ampliacion Aeropuerto. Cp. 32698,Tortillerías,7,31.665472,-106.429113
+524,Tortillerias Tradicionales,Tortillería Centli,Int. Mercado Emilio Sánchez Piedras Loc. 278. Emilio Sánchez Piedras Esq. Alonso Escalona. Col. Centro. Cp. 90000,Tortillerías,64,19.322307,-98.236588
+525,Tortillerias Tradicionales,Tortillería Charito,11a Calle Oriente Norte No.371. Entre 2a y 3a Norte. Col. Centro. Cp. 29043,Tortillerías,5,16.754365,-93.106596
+526,Tortillerias Tradicionales,Tortillería Chelita,Av. Dolores Hidalgo No. 2185. Entre Tecpan de Galeana y Tixtla. Col. San Felipe de Jesús. Cp. 07510,Tortillerías,12,19.492684,-99.076077
+527,Tortillerias Tradicionales,Tortillería Chelito,Cda. Emiliano Zapata No. 172. Entre Tokio y Sevilla. Col. Portales Sur. Cp. 03300,Tortillerías,9,19.36577,-99.15283
+528,Tortillerias Tradicionales,Tortillería Chelo,Av. Adolfo Lopez Mateos 483-a. Esq. Benito Melchor de los Reyes. Col. López Mateos. Cp. 58180,Tortillerías,45,19.700929,-101.22904
+529,Tortillerias Tradicionales,Tortillería Chihuahua,Calle 4a No. 4009. Entre Samaniego y J. J. Calvo. Col. Santa Rosa. Cp. 31050,Tortillerías,6,28.62589,-106.062013
+530,Tortillerias Tradicionales,Tortillería Chiquita,Lago Bolsena No. 29. Entre Lago Ladoga y Lago Hielmar. Col. Modelo Pensil. Cp. 11450,Tortillerías,15,19.446423,-99.190702
+531,Tortillerias Tradicionales,Tortillería Cielito Sucursal Ii,19a. Poniente Sur 1175. Entre 10 y 11 Sur Poniente. Col. Penipak. Cp. 29060,Tortillerías,5,16.74804,-93.13612
+532,Tortillerias Tradicionales,Tortillería Clavijero,Clavijero No. 220. Entre Joaquín Arriaga y José María Ágreda y Sánchez. Col. Tránsito. Cp. 06820,Tortillerías,11,19.415429,-99.13033
+533,Tortillerias Tradicionales,Tortillería Comercio,Calle 67 S/n. Entre 56 y 58. Col. Centro. Cp. 97000,Tortillerías,67,20.963414,-89.622198
+534,Tortillerias Tradicionales,Tortillería Cristel,Av. 4a Sur Oriente S/n. Entre Calle Central y 1a Ote Sur . Col. Centro. Cp. 29000,Tortillerías,5,16.75018,-93.1165
+535,Tortillerias Tradicionales,Tortillería Cristo Redentor,Londres 518. Entre Pueblito y Navarrete. Col. San Marcos. Cp. 20070,Tortillerías,1,21.878217,-102.316966
+536,Tortillerias Tradicionales,Tortillería Daleithy,Norma Corona Sapiens 3120. Esq. Besubio. Col. Rincón del Humaya. Cp. 80058,Tortillerías,59,24.818632,-107.430575
+537,Tortillerias Tradicionales,Tortillería Dani,Reyna Ixtlixóchitl No. 349. Casi Esq. Nayaritas. Col. Ajusco. Cp. 04300,Tortillerías,10,19.321506,-99.153631
+538,Tortillerias Tradicionales,Tortillería Diana,Av. Domingo Diez 700. Esq. Aquiles Serdán. Col. el Empleado. Cp. 62250,Tortillerías,46,18.94426,-99.23509
+539,Tortillerias Tradicionales,Tortillería Don Ramon,Av. Ruiz Cortinez S/n. Entre Prolongación Mina y Río Oxolotán. Col. Casa Blanca. Cp. 86060,Tortillerías,61,17.999177,-92.918129
+540,Tortillerias Tradicionales,Tortillería Don Vicente,Calle Tierra y Andador Tierra. Esquina Pintado de Minsa. Col. Infonavit Humaya. Cp. 80020,Tortillerías,59,24.821128,-107.413523
+541,Tortillerias Tradicionales,Tortillería Dos Regiones Sucursal España,Prolongación de Calicanto No. 108. Entre Miguel Hidalgo y 13 de Diciembre. Col. Calicanto. Cp. 71245,Tortillerías,53,17.057962,-96.698234
+542,Tortillerias Tradicionales,Tortillería Dos Regiones Sucursal del Bosque,Calz. Lazaro Cardenas 1404. Entre Zepatle y Calicanto. Col. del Bosque Sur. Cp. 71228,Tortillerías,53,17.06469,-96.6975
+543,Tortillerias Tradicionales,Tortillería Doña Esthela,Toronja No. 90. Esq. Lima. Col. Indeco. Cp. 23070,Tortillerías,3,24.124371,-110.322335
+544,Tortillerias Tradicionales,Tortillería D´tais,Estrella No. 141. Entre Niño Artillero y Trueno. Col. Garita de Jalisco. Cp. 78294,Tortillerías,58,22.136661,-101.013864
+545,Tortillerias Tradicionales,Tortillería Eda,Alamos 210. Esquina Orquideas. Col. Antiguo Aeropuerto. Cp. 71245,Tortillerías,53,17.07888,-96.71917
+546,Tortillerias Tradicionales,Tortillería Elsita,Las Playas 4. Costera Miguel Aleman y Costa Grande. Col. Fraccionamiento las Playas. Cp. 39390,Tortillerías,39,16.840207,-99.912953
+547,Tortillerias Tradicionales,Tortillería Elvis,Escuadron 201 No. 406. Esq. Sauces. Col. Antiguo Aeropuerto. Cp. 71245,Tortillerías,51,17.080641,-96.706241
+548,Tortillerias Tradicionales,Tortillería Ely,Av. Halcon No. 74. Esq. Avenida Tero. Col. Rinconada de Aragon. Cp. 55140,Tortillerías,28,19.52782,-99.02611
+549,Tortillerias Tradicionales,Tortillería Emanuel,Calle 1 Sur 118. Entre 20 Avenida Sur y 25 Avenida Sur. Col. Centro. Cp. 77710,Tortillerías,57,20.623804,-87.079422
+550,Tortillerias Tradicionales,Tortillería Erendira,Av. Morelia No. 7804. Esq. Uruapan. Col. Erendira. Cp. 32662,Tortillerías,7,31.673498,-106.410802
+551,Tortillerias Tradicionales,Tortillería Esmeralda Sucursal Unica,Flor de Azalea 488. Blv. Eulalio Gutiérrez y Calle Begonia. Col. Valle de las Flores,Tortillerías,20,25.43331,-100.95705
+552,Tortillerias Tradicionales,Tortillería Esperanza,Gomez Farias 5030. Esq. Aztecas. Col. Puesta del Sol. Cp. 23090,Tortillerías,3,24.127974,-110.333923
+553,Tortillerias Tradicionales,Tortillería Estrella,Persia No. 48. Entre Asia y Cantón. Col. Romero Rubio. Cp. 15400,Tortillerías,17,19.44467,-99.09939
+554,Tortillerias Tradicionales,Tortillería Estrella,Quetzal No. 13. Entre Av. Luis Hidalgo Monroy e Isidro Camara. Col. San Miguel Chapultepec. Cp. 11850,Tortillerías,15,19.409415,-99.185762
+555,Tortillerias Tradicionales,Tortillería Estu,Rancho Camichines No. 22. Entre Calz. de las Brujas y Rancho Piomo. Col. Nueva Oriental Coapa. Cp. 14300,Tortillerías,16,19.2967,-99.1298
+556,Tortillerias Tradicionales,Tortillería Eterna Primavera,No Reeleccion 5. Casi Esq. Arteaga. Col. Centro. Cp. 62000,Tortillerías,46,18.923462,-99.235536
+557,Tortillerias Tradicionales,Tortillería Express Sucursal Mercado Ejidal,Querétaro 1a Local 11. Entre República del Salvador y Av. Central. Int. Mercado Ejidal. Col. Barrio de Santa Ana. Cp. 24050,Tortillerías,4,19.836411,-90.534616
+558,Tortillerias Tradicionales,Tortillería Fabrica de Tortillas,Av. Azcapotzalco No. 439. Entre Aquiles Elourdy y Pino Suárez. Col. el Recreo. Cp. 02770,Tortillerías,8,19.474679,-99.187081
+559,Tortillerias Tradicionales,Tortillería Famy,Tianguis Descubierto 11 Sur 4-a. Mercado Independencia. Col. San Jose los Pinos Mayorazgo. Cp. 72480,Tortillerías,54,19.003754,-98.240376
+560,Tortillerias Tradicionales,Tortillería Flor de Lima,Durazno 1407. Fresno y Pino. Col. del Fresno. Cp. 44900,Tortillerías,41,20.65779,-103.37193
+561,Tortillerias Tradicionales,Tortillería Flores,Bugambilias 30. Esq. Calle Rosaleda. Col. la Florida. Cp. 98608,Tortillerías,68,22.760255,-102.541316
+562,Tortillerias Tradicionales,Tortillería Flores,Cerro de Jerez 412. Entre Cerro del Divisadero y Cerro de la Malinche. Col. Cerrito de Jerez. Cp. 37530,Tortillerías,38,21.08993,-101.630335
+563,Tortillerias Tradicionales,Tortillería Flores Sucursal 02,Cerro de Tancitaro 214. Entre Cerro de Patanban y Cerro de Jerez. Col. Cerrito de Jerez. Cp. 37530,Tortillerías,38,21.08826,-101.632186
+564,Tortillerias Tradicionales,Tortillería Floresta,Paseo Floresta Ote. 471. Entre Armada de Mexico y P. de Floresta. Col. Floresta. Cp. 91940,Tortillerías,65,19.159107,-96.135186
+565,Tortillerias Tradicionales,Tortillería Fonseca,Santiago No. 401. Esq. Barranquilla. Col. la Carmona. Cp. 37250,Tortillerías,38,21.13215,-101.66246
+566,Tortillerias Tradicionales,Tortillería Fresno,Salvador Nava Rodriguez No. 143. Entre Francisco Zarco y Patoni. Col. Centro. Cp. 34000,Tortillerías,21,24.02853,-104.666553
+567,Tortillerias Tradicionales,Tortillería Fuentes,Av. Adolfo López Mateos No. 266. Casi Esq. con Av. Océano Pacífico. Col. Lomas Lindas. Cp. 52947,Tortillerías,23,19.57063,-99.25156
+568,Tortillerias Tradicionales,Tortillería Fuentes,Av. Nicolás Romero Nave 5 Local 7. Interior de la Central de Abasto Atizapán. Col. Exhacienda del Pedregal. Cp. 52947,Tortillerías,22,19.56988,-99.252904
+569,Tortillerias Tradicionales,Tortillería Gaby,Playa de Hornos 811. Entre Av. Tepeyac y Chamela. Col. la Nueva Primavera. Cp. 45050,Tortillerías,44,20.652999,-103.42873
+570,Tortillerias Tradicionales,Tortillería Geraldine,Jose Azueta 6 Loc. 2. Entre la Paz y Benito Juarez. Col. Centro. Cp. 39300,Tortillerías,39,16.84685,-99.90941
+571,Tortillerias Tradicionales,Tortillería Gina,Toronjil No. 121. Entre Tabaquillo y Narciso. Col. Victoria de las Democracias. Cp. 02810,Tortillerías,8,19.46916,-99.16401
+572,Tortillerias Tradicionales,Tortillería Gini,Edipo 406. Col. Valle de Infornavit. Cp. 64350,Tortillerías,49,25.726844,-100.38435
+573,Tortillerias Tradicionales,Tortillería Gisel,Tamborel 1303. Entre Calle 13 y Calle 21. Col. San Rafael. Cp. 31060,Tortillerías,6,28.629065,-106.05481
+574,Tortillerias Tradicionales,Tortillería Gloria,Blvd. Enrique Cabrera 2348-c. Esq. Rep. de Honduras. Col. Humaya. Cp. 80240,Tortillerías,59,24.82704,-107.41267
+575,Tortillerias Tradicionales,Tortillería Grano Azteca,Samuel S/n. Esq. Yolanda. Col. Guadalupe Tepeyac. Cp. 07840,Tortillerías,12,19.468388,-99.121079
+576,Tortillerias Tradicionales,Tortillería Grano de Oro,Jose Ma. Pino Suarez 514. Entre Lino Merino y Pedro Fuentes. Col. Centro. Cp. 86000,Tortillerías,61,17.994541,-92.915601
+577,Tortillerias Tradicionales,Tortillería Grano de Oro,Velazquez de Leon 190 Loc. 7. Entre Belisario Dominguez y Av. Cuauhtemoc. Col. Centro. Cp. 39300,Tortillerías,39,16.854714,-99.903206
+578,Tortillerias Tradicionales,Tortillería Grano de Oro Sucursal Rio,Guadalupe Victoria 9350. Esq. Francisco Javier Mina. Col. Zona Rio. Cp. 22320,Tortillerías,2,32.528427,-117.025958
+579,Tortillerias Tradicionales,Tortillería Guadalupe,Av. Valle del Yang-tse No. 80. Entre Valle del Cerezo y Valle del Cauca. Col. Valle Aragón 1a. Sección. Cp. 57100,Tortillerías,33,19.493207,-99.060449
+580,Tortillerias Tradicionales,Tortillería Guanacacha,Lago Guanacacha No. 95. Esq. Lago Bolsena. Col. Lago Sur. Cp. 11460,Tortillerías,15,19.445945,-99.186706
+581,Tortillerias Tradicionales,Tortillería Guanajuato,Colegio Civil 321. Entre Miguel M. del Llano y Albino Espinosa. Col. Centro. Cp. 64000,Tortillerías,49,25.678186,-100.314974
+582,Tortillerias Tradicionales,Tortillería Guanajuato,Oaxaca 1272. Esq. Salamanca. Col. Guanajuato. Cp. 25280,Tortillerías,20,25.436527,-100.980626
+583,Tortillerias Tradicionales,Tortillería Guaycura,Marquez de Leon S/n. Esq. Heroes de Independencia. Col. Centro. Cp. 23000,Tortillerías,3,24.14886,-110.314814
+584,Tortillerias Tradicionales,Tortillería Gutiérrez,Pradera No. 312. Entre Barranca de Manzanares y Valle de Manzanares. Col. Fraccionamiento Parque Manzanares. Cp. 37510,Tortillerías,38,21.10869,-101.6474
+585,Tortillerias Tradicionales,Tortillería Hermanos Vazquez Sucursal A.s,Aquiles Serdan 501. Esq. Av Moctezuma. Col. Centro. Cp. 90300,Tortillerías,63,19.414167,-98.143938
+586,Tortillerias Tradicionales,Tortillería Hermanos Vazquez Sucursal J.c,Jesus Carranza 206. Entre Av. Cuahtemoc y Av. Hidalgo. Col. Centro. Cp. 90300,Tortillerías,63,19.412023,-98.141682
+587,Tortillerias Tradicionales,Tortillería Hernandez,Ojo Caliente 1621. Esq. Palo Alto. Col. Ojo Caliente Iii. Cp. 20190,Tortillerías,1,21.88586,-102.255804
+588,Tortillerias Tradicionales,Tortillería Higienica,Ignacio Altamirano S/n. Entre Añiñi y Retorno Chicori. Col. los Pericues. Cp. 23095,Tortillerías,3,24.130674,-110.332891
+589,Tortillerias Tradicionales,Tortillería Hiliana´s,Calle 71 No. 493 a. Entre Calle 58 y 56. Col. Centro. Cp. 97000,Tortillerías,67,20.96113,-89.62221
+590,Tortillerias Tradicionales,Tortillería Hortelanos,Hortelanos No. 220. Casi Esq. Avicultura. Col. 20 de Noviembre. Cp. 15340,Tortillerías,17,-19.440087,-99.107246
+591,Tortillerias Tradicionales,Tortillería Humaya,Lic. Villa Lombardo Toledano Pte. 3168. Exterior del Mercado Humaya. Col. Infonavit Humaya. Cp. 80028,Tortillerías,59,24.820488,-107.418932
+592,Tortillerias Tradicionales,Tortillería Infonavit,Esteban Baca Calderon No. 3-c. Entre Mártires de Cananea y Mártires de Chicago. Col. Infonavit 1ro. de Mayo. Cp. 68025,Tortillerías,51,17.083319,-96.709583
+593,Tortillerias Tradicionales,Tortillería Innominada,Andador Ayuntamiento S/n- Local 109. Entre 2 y 4 Pte. Interior Mercado la Libertad (el Cuexcomate). Col. la Libertad. Cp. 72130,Tortillerías,54,19.071098,-98.234601
+594,Tortillerias Tradicionales,Tortillería Irene,Juan Alvarez 220 a. Esq Alameda. Col. el Retiro. Cp. 44280,Tortillerías,41,20.684985,-103.339882
+595,Tortillerias Tradicionales,Tortillería Isaura,Calle 9 No. 2100. Entre Negrete y Madero. Col. Zona Centro. Cp. 22000,Tortillerías,2,32.527136,-117.033049
+596,Tortillerias Tradicionales,Tortillería Jennyfer,Segunda 67. Entre Emiliano Zapata y Antonio Soto Díaz y Gama. Col. Palo Verde. Cp. 83280,Tortillerías,60,29.047784,-110.968283
+597,Tortillerias Tradicionales,Tortillería Jimenez,Teporaca 1407. Entre Calle 16 y Calle 14. Col. Dale. Cp. 31050,Tortillerías,6,28.617227,-106.056221
+598,Tortillerias Tradicionales,Tortillería Jiménez,19 Sur No. 2729. Entre 27 Poniente y 31 Poniente. Col. Volcanes. Cp. 72130,Tortillerías,54,19.039876,-98.218447
+599,Tortillerias Tradicionales,Tortillería Juan Manuel,Flores Magon 486. Entre Peral y Cedro. Col. Santa Maria la Ribera. Cp. 06400,Tortillerías,11,19.455352,-99.161351
+600,Tortillerias Tradicionales,Tortillería Juanchorrey,Av. Condesa No. 217. Esq. Escuela de Humanidades. Col. S.t.u.a.z.. Cp. 98613,Tortillerías,68,22.757085,-102.497162
+601,Tortillerias Tradicionales,Tortillería Juarez,Quinta Emiliano Zapata 447-8. Esq. Ocampo. Col. Zona Centro. Cp. 22000,Tortillerías,2,32.532358,-117.031485
+602,Tortillerias Tradicionales,Tortillería Juquilita,Caleta No. 508 Local B. Entre Mitla y Monte Albán. Col. Narvarte Ote. Cp. 03023,Tortillerías,9,19.400728,-99.149767
+603,Tortillerias Tradicionales,Tortillería Juquilita,José Antonio Torres No. 561. Esq. José María Roa Bárcenas. Col. Vista Alegre. Cp. 06860,Tortillerías,11,19.411081,-99.133221
+604,Tortillerias Tradicionales,Tortillería Juquilita,Rancho San Jose No. 60. Entre Campo y Crepusculo. Col. Villas de San Jose. Cp. 54910,Tortillerías,37,19.632316,-99.131895
+605,Tortillerias Tradicionales,Tortillería Kika Sucursal Unica,Av. 3a Sur Poniente 415. Esq. 3a Poniente. Col. San Pascualito. Cp. 29066,Tortillerías,5,16.75143,-93.11936
+606,Tortillerias Tradicionales,Tortillería Kilo Sucursal Colosio,Calle Victoria No. 54. Esq. Luis Donaldo Colosio. Col. Barrio de San José. Cp. 24040,Tortillerías,4,19.832836,-90.544273
+607,Tortillerias Tradicionales,Tortillería Kilo Sucursal Gobernadores,Gobernadores 365. Entre Calle Cuba y Uruguay. Col. Santa Ana. Cp. 24050,Tortillerías,4,19.842967,-90.521311
+608,Tortillerias Tradicionales,Tortillería Kirenya,Enrique Félix Castro. Esq. Antares. Col. Infonavit Humaya. Cp. 80020,Tortillerías,59,24.826172,-107.423122
+609,Tortillerias Tradicionales,Tortillería Lalos,Garibaldi 1344. Ramos Milla y Clemente Orozco. Col. Santa Teresita. Cp. 44600,Tortillerías,41,20.681426,-103.366992
+610,Tortillerias Tradicionales,Tortillería Lecaroz,Av. Dolores Hidalgo No. 156 Mz. 109. Entre Cholula y Atotonilco. Col. San Felipe de Jesús. Cp. 07510,Tortillerías,12,19.492056,-99.074064
+611,Tortillerias Tradicionales,Tortillería Lety,Bosque de las Casaurinas No. 22-4. Entre Av. Ozumbilla y Bosques de los Arrayanes. Col. los Héroes Tecámac. Cp. 55764,Tortillerías,34,19.62602,-99.03464
+612,Tortillerias Tradicionales,Tortillería Lez Sucursal Mina,Francisco Javier Mina S/n Casi Esq. Narciso Mendoza.. Col. Centro. Cp. 86000,Tortillerías,61,17.990111,-92.924784
+613,Tortillerias Tradicionales,Tortillería Liam,Juan Escutia. Mz.-2. Lt.- 2. Calle Gonzalo Guerrero y Gertrudis Bocanegra. Col. Sm.-223. Cp. 77500,Tortillerías,56,21.183052,-86.867538
+614,Tortillerias Tradicionales,Tortillería Lili,Bucareli 627. Entre Obreros de Sta. Clara y Tejedores de Aranza. Col. Vasco de Quiroga. Cp. 58230,Tortillerías,45,19.702769,-101.174099
+615,Tortillerias Tradicionales,Tortillería Limón,Av. Citlaltepec No. 9. Esq. Sector 77. Col. Infonavit Norte. Cp. 54720,Tortillerías,27,19.673782,-99.217926
+616,Tortillerias Tradicionales,Tortillería Liz,Eugenia No. 837 Local 4. Casi Esquina Gabriel Mancera. Col. del Valle. Cp. 03100,Tortillerías,9,19.38675,-99.164368
+617,Tortillerias Tradicionales,Tortillería Loliño Sucursal Casa Blanca,Avenida 6 No. 402. Esq. Calle 5. Col. Lomas de Casa Blanca. Cp. 76080,Tortillerías,55,20.573752,-100.388436
+618,Tortillerias Tradicionales,Tortillería Lorena,Batalla de Casa Mata 1296. Esq. Calle Tercera Privada de Casa Mata. Col. Chapultepec Sur. Cp. 58260,Tortillerías,45,19.690122,-101.166737
+619,Tortillerias Tradicionales,Tortillería Lorena,Rotarismo 150. Entre Acamapichtli y Huitzilihuitl. Col. Faldas del Punhuato. Cp. 58295,Tortillerías,45,19.690159,-101.166747
+620,Tortillerias Tradicionales,Tortillería Lucy,Casa del Obrero Mundial No. 375. Entre Anaxágoras y Pitágoras. Col. Piedad Narvarte. Cp. 03000,Tortillerías,9,19.401558,-99.156842
+621,Tortillerias Tradicionales,Tortillería Lucy,Cofre de Perote 203. Esq. Volcan de Colima. Col. el Colli. Cp. 45056,Tortillerías,44,20.6466,-103.435067
+622,Tortillerias Tradicionales,Tortillería Luis Orci,Luis Orci 295. Entre Monteverde y 12 de Octubre. Col. Balderrama. Cp. 83180,Tortillerías,60,29.107826,-110.97345
+623,Tortillerias Tradicionales,Tortillería Luisito Sucursal Campeche,Calle 16 52-a. Entre Venezuela y Uruguay. Col. San Francisco. Cp. 24010,Tortillerías,4,19.845953,-90.524017
+624,Tortillerias Tradicionales,Tortillería Lulu,Av. Aztecas S/n. Entre Malitzin y Citlaltepec. Col. Ciudad Azteca. Cp. 55120,Tortillerías,28,19.424012,-99.056162
+625,Tortillerias Tradicionales,Tortillería Lupita,Aquiles Serdan 403. Entre Avenida Juarez y Avenida Hidalgo. Col. Centro. Cp. 90300,Tortillerías,63,19.412596,-98.140381
+626,Tortillerias Tradicionales,Tortillería Lupita,Av. Luis Hidalgo Monroy No. 339. Entre San Ángel y Concepción Álvarez. Col. Barrio San Miguel. Cp. 09360,Tortillerías,14,19.535871,-99.024167
+627,Tortillerias Tradicionales,Tortillería Lupita,Av. Ojocaliente 1407. Entre Cieneguillas y el Copetillo. Col. Ojocaliente Ii. Cp. 20196,Tortillerías,1,21.87597,-102.24914
+628,Tortillerias Tradicionales,Tortillería Lupita,Hidalgo 600. Esq. Lombardo Toledano. Col. Concordia. Cp. 31375,Tortillerías,6,28.649888,-106.029921
+629,Tortillerias Tradicionales,Tortillería Lupita Sucursal Aquiles Serdan (2),Aquiles Serdan No. 303. Esq. Av. Moctezuma. Col. Centro. Cp. 90300,Tortillerías,63,19.413938,-98.143619
+630,Tortillerias Tradicionales,Tortillería Lupiz,Constitucion 678. Entre J. Luis Verdia y Fco. Silva Romero. Col. Analco. Cp. 44450,Tortillerías,41,20.666391,-103.336169
+631,Tortillerias Tradicionales,Tortillería López Sucursal Matriz,Anastacio Bustamante 171. Entre Benito Juárez y Porfirio Díaz. Col. Centro. Cp. 66400,Tortillerías,50,25.754656,-100.29431
+632,Tortillerias Tradicionales,Tortillería Macdonald,Local 101 Int. Mercado de la Sierra Gregorio Mendez Magaña. Paseo de la Sierra Esq. Esperanza Iris. Col. Reforma. Cp. 86090,Tortillerías,61,17.979616,-92.92933
+633,Tortillerias Tradicionales,Tortillería Madero,Av. Francisco I Madero 826. Entre Calle Segunda y Calle Tercera. Col. Zona Centro. Cp. 22000,Tortillerías,2,32.535127,-117.035277
+634,Tortillerias Tradicionales,Tortillería Madero,Francisco I. Madero 34. Entre Calle Jardin Juarez y Alameda Adolfo Lopez Mateos. Col. Centro. Cp. 98600,Tortillerías,68,22.74898,-102.519336
+635,Tortillerias Tradicionales,Tortillería Mago,Transmisiones No. 102. Esq. Salvatierra. Col. Olivar de los Padres. Cp. 01780,Tortillerías,19,19.342825,-99.20922
+636,Tortillerias Tradicionales,Tortillería Maizali Sucursal la Negra,Centenario 100. Esq. Luis G. Urbina. Col. Carolina. Cp. 62190,Tortillerías,46,18.932589,-99.241132
+637,Tortillerias Tradicionales,Tortillería Mana del Cielo,Calle 37 a N° 3600. Esq. Urquidi. Col. Barrio de Londres. Cp. 31040,Tortillerías,6,28.639258,-106.055784
+638,Tortillerias Tradicionales,Tortillería Manzanares,Cumbres de Manzanares 702. Esq. Plaza del Peñon. Col. Parques de Manzanares. Cp. 37510,Tortillerías,38,21.106336,-101.649698
+639,Tortillerias Tradicionales,Tortillería Maquina 501,Av. Belisario Domínguez Pte. No. 501. Casi Esq. Av. Miguel Alemán. Col. Bellavista. Cp. 37360,Tortillerías,38,21.122386,-101.686693
+640,Tortillerias Tradicionales,Tortillería Maranatha,La Morena No. 1163. Entre Peten y Palenque. Col. Narvarte Ote. Cp. 03023,Tortillerías,9,19.398144,-99.151863
+641,Tortillerias Tradicionales,Tortillería Mary,Durazno. Esq. Fresno. Col. Fresno. Cp. 44900,Tortillerías,41,20.657894,-103.371944
+642,Tortillerias Tradicionales,Tortillería Mary,Francisco Silva Romero 315. Entre Revolucion y Constitucion. Col. Obrera. Cp. 44360,Tortillerías,41,20.666924,-103.335308
+643,Tortillerias Tradicionales,Tortillería Mary,Limon 2075. Mercado Adrian Puga. Col. el Fresno. Cp. 44909,Tortillerías,41,20.65809,-103.372313
+644,Tortillerias Tradicionales,Tortillería Mary,Rey Topiltzin No. 150. Entre Nahuatlacas y Chichimecas. Col. Ajusco. Cp. 04300,Tortillerías,10,19.32165,-99.157041
+645,Tortillerias Tradicionales,Tortillería Mary,Viveros de la Cascada Mz. 013 C Local 6. Esq. Viveros de la Floresta. Col. Hab. Viveros de la Loma. Cp. 54080,Tortillerías,35,19.522633,-99.217329
+646,Tortillerias Tradicionales,Tortillería María José,Av. Guadalupe Oriental No. 401. Entre María Dolores y Santa Virginia. Col. Oriental. Cp. 37500,Tortillerías,38,21.110195,-101.654061
+647,Tortillerias Tradicionales,Tortillería Mayito,Francisco Arizpe y Ramoz 219. Entre Valdes Sanchez y Benemerito D. Col. la Aurora. Cp. 25698,Tortillerías,20,25.443507,-100.941492
+648,Tortillerias Tradicionales,Tortillería Mazorca de Oro,Blvd. Enrique Cabrera 3035. Frente a IMSS Humaya. Col. Infonavit Humaya. Cp. 80020,Tortillerías,59,24.798992,-107.391274
+649,Tortillerias Tradicionales,Tortillería Melken,Calle 10 No.159. Entre Calle 45 y Rosales. Col. Barrio de San Francisco. Cp. 24010,Tortillerías,4,19.850134,-90.527151
+650,Tortillerias Tradicionales,Tortillería Menchaca,Callejón Curtidores No. 23 . Esq. Vialidad Arroyo de la Plata. Col. Centro. Cp. 98600,Tortillerías,68,22.748726,-102.520649
+651,Tortillerias Tradicionales,Tortillería Mercadito,Calle 2a Poniente Sur #737. Entre 6a y 7a Sur Pte. Col. Centro. Cp. 29000,Tortillerías,5,16.74855,-93.11881
+652,Tortillerias Tradicionales,Tortillería Mercadito 2,14 de Abril. Entre Rafaela Rodriguez y Alberto Gutierrez. Col. Balderrama. Cp. 83180,Tortillerías,60,29.10388,-110.97219
+653,Tortillerias Tradicionales,Tortillería Mercadito Sucursal Mercado,Av. López Mateos S/n Local 1008. Interior Mercado Adolfo Lopez Mateos. Col. Benito Juarez,Tortillerías,46,18.926306,-99.232405
+654,Tortillerias Tradicionales,Tortillería Mercado San Juanico,Dibuajntes S/n. Esq. Vicente Guerrero. Col. San Juanico Nextipac. Cp. 09400,Tortillerías,14,19.373607,-99.119764
+655,Tortillerias Tradicionales,Tortillería Mercado Sector Popular,Sur 101 a Local 22. Esq. Alfonso Toro Int. Mdo. Sector Popular. Col. Sector Popular. Cp. 09060,Tortillerías,14,19.368406,-99.11923
+656,Tortillerias Tradicionales,Tortillería Mercedes,Interior del Mercado Chetumalito. Col. Sm. 67. Cp. 77510,Tortillerías,56,21.177066,-86.830536
+657,Tortillerias Tradicionales,Tortillería Mestizanas,Juan de Dios Peza No. 29. Entre Collado y Gral. Miguel Negrete. Col. Zaragoza. Cp. 91910,Tortillerías,66,19.181364,-96.129149
+658,Tortillerias Tradicionales,Tortillería Mexicana del Bajío,Citlaltepec Mza. 034. Casi Esq. Calle Nevado de Toluca. Col. Infonavit Norte. Cp. 54720,Tortillerías,27,19.672081,-99.218887
+659,Tortillerias Tradicionales,Tortillería Mi Favorita,Felipe Angeles 307. Entre Francisco I. Madero y Lazaro Cardenas. Col. J. Guadalupe Rodriguez. Cp. 34280,Tortillerías,21,24.0245,-104.631043
+660,Tortillerias Tradicionales,Tortillería Mi Lupita,Mexicalcingo 52 Local 54b. Esq. Atlacomulco. Col. Centro. Cp. 52900,Tortillerías,23,19.56303,-99.24933
+661,Tortillerias Tradicionales,Tortillería Mi Preferida,Pino Suarez 414. Entre Francisco I. Madero y Pasteur. Col. Centro. Cp. 34000,Tortillerías,21,24.022609,-104.667604
+662,Tortillerias Tradicionales,Tortillería Mi Tortilla,2 de Abril 291. Entre Fco. J. Mina y D. Borrego. Col. Centro. Cp. 86000,Tortillerías,61,17.993984,-92.925026
+663,Tortillerias Tradicionales,Tortillería Miguel,Av. Calicanto No. 101. Esq. del Trabajo. Col. Ampliación del Bosque Sur. Cp. 71244,Tortillerías,53,17.064076,-96.696679
+664,Tortillerias Tradicionales,Tortillería Miranda Sucursal Zapata,Nicolas Zapata 633. Esq. Amado Nervo. Col. Tequisquiapan. Cp. 78250,Tortillerías,58,22.153981,-100.992513
+665,Tortillerias Tradicionales,Tortillería Mithuga,Gral. Jose Moran. Entre Parque Lira y Enrique Torroella. Col. Ampliacion Daniel Garza. Cp. 11840,Tortillerías,15,19.40923,-99.19075
+666,Tortillerias Tradicionales,Tortillería Montecristo,Montecristo 20. Esq. Calle 16. Col. Santa Ana. Cp. 24040,Tortillerías,4,19.8339,-90.549528
+667,Tortillerias Tradicionales,Tortillería Mora,Bucareli 890-a. Esq. Lacas de Uruapan. Col. Vasco de Quiroga. Cp. 58230,Tortillerías,45,19.702501,-101.171815
+668,Tortillerias Tradicionales,Tortillería Morelos,Mariano Matamoros 68. Esq. Cerrada Matamoros. Col. Centro. Cp. 54000,Tortillerías,35,19.540885,-99.197799
+669,Tortillerias Tradicionales,Tortillería Morena,La Morena No. 96. Entre Xochimilco y Uxmal. Col. Narvarte Ote. Cp. 03070,Tortillerías,9,19.398395,-99.154105
+670,Tortillerias Tradicionales,Tortillería Mí Tortilla Sucursal Centro,Av. Constitución No. 11645. Entre Bastar Zozaya y Ruiz Cortinez. Col. Centro. Cp. 86000,Tortillerías,61,17.996908,-92.913325
+671,Tortillerias Tradicionales,Tortillería Nahuatlacas,Nahuatlacas Mz 108 Lt 31. Casi Esq. Rey Nezahualcoyotl. Col. Ajusco Coyoacan. Cp. 04300,Tortillerías,10,19.324526,-99.153975
+672,Tortillerias Tradicionales,Tortillería Nealtican,Ayuntamiento 408 a. Entre 4 Ote. y 6 Ote.. Col. la Libertad. Cp. 72130,Tortillerías,54,19.07188,-98.234447
+673,Tortillerias Tradicionales,Tortillería Nelly Sucursal Unica,Canal del Rosario 202. Esq. Priv. Canal del Rosario. Col. Calicanto. Cp. 68150,Tortillerías,53,17.05641,-96.69423
+674,Tortillerias Tradicionales,Tortillería Neza,Rey Nezahualcóyotl Mz. 92 Lt. 17. Casi Esq. Mixtecas. Col. Ajusco Coyoacan. Cp. 04300,Tortillerías,10,19.325522,-99.15569
+675,Tortillerias Tradicionales,Tortillería Nixtali,Domingo Diez 501. Entre Ignacio Allende y Aquiles Serdan. Col. el Empleado. Cp. 62250,Tortillerías,46,18.943051,-99.235226
+676,Tortillerias Tradicionales,Tortillería Norma,Trigo 8429. Entre Garambullo y Lechuguilla. Col. Granjero. Cp. 32500,Tortillerías,7,31.666035,-106.405594
+677,Tortillerias Tradicionales,Tortillería Nueva Esperanza,1a Oriente Sur S/n. Entre Entre 4a y 5a Sur. Col. San Roque. Cp. 29066,Tortillerías,5,16.74957,-93.11618
+678,Tortillerias Tradicionales,Tortillería Nuevo Fenix,Calle 54 Loc. 5-6 . Interior Mercado San Benito por 67 y 69. Col. Centro. Cp. 97230,Tortillerías,67,20.96222,-89.62015
+679,Tortillerias Tradicionales,Tortillería Nuria,Pachuca No. 51. Entre Juan Escutia y Juan de la Barrera. Col. Condesa. Cp. 06140,Tortillerías,11,19.41673,-99.17698
+680,Tortillerias Tradicionales,Tortillería Oceania,Polinesia 421. Esq. Nueva Zelanda. Col. Oceania. Cp. 25290,Tortillerías,20,25.441835,-100.967199
+681,Tortillerias Tradicionales,Tortillería Oceania Boulevares,Hawai 256 Loc. 10. Col. Oceanía Boulevares. Cp. 25290,Tortillerías,20,25.447392,-100.966197
+682,Tortillerias Tradicionales,Tortillería Odette,Av. del Taller No. 502. Esq. Doctor Nicólas León. Col. Jardín Balbuena. Cp. 15900,Tortillerías,17,19.413593,-99.110927
+683,Tortillerias Tradicionales,Tortillería Olmeca Sucursal Centro,Hermanos Bastar Zozaya S/n. Entre Av. Francisco Javier Mina y Eusebio Castillo. Col. Centro. Cp. 86000,Tortillerías,61,17.998132,-92.920008
+684,Tortillerias Tradicionales,Tortillería Ortíz,Calle Lechuguilla No. 152-a. Esq. Antonio de Villarreal. Col. Nicolás Romero. Cp. 58258,Tortillerías,45,19.704468,-101.150891
+685,Tortillerias Tradicionales,Tortillería Pakal,Gabriel Avilés S/n Loc. 2b. Entre Andres de Urdaneta y Antonio Pigafetta. Col. Fraccionamiento Hornos. Cp. 39355,Tortillerías,39,16.85923,-99.89147
+686,Tortillerias Tradicionales,Tortillería Pan de Paz,El Pensil #17. Entre Francisco Sarabia y Aranda Osorio. Col. los Choferes. Cp. 29077,Tortillerías,5,16.746556,-93.090791
+687,Tortillerias Tradicionales,Tortillería Pa´tu Casa,Juan Alvares 329-a. Esq. Lino Merino. Col. Centro. Cp. 86077,Tortillerías,61,17.995034,-92.918378
+688,Tortillerias Tradicionales,Tortillería Pedregal San Antonio,Calle Central Norte 155 Entre Primera Norte Poniente y 2da. Av Norte Ote. Col. Pedregal San Antonio. Cp. 29014,Tortillerías,5,16.78217,-93.10376
+689,Tortillerias Tradicionales,Tortillería Pelayo,Av Colli 2075-b. Esq. Cordilleras. Col. Colli el Urbano. Cp. 45070,Tortillerías,44,20.645982,-103.4279
+690,Tortillerias Tradicionales,Tortillería Penipak,19a Poniente Sur No. 755. Entre 6a Av. Sur y Periférico Sur Pte. Col. Penipak. Cp. 29060,Tortillerías,5,16.75031,-93.13564
+691,Tortillerias Tradicionales,Tortillería Persia,Persia No. 48a. Entre Cairo y Asia. Col. Romero Rubio. Cp. 15400,Tortillerías,17,19.44466,-99.099385
+692,Tortillerias Tradicionales,Tortillería Pinzon,Rivapalacios No. 51. Entre Calle 16 y Calle 14. Col. Barrio de San Francisco. Cp. 24010,Tortillerías,4,19.846577,-90.526367
+693,Tortillerias Tradicionales,Tortillería Piscis,Valle Grande No. 91. Esq. Valle del Valle del Yang-tse. Col. Valle Aragón 1a. Sección. Cp. 57100,Tortillerías,33,19.491534,-99.05657
+694,Tortillerias Tradicionales,Tortillería Pollito Campesino,Retorno 18 de Av. del Taller. Esq. Av. del Taller. Col. Jardín Balbuena. Cp. 15900,Tortillerías,17,19.413395,-99.109274
+695,Tortillerias Tradicionales,Tortillería Ponchis,Centro Urbano No. 53. Esq. Citlaltepec. Col. Infonavit Norte. Cp. 54720,Tortillerías,27,19.676737,-99.217186
+696,Tortillerias Tradicionales,Tortillería Por-k,Av. Tecnologico 3145. Entre Ruiseñor y Valle del Rodano. Col. del Marquez. Cp. 32607,Tortillerías,7,31.700169,-106.426173
+697,Tortillerias Tradicionales,Tortillería Premium,Blv. de los Aztecas S/n. Esq. Tochtepec. Col. Ciudad Azteca 3ra Secc.. Cp. 55120,Tortillerías,28,19.53393,-99.018816
+698,Tortillerias Tradicionales,Tortillería Premium,García Diego 400. Esq. Mariano Ávila. Col. Valle de Tequisquiapan. Cp. 78230,Tortillerías,58,22.155953,-100.992146
+699,Tortillerias Tradicionales,Tortillería Progreso,Int. Mercado Emlio Sánchez Piedras Local 279. Entre Emilio Sánchez Piedras y Lira y Ortega. Col. Centro. Cp. 90000,Tortillerías,64,19.322306,-98.236582
+700,Tortillerias Tradicionales,Tortillería Progreso,Progreso 15. Entre Telegrafos y Calle del Angel. Col. Centro. Cp. 98600,Tortillerías,68,22.751734,-102.517662
+701,Tortillerias Tradicionales,Tortillería Promasa,Aquiles Serdan S/n. Entre Bravo y Ocampo. Col. Centro. Cp. 23000,Tortillerías,3,24.157253,-110.31552
+702,Tortillerias Tradicionales,Tortillería Quetzalli,Aristeo Mercado 666. Esq. Agustín Arriaga Rivera. Col. Nueva Chapultepec Sur. Cp. 58280,Tortillerías,45,19.68762,-101.17266
+703,Tortillerias Tradicionales,Tortillería R. Maya,Av. Tamaulipas 78. Entre Rafaela de Romero y Rayon. Col. Centro. Cp. 83100,Tortillerías,60,29.093733,-110.947868
+704,Tortillerias Tradicionales,Tortillería Reforma,Reforma 705. Esq. Gomez Farias. Col. Centro. Cp. 68000,Tortillerías,51,17.069231,-96.721297
+705,Tortillerias Tradicionales,Tortillería Republica,Sierra Mojada 2199-a. Esq. Salamanca. Col. Republica Oriente. Cp. 25280,Tortillerías,20,25.438612,-100.986458
+706,Tortillerias Tradicionales,Tortillería Ricky,Atlixco No. 145. Entre Campeche y Alfonso Reyes. Col. Hipodromo Condesa. Cp. 06170,Tortillerías,11,19.37931,-99.14055
+707,Tortillerias Tradicionales,Tortillería Rio Grande,Paseo Triunfo de la Republica 4450 Loc. 51. Esq. Adolfo Lopez M.. Col. Monumental. Cp. 32310,Tortillerías,7,31.737078,-106.445209
+708,Tortillerias Tradicionales,Tortillería Rocio,Calle Central Norte 221. Entre 20 de Noviembre y Rio Montecristo. Col. Albania Alta. Cp. 29010,Tortillerías,5,16.77697,-93.11221
+709,Tortillerias Tradicionales,Tortillería Rocío,República de Perú 2332. Entre República de Costa Rica y República de Guatemala. Col. Humaya. Cp. 80020,Tortillerías,59,24.824947,-107.41077
+710,Tortillerias Tradicionales,Tortillería Rolos Sucursal Unica,69 Núemero 551. Entre 66 y 64. Col. Centro. Cp. 97000,Tortillerías,67,20.962753,-89.627565
+711,Tortillerias Tradicionales,Tortillería Roma,Av. Monterrey No. 256. Entre Nayarit y Campeche. Col. Roma Sur. Cp. 06700,Tortillerías,11,19.410097,-99.16211
+712,Tortillerias Tradicionales,Tortillería Rosa Verde (la Torti),Rosa Venus S/n. Esq. Tiziano. Col. el Alfalfar. Cp. 01470,Tortillerías,19,19.3753,-99.20185
+713,Tortillerias Tradicionales,Tortillería Rosita,Amapolas # 619. Palmeras y Belisario Domingez. Col. Reforma. Cp. 68050,Tortillerías,51,17.075967,-96.714951
+714,Tortillerias Tradicionales,Tortillería Rosita,Blvd. Solidaridad 118. Entre Av. los Mochis y Jesús Lujan Verdugo. Col. Emiliano Zapata. Cp. 83280,Tortillerías,60,29.052572,-110.963568
+715,Tortillerias Tradicionales,Tortillería Rosita,Brasilia No. 301. Esq. Santiago. Col. el Cortijo. Cp. 37250,Tortillerías,38,21.134905,-101.661585
+716,Tortillerias Tradicionales,Tortillería Rosy Sucursal Luis Donaldo Colosio,Av. 30 Norte S/n. Entre Calle 106 y 108. Col. Luis Donaldo Colosio. Cp. 77710,Tortillerías,57,20.653328,-87.059086
+717,Tortillerias Tradicionales,Tortillería Sagrado Corazón de Jesús,Refugio No. 202. Casi Esq. Av. Guadalupe Oriental. Col. Oriental. Cp. 37510,Tortillerías,38,21.107362,-101.654992
+718,Tortillerias Tradicionales,Tortillería Sambol 2,Degollado 4-a. Entre Matamoros y No Reelección. Col. Centro. Cp. 62000,Tortillerías,46,18.924667,-99.235977
+719,Tortillerias Tradicionales,Tortillería Sambol 3 Sucursal Degollado,Matamoros 11. Entre Santos Degollado y Aragón. Col. Centro. Cp. 62000,Tortillerías,46,18.924308,-99.236557
+720,Tortillerias Tradicionales,Tortillería Sambol Sucursal Degollado 1,Santos Degollado 20. Entre San Juan y Matamoros. Col. Centro. Cp. 62000,Tortillerías,46,18.924497,-99.237234
+721,Tortillerias Tradicionales,Tortillería San Angel,Ruben Posada Pompa 5210. Esq. Elisa Dosamantes. Col. San Angel. Cp. 32389,Tortillerías,7,31.719037,-106.441191
+722,Tortillerias Tradicionales,Tortillería San Antonio,Ojo Caliente 304-a. Esq. el Salitre. Col. Ojo Caliente Iii. Cp. 20190,Tortillerías,1,21.874212,-102.247971
+723,Tortillerias Tradicionales,Tortillería San Benito,De la Bugambilia 701. Entre Piracantos y de la Bugambilia. Col. Jardines de Jerez I Seccion. Cp. 37530,Tortillerías,38,21.09605,-101.6398
+724,Tortillerias Tradicionales,Tortillería San Benito,Lomas del Consuelo S/n. Entre Frontera y Telegrafos. Col. Lomas del Consuelo. Cp. 98600,Tortillerías,68,22.753374,-102.521344
+725,Tortillerias Tradicionales,Tortillería San Benito,Oriente 91 No. 3113. Entre Congreso de la Unión y Norte 62-a. Col. Mártires de Río Blanco. Cp. 07880,Tortillerías,12,19.4609,-99.11274
+726,Tortillerias Tradicionales,Tortillería San Cristobal,Justo Corro 2167. Entre Luis G. Cuevas y Francisco Marquez. Col. Lomas del Paradero. Cp. 44840,Tortillerías,41,20.65042,-103.31408
+727,Tortillerias Tradicionales,Tortillería San Fernando,Calle 53 No. 353. Entre 132-a y 134 Diagonal. Col. el Porvenir. Cp. 97226,Tortillerías,67,20.994866,-89.66562
+728,Tortillerias Tradicionales,Tortillería San Jose,Lirios 112. Bugambilias y Crisantemos. Col. Jardines de Jerez. I Seccion. Cp. 37530,Tortillerías,38,21.095397,-101.638756
+729,Tortillerias Tradicionales,Tortillería San Jose,Loc. 285 Mercado de la Sierra Gregorio Mendez Magaña. Paseo de la Sierra Esq. Esperanza Iris. Col. Reforma. Cp. 86090,Tortillerías,61,17.979616,-92.92933
+730,Tortillerias Tradicionales,Tortillería San Jose,Rancho Santa Maria S/n Locales 6 y 7. Casi Esq. Paseo de los Jinetes. Col. Fuentes del Valle. Cp. 54910,Tortillerías,37,19.635244,-99.131892
+731,Tortillerias Tradicionales,Tortillería San José,Av. Hacienda de la Gavia No. 23b. Esq. Hacienda Tapaxco. Col. Impulsora Popular Avícola. Cp. 57130,Tortillerías,33,19.479597,-99.049692
+732,Tortillerias Tradicionales,Tortillería San Juan,Enrique Félix Castro 2459. Enseguida de Six. Col. Humaya. Cp. 80028,Tortillerías,59,24.824913,-107.418518
+733,Tortillerias Tradicionales,Tortillería San Juan Malverde,Blvd. la Luz 2703. Casi Esq. Blvd. Barrio de Guadalupe. Col. San Pedro de los Hernandez. Cp. 37280,Tortillerías,38,21.118724,-101.643719
+734,Tortillerias Tradicionales,Tortillería San Judas Tadeo,J.m. Alcocer 275. Entre Revillagigedo y Pino Suarez. Col. Ortiz Rubio. Cp. 91750,Tortillerías,66,19.182551,-96.139091
+735,Tortillerias Tradicionales,Tortillería San Judas Tadeo,Paseo de la Sierra 437-c. Entre Noverola y Centenario Instituto Juárez. Col. Reforma. Cp. 86090,Tortillerías,61,17.980905,-92.929583
+736,Tortillerias Tradicionales,Tortillería San Luis,Alhondiga 15. Esq. San Luis. Col. Centro. Cp. 78000,Tortillerías,58,22.157309,-100.975692
+737,Tortillerias Tradicionales,Tortillería San Luis Sucursal 2,Independencia 405. Entre Himno Nacional y Pintores. Col. Himno Nacional 2a. Seccion. Cp. 78369,Tortillerías,58,22.136607,-100.980357
+738,Tortillerias Tradicionales,Tortillería San Luis Sucursal 3,San Luis 490. Entre Allende y Zaragoza. Col. Centro. Cp. 78000,Tortillerías,58,22.156353,-100.978297
+739,Tortillerias Tradicionales,Tortillería San Marcos,Antiguo Camino a San Ignacio No. 325. Entre Ambiente y Ecología. Col. Colinas de San Ignacio. Cp. 20016,Tortillerías,1,21.898229,-102.319913
+740,Tortillerias Tradicionales,Tortillería San Martin Caballero,30 Avenida Norte Mz. 353 Lt. 1. Entre Calle 66 Norte y Calle 68 Norte. Col. Luis Donaldo Colosio. Cp. 77710,Tortillerías,57,20.645213,-87.06545
+741,Tortillerias Tradicionales,Tortillería San Martín,Pino Suarez 660. Esq. Chuparrosa. Col. Centro. Cp. 37000,Tortillerías,38,21.114033,-101.685591
+742,Tortillerias Tradicionales,Tortillería San Pedro,Av. José María Chávez No. 461. Esq. Ignacio T. Chávez. Col. Zona Centro. Cp. 20000,Tortillerías,1,21.875665,-102.295023
+743,Tortillerias Tradicionales,Tortillería San Ramon,Cerezos 1127 l-a. Esq. Azucenas. Col. San Ramon. Cp. 72490,Tortillerías,54,18.963104,-98.267866
+744,Tortillerias Tradicionales,Tortillería Sandy,Hacienda la Bola 3. Esq. Niños Heroes. Col. Villas de San Jose. Cp. 54910,Tortillerías,37,19.633357,-99.132901
+745,Tortillerias Tradicionales,Tortillería Santa Barbara,Fresno 1937. Nogal y Roble. Col. el Fresno. Cp. 44900,Tortillerías,41,20.657143,-103.369747
+746,Tortillerias Tradicionales,Tortillería Santa Cruz,Guillermo Prieto 4445. Entre Colosio y Perla. Col. Inapala. Cp. 23098,Tortillerías,3,24.135327,-110.332088
+747,Tortillerias Tradicionales,Tortillería Santa Cruz,Huicholes No. 6. Entre Calle de las Mixtecas y Otomies. Col. Santa Cruz Acatlán. Cp. 53150,Tortillerías,32,19.484766,-99.243711
+748,Tortillerias Tradicionales,Tortillería Santa Cruz,Jose Ma. Morelos y Pavon 104. Esq. Priv. Plutarco Elias Calles (cercana a la Ceda). Col. Maximo Gamiz. Cp. 34230,Tortillerías,21,24.03511,-104.629954
+749,Tortillerias Tradicionales,Tortillería Santa Cruz Sucursal Pedro Fuentes,Pedro Fuentes 503. Entre Juan Alvarez y Doña Fidencia. Col. Centro. Cp. 86000,Tortillerías,61,17.995435,-92.917882
+750,Tortillerias Tradicionales,Tortillería Santa Fe,Everardo Gamiz 607. Entre Manuel a. Camacho y Adolfo Ruiz Cortine. Col. Santa Fe. Cp. 34240,Tortillerías,21,24.031022,-104.633245
+751,Tortillerias Tradicionales,Tortillería Santa Fé del Encino,Cristobal Colón No. 645. Entre Av. Paseo de la Cruz y Alba. Col. Barrio del Encino. Cp. 20240,Tortillerías,1,21.873284,-102.293332
+752,Tortillerias Tradicionales,Tortillería Santa Lucia,Josefa Ortiz de Dominguez 601. Esq. Santana. Col. Barrio el Encino. Cp. 20240,Tortillerías,1,21.872436,-102.288401
+753,Tortillerias Tradicionales,Tortillería Santa Martha,Calle 2 de Abril 257. Entre Ignacio Zaragoza y Mariano Matamoros. Col. Centro. Cp. 86000,Tortillerías,61,17.99328,-92.924596
+754,Tortillerias Tradicionales,Tortillería Santa Monica,Andres Teheran 564. Hospital y Juan Alvarez. Col. Santa Tere. Cp. 44600,Tortillerías,41,20.685047,-103.368023
+755,Tortillerias Tradicionales,Tortillería Santa Rosa,Av. Independencia 3601. Esq. Urquidi. Col. Santa Rosa. Cp. 31050,Tortillerías,6,28.628626,-106.063532
+756,Tortillerias Tradicionales,Tortillería Santa Tere,Alfredo Carrasco 11. Manuel Acuña y Juan Alvarez. Col. Santa Teresita. Cp. 44600,Tortillerías,41,20.684386,-103.368651
+757,Tortillerias Tradicionales,Tortillería Santa Tere,Gabriel Ramos Millan No. 392. Herrera y Cairo y Joaquin Angulo. Col. Santa Teresita. Cp. 44600,Tortillerías,41,20.682888,-103.367144
+758,Tortillerias Tradicionales,Tortillería Santi,Calle Atotonilco No. 39. Entre Dolores Hidalgo y Cuatitlán. Col. San Felipe de Jesús. Cp. 07510,Tortillerías,12,19.491549,-99.074047
+759,Tortillerias Tradicionales,Tortillería Santisima Trinidad,Mariano Monterde S/n. Esq. Teresa de Calcuta. Col. el Refugio. Cp. 34170,Tortillerías,21,24.011584,-104.658407
+760,Tortillerias Tradicionales,Tortillería Sarita,29 Pte. No. 318. 3 Sur y 5 Sur. Col. Chulavista. Cp. 72420,Tortillerías,54,19.035005,-98.207798
+761,Tortillerias Tradicionales,Tortillería Sarita,Ildefonso Green 119. Entre Manifiesto de las Playitas y Francisco J. Mújica. Col. Revolución 2. Cp. 23075,Tortillerías,3,24.11514,-110.32477
+762,Tortillerias Tradicionales,Tortillería Segura Sucursal Lincoln,Lincoln 5816. Entre Pelicano y Carpintero. Col. Valle Verde 2do. Sector. Cp. 64117,Tortillerías,49,25.736982,-100.376577
+763,Tortillerias Tradicionales,Tortillería Serdan,Aquiles Serdan 5145. Esq. Tenochtitlan. Col. Puesta del Sol. Cp. 23090,Tortillerías,3,24.130584,-110.337451
+764,Tortillerias Tradicionales,Tortillería Silvia,Nicolas del Puerto # 203. Morelos y Calz. de la Republica. Col. Centro. Cp. 68000,Tortillerías,51,17.061367,-96.71583
+765,Tortillerias Tradicionales,Tortillería Sin Nombre,7 de Enero No. 3 Mz. G. Entre Andador el Acero y Siderurgia. Col. Infonavit 1ro. de Mayo. Cp. 68020,Tortillerías,51,17.081423,-96.710773
+766,Tortillerias Tradicionales,Tortillería Sin Nombre,Av. Dolores Hidalgo No. 205 Local 60. Entre Tamazula y Apatzingan (int. Mercado San Felipe de Jesús). Col. San Felipe de Jesús. Cp. 07510,Tortillerías,12,19.493108,-99.076794
+767,Tortillerias Tradicionales,Tortillería Sin Nombre,Av. Rancho Santa Maria S/n. Entre Llano y la Montaña. Col. Villas de San Jose. Cp. 54910,Tortillerías,37,19.634835,-99.133225
+768,Tortillerias Tradicionales,Tortillería Sin Nombre,Av. de las Torres Mza. 56 Lte. 22. Casi Esq. Nochebuena. Col. San Miguel Teotongo. Cp. 09630,Tortillerías,14,19.34705,-98.99232
+769,Tortillerias Tradicionales,Tortillería Sin Nombre,Bosque de las Casaurinas S/n. Esq. Bosques de los Cedros. Col. los Héroes Tecámac. Cp. 55764,Tortillerías,34,19.62882,-99.0358
+770,Tortillerias Tradicionales,Tortillería Sin Nombre,Bosques de los Cedros No. 8. Casi Esq. Bosques de los Pirules. Col. los Héroes Tecámac. Cp. 55764,Tortillerías,34,19.62978,-99.03378
+771,Tortillerias Tradicionales,Tortillería Sin Nombre,Calle 4 S/n. Entre Av. Mandarina y Av. del Mercado. Col. Mercado de Abastos. Cp. 44530,Tortillerías,41,20.656302,-103.381353
+772,Tortillerias Tradicionales,Tortillería Sin Nombre,Congreso de la Unión No. 44. Int. Mercado 53 Río Blanco. Pasillo 8a. Col. Mártires de Río Blanco. Cp. 07880,Tortillerías,12,19.46111,99.11288
+773,Tortillerias Tradicionales,Tortillería Sin Nombre,España 1089. Calzada del Aguila y Regulo. Col. Moderna. Cp. 44190,Tortillerías,41,20.659287,-103.353163
+774,Tortillerias Tradicionales,Tortillería Sin Nombre,Fresno 1171. Entre Nogal y Naranjo. Col. del Fresno. Cp. 44900,Tortillerías,41,20.657319,-103.3703
+775,Tortillerias Tradicionales,Tortillería Sin Nombre,Hacienda de la Noria No. 112 Local 31. Int. Mercado Gustavo Baz. Col. Impulsora Popular Avicola. Cp. 57130,Tortillerías,33,19.481456,-99.046477
+776,Tortillerias Tradicionales,Tortillería Sin Nombre,Hacienda de la Noria S/n. Esq. Hacienda Torrecillas. Col. Impulsora Popular Avicola. Cp. 57130,Tortillerías,33,19.482026,-99.047851
+777,Tortillerias Tradicionales,Tortillería Sin Nombre,José María Morelos Local 621 del Mercado Cabecera Municial. Col. San Bartolo Naucalpan. Cp. 53000,Tortillerías,32,19.471415,-99.237859
+778,Tortillerias Tradicionales,Tortillería Sin Nombre,Mercado Emilio Sanchez Piedras (int.) Entre e. Sanches P. y Lira. Col. Centro. Cp. 90000,Tortillerías,64,19.322306,-98.236582
+779,Tortillerias Tradicionales,Tortillería Sin Nombre,Morelos S/n. Esq. Andador Dos. Col. San Bartolo Naucalpan. Cp. 53000,Tortillerías,32,19.471721,-99.237579
+780,Tortillerias Tradicionales,Tortillería Sin Nombre,Oriente 91 No. 3329. Entre Norte 66-a y Norte 68. Col. Cuchilla de la Joya. Cp. 07880,Tortillerías,12,19.46031,-99.11036
+781,Tortillerias Tradicionales,Tortillería Sin Nombre,Pedro Montoya No. 428 a. Entre Moctezuma y 16 de Septiembre. Col. Centro. Cp. 78049,Tortillerías,58,22.160803,-100.976276
+782,Tortillerias Tradicionales,Tortillería Sin Nombre,Reyna Ixtlixóchitl No. 104. Entre Mixtecas y Totonacas. Col. Ajusco. Cp. 04300,Tortillerías,10,19.324316,-99.157042
+783,Tortillerias Tradicionales,Tortillería Sin Nombre,Rio Churubusco S/n. Pasillo 2 Local 38 Nave C. Esq. Canal de Apatlaco (int. Central de Abasto Iztapalapa). Col. Ejido del Moral. Cp. 09030,Tortillerías,14,19.379137,-99.086808
+784,Tortillerias Tradicionales,Tortillería Sin Nombre,Álvaro Obregón S/n. Int. del Mercado 20 de Noviembre. Col. Revolución. Cp. 56390,Tortillerías,24,19.401296,-98.924595
+785,Tortillerias Tradicionales,Tortillería Soco,Luis Mora Tovar 147. Entre Av. Solidaridad y Manuel Perez Coronado. Col. Camelinas. Cp. 58290,Tortillerías,45,19.68511,-101.1739
+786,Tortillerias Tradicionales,Tortillería Sofi,Romulo O´farril No. 302. Esq. Jalapa. Col. Progreso. Cp. 01080,Tortillerías,19,19.340962,-99.206637
+787,Tortillerias Tradicionales,Tortillería Sofia,Rey Moctezuma No. 145. Entre Chichimecas y Mixtecas. Col. Ampliacion Candelaria. Cp. 04300,Tortillerías,10,19.32682,-99.153987
+788,Tortillerias Tradicionales,Tortillería Super Tortillerama,Severa Lara 6. Entre Ignacio Zaragoza y Priv. Guerrero. Col. Centro. Cp. 76000,Tortillerías,55,20.587122,-100.392745
+789,Tortillerias Tradicionales,Tortillería Susy,Rey Ixtlixochitl Mz. 82 Lt 17. Esq.coras. Col. Ajusco. Cp. 04300,Tortillerías,10,19.322349,-99.154871
+790,Tortillerias Tradicionales,Tortillería Tepito,Matamoros 31. Esq. el Pipila. Col. Centro. Cp. 39300,Tortillerías,39,16.853744,-99.904015
+791,Tortillerias Tradicionales,Tortillería Tere,Manuel Muñiz 618. Entre Cuautla y Juarez. Col. Juarez. Cp. 58010,Tortillerías,45,19.698228,-101.200068
+792,Tortillerias Tradicionales,Tortillería Teresita,Blvd.16 de Septiembre 605. Entre Av. Juarez y Av. Jose Maria Morelos. Col. Centro. Cp. 90300,Tortillerías,63,19.414658,-98.137916
+793,Tortillerias Tradicionales,Tortillería Tlahuica,Dwight W. Morrow 6. Entre Comonfort y Matamoros. Col. Centro. Cp. 62000,Tortillerías,46,18.92327,-99.23632
+794,Tortillerias Tradicionales,Tortillería Tlaolli,Citlaltepec 8. Esq. Pico de Palma. Col. Infonavit Zona Norte. Cp. 54720,Tortillerías,27,19.67596,-99.21737
+795,Tortillerias Tradicionales,Tortillería Tlaxkalli,Viveros No. 150. Entre Granizo y Centella. Col. Garita de Jalisco. Cp. 78294,Tortillerías,58,22.13408,-101.016225
+796,Tortillerias Tradicionales,Tortillería Torti John,Av. Luis Hidalgo Monrroy No. 305. Entre Concepción Álvarez y Cl. Mina. Col. San Miguel. Cp. 09630,Tortillerías,14,19.356147,-99.081224
+797,Tortillerias Tradicionales,Tortillería Tortibasicos del Centro,Av. 5a Sur Poniente S/n. Entre 1a y 2a Poniente Sur. Col. Centro. Cp. 29000,Tortillerías,5,16.74955,-93.11815
+798,Tortillerias Tradicionales,Tortillería Tortihogar,Pedro Montoya 418. Entre Eje Vial Ponciano Arriaga y 16 de Septiembre. Col. Centro. Cp. 78000,Tortillerías,58,22.160759,-100.976191
+799,Tortillerias Tradicionales,Tortillería Tortilla&masa,17 Sur 2736. Entre 31 Pte. y 27 Pte.. Col. Volcanes. Cp. 72410,Tortillerías,54,19.038998,-98.216915
+800,Tortillerias Tradicionales,Tortillería Tortirrikas Sucursal 2,Interior del Mdo. Emilio Sanchez Piedras Local 284. Esq con Lira. Col. Centro. Cp. 90000,Tortillerías,64,19.322306,-98.236582
+801,Tortillerias Tradicionales,Tortillería Triple a,4a Sur Oriente S/n. Entre Calle Central Sur y 1a Oriente Sur. Col. Centro. Cp. 29000,Tortillerías,5,16.750092,-93.116132
+802,Tortillerias Tradicionales,Tortillería Trujillo,Manuel Gómez Pedraza No. 2608. Casi Esq. Roble. Col. Progreso. Cp. 64420,Tortillerías,49,25.695926,-100.337149
+803,Tortillerias Tradicionales,Tortillería Valdez,Fuente Escorial No. 2. Esq. Fuentes Romanas. Col. las Fuentes. Cp. 98613,Tortillerías,69,22.753628,-102.499292
+804,Tortillerias Tradicionales,Tortillería Valdez Sucursal 2,Av. Barones 163. Entre Av. del Marquez y Familia del Real. Col. Valles del Conde. Cp. 98612,Tortillerías,68,22.760168,-102.498558
+805,Tortillerias Tradicionales,Tortillería Valle,Av. Valle del Yang-tse No. 211. Casi Esquina Valle de Santiago. Col. Valle de Aragón 1a. Sección. Cp. 57100,Tortillerías,33,19.491282,-99.055496
+806,Tortillerias Tradicionales,Tortillería Valle de las Flores,Blvd. Eulalio Gutierrez 683. Entre Clavel y Calle Alheli. Col. Valle de las Flores. Cp. 25290,Tortillerías,20,25.43593,-100.95857
+807,Tortillerias Tradicionales,Tortillería Viar Sucursal Buena Vista,Universidad 1. Esq. Av. Cd. de México- Cuernavaca. Col. Buena Vista. Cp. 62130,Tortillerías,46,18.966291,-99.246799
+808,Tortillerias Tradicionales,Tortillería Vicky,Belisario Dominguez #708. H.c. Militar y Priv. Dalias. Col. Reforma. Cp. 68050,Tortillerías,51,17.074859,-96.71277
+809,Tortillerias Tradicionales,Tortillería Villa Coapa,Grijalva 11. Esq. Colegio de la Enseñanza. Col. Exhacienda de San Juan. Cp. 14387,Tortillerías,16,19.288752,-99.130409
+810,Tortillerias Tradicionales,Tortillería Villa Hermosa,Jose Maria Mendoza 256. Esq. Francisco Monteverde. Col. Balderrama. Cp. 83180,Tortillerías,60,29.104763,-110.971063
+811,Tortillerias Tradicionales,Tortillería Villahermosa,Pedro Rosales de Leon 6314 Esq. C. Tacotalpa. Col. San Angel. Cp. 32370,Tortillerías,7,31.717857,-106.430545
+812,Tortillerias Tradicionales,Tortillería Vizcaya,Salvador Nava 701. Esq. Porras. Col. Centro. Cp. 34000,Tortillerías,21,24.030177,-104.655861
+813,Tortillerias Tradicionales,Tortillería Willis,Av. Río Mayo No. 2. Esq. Río Frío. Col. Alfonso Ortíz Tirado. Cp. 09020,Tortillerías,14,19.39032,-99.07993
+814,Tortillerias Tradicionales,Tortillería Xitle,Xitle S/n. Esq. Blv de los Aztecas. Col. Ciudad Azteca 3ra Secc.. Cp. 55120,Tortillerías,28,19.535871,-99.024167
+815,Tortillerias Tradicionales,Tortillería Zacatecana,Isaac Newton 862. Entre de la Raza y Vicente Guerrero. Col. del Futuro. Cp. 32320,Tortillerías,7,31.727462,-106.427895
+816,Tortillerias Tradicionales,Tortillería Zempoala,Callejon 4 Cienegas 47. Entre Hernan Cortes y Miguel Hidalgo. Col. Centro. Cp. 91700,Tortillerías,66,19.19366,-96.13789
+817,Tortillerias Tradicionales,Tortillería de Lujo Sucursal Colosio,30 Avenida Norte. Esq. 96 Norte. Col. Luis Donaldo Colosio. Cp. 77710,Tortillerías,57,20.65122,-87.06092
+818,Tortillerias Tradicionales,Tortillería de Mi Abuelita,Melchor Muzquiz 1393. Entre Jose Maria Lafragua y Francisco de u. Col. Centro. Cp. 25000,Tortillerías,20,25.42039,-100.98602
+819,Tortillerias Tradicionales,Tortillería de la 10,10 Poniente No. 314-2. Entre 3 y 5 Norte. Col. Centro. Cp. 72000,Tortillerías,54,19.04957,-98.198863
+820,Tortillerias Tradicionales,Tortillería de la Torre Sucursal Unica,Chapultepec 700 Local 1082. Int. Central de Abastos Monterrey. Col. Santa Margarita. Cp. 67147,Tortillerías,48,25.664695,-100.26471
+821,Tortillerias Tradicionales,Tortillería del Carmen,Salto de los Salado 519. Entre Calvillito y Canada Honda. Col. Ojo Caliente 1. Cp. 20190,Tortillerías,1,21.88308,-102.254736
+822,Tortillerias Tradicionales,Tortillería del Centro,Guillermo Barroso Corichi No. 9. Entre Julian Carrilo y Zitlalpopocatl (frente a Bodega Aurrera Tlaxcala). Col. Centro. Cp. 90000,Tortillerías,64,19.320859,-98.237705
+823,Tortillerias Tradicionales,Tortillería del Mercado,20 de Noviembre 304. Entre Aldama y las Casas. Col. Centro. Cp. 68000,Tortillerías,51,17.05878,-96.727256
+824,Tortillerias Tradicionales,Tortillería del Rey,De la Voluntad. Esq. del Porvenir. Col. Fraccionamiento Horizontes. Cp. 80054,Tortillerías,59,24.814934,-107.427099
+825,Tortillerias Tradicionales,Tortillería el Buen Maiz,Lazaro Cardenas 327. Entre Calle 1 y Herrera. Col. Linda Vista. Cp. 94295,Tortillerías,66,19.150353,-96.12779
+826,Tortillerias Tradicionales,Tortillería el Buen Maiz Sucursal Abasolo,Mariano Abasolo 1037. Entre Ursulo Galván y González Pages. Col. Centro. Cp. 91700,Tortillerías,66,19.191237,-96.136739
+827,Tortillerias Tradicionales,Tortillería el Caminito,Miguel Aleman 137. Leona Vicario y Belisario Dominguez. Col. Zona Centro. Cp. 37000,Tortillerías,38,21.124165,-101.686221
+828,Tortillerias Tradicionales,Tortillería el Chino,Boulevard Solidaridad 135-b. Entre Ahome y los Pericos. Col. Emiliano Zapta. Cp. 83280,Tortillerías,60,29.04922,-110.963444
+829,Tortillerias Tradicionales,Tortillería el Comalito,Campero 174. Entre Calle 1 y Calle 2. Col. 21 de Abril. Cp. 91720,Tortillerías,66,19.180796,-96.14526
+830,Tortillerias Tradicionales,Tortillería el Conchalito Sucursal Arcos del Sol,Blvd. Constituyentes de 1975 No. 4835. Entre Mar Caribe y Mar Mediterraneo. Col. Arcos del Sol. Cp. 23090,Tortillerías,3,24.134703,-110.340065
+831,Tortillerias Tradicionales,Tortillería el Diamante Sucursal Unica,Allende 7737. Entre Bravo y Rayon. Col. Independencia. Cp. 22255,Tortillerías,2,32.526358,-117.041677
+832,Tortillerias Tradicionales,Tortillería el Divino Redentor,Mz. 54 Lt. 1. E-a Calle. Loc. 19 a 21. Col. Sm. 23. Cp. 77500,Tortillerías,56,21.167284,-86.82744
+833,Tortillerias Tradicionales,"Tortillería el Gallito, C. 59-a",Calle 59-a No. 565-c. Entre 82 y 84. Col. Centro. Cp. 97000,Tortillerías,67,20.973502,-89.637194
+834,Tortillerias Tradicionales,Tortillería el Globo,Ignacio Rayón 425. Col. Obregón. Cp. 37320,Tortillerías,38,21.130481,-101.682731
+835,Tortillerias Tradicionales,Tortillería el Granito,Mixtecas No. 171. Esq. Rey Topiltzin. Col. Ajusco. Cp. 04300,Tortillerías,10,19.322509,-99.157982
+836,Tortillerias Tradicionales,Tortillería el Grano de Oro,Angel Garcia Aburto 501. Esquina Obregon. Col. Olivares. Cp. 83180,Tortillerías,60,29.108432,-110.986204
+837,Tortillerias Tradicionales,Tortillería el Grano de Oro Sucursal Cuauhtemoc,Blvd. Cuauhtemoc Sur 2801. Int. Plaza Tropicana. Col. Davila. Cp. 22044,Tortillerías,2,32.516608,-117.021708
+838,Tortillerias Tradicionales,Tortillería el Guerrero,Prol. Canal de Miramontes No. 20. Entre Colegio Niñas y Colegio de la Caridad. Col. Exhacienda San Juan de Dios. Cp. 14387,Tortillerías,16,19.286063,-99.131234
+839,Tortillerias Tradicionales,Tortillería el Jardin,Calle 59 No. 797 . Entre Calle 114 y Calle 116. Col. Fraccionamiento Vaca Feliz Hidalgo. Cp. 97228,Tortillerías,67,20.984035,-89.654749
+840,Tortillerias Tradicionales,Tortillería el Javi,Venustiano Carranza Mz. 2 Lt. 71. Esq. Juan Escutia. Col. Sm. 222. Cp. 77500,Tortillerías,56,21.18333,-86.86654
+841,Tortillerias Tradicionales,Tortillería el Laberinto,Aldama No. 124 Loc. 82. Int. Mercado Genaro Codina. Col. Centro. Cp. 98000,Tortillerías,69,22.772249,-102.573303
+842,Tortillerias Tradicionales,Tortillería el Laberinto Sucursal 2,Calle del Tráfico No. 110. Entre Allende y Av. Juárez. Col. Centro. Cp. 98000,Tortillerías,69,22.772416,-102.573656
+843,Tortillerias Tradicionales,Tortillería el Maíz de Zapata,Cda. Emiliano Zapata No. 159. Entre Eje Central Lazaro Cardenas y Saratoga. Col. Portales. Cp. 03300,Tortillerías,9,19.36571,-99.15125
+844,Tortillerias Tradicionales,Tortillería el Metate,Ramon Corona 728. Esq. Francisco de Urdiñola. Col. Centro. Cp. 25000,Tortillerías,20,25.421394,-100.985344
+845,Tortillerias Tradicionales,Tortillería el Michoacano Sucursal la Cuchilla,Av. Diagonal Tulum S/n. Entre Puerto Juárez y Calle 46. Col. Sm. 75. Cp. 77527,Tortillerías,56,21.184085,-86.828054
+846,Tortillerias Tradicionales,Tortillería el Milagro,Paseo de la Victoria S/n. Casi Esq. Camino Viejo a San Jose. Col. Partido Senecu. Cp. 32539,Tortillerías,7,31.696949,-106.404287
+847,Tortillerias Tradicionales,Tortillería el Milagro,Prol. Tulúm Mz. 53 Lt 16. Esq. Calle 60-a. Col. Supermanzana 240. Cp. 77510,Tortillerías,56,21.184163,-86.83229
+848,Tortillerias Tradicionales,Tortillería el Milagro,Viveros de Tepexpan 24. Col. Viveros del Valle. Cp. 54060,Tortillerías,35,19.529755,-99.219795
+849,Tortillerias Tradicionales,Tortillería el Parian,Mz. 9. Lt. 29. Calle 7. Esq. Calle 18. Col. Sm. 66. Cp. 77500,Tortillerías,56,21.1742,-86.82924
+850,Tortillerias Tradicionales,Tortillería el Pueblito,Av. Costera Miguel Alemán S/n. Esq. Juan Serrano (interior Mercado el Pueblito Local 11). Col. Fracc. Magallanes. Cp. 39670,Tortillerías,39,16.861627,-99.87711
+851,Tortillerias Tradicionales,Tortillería el Punto,33 Poniente No. 1911-a. Entre 19 Sur y 21 Sur. Col. Volcanes. Cp. 72400,Tortillerías,54,19.038851,-98.219494
+852,Tortillerias Tradicionales,Tortillería el Ranchito,Benito Juarez 507. Entre Emiliano Zapata y Delfina Arrollo. Col. J. Guadalupe Rodriguez. Cp. 34280,Tortillerías,21,24.025819,-104.634685
+853,Tortillerias Tradicionales,Tortillería el Rayo,5 de Febrero 432 Ote.. Esq. Regato. Col. Centro. Cp. 34000,Tortillerías,21,24.025218,-104.658509
+854,Tortillerias Tradicionales,Tortillería el Refugio,Huerto los Ciruelos 303. Entre Laureles y Olmos. Col. Fraccionamiento Trinidad de las Huertas. Cp. 68120,Tortillerías,51,17.050459,-96.716654
+855,Tortillerias Tradicionales,Tortillería el Refugio,Leona Vicario 207. Entre Gardenia y Miguel Aleman. Col. Obrera. Cp. 37340,Tortillerías,38,21.123517,-101.68687
+856,Tortillerias Tradicionales,Tortillería el Refugio Sucursal Centro,Porfirio Diaz # 708. Quetzalcoatl y Cosijopi. Col. Centro. Cp. 68000,Tortillerías,51,17.068557,-96.725242
+857,Tortillerias Tradicionales,Tortillería el Roble,Villas de México No. 294. Esq. Villas de Suiza. Col. Roble Nuevo. Cp. 66050,Tortillerías,47,25.784629,-100.317543
+858,Tortillerias Tradicionales,Tortillería el Roble Ii,Nahualtlacas 222. Esq. Libertad. Col. Azcapotzalco. Cp. 34160,Tortillerías,21,24.011191,-104.653051
+859,Tortillerias Tradicionales,Tortillería el Rosario,Jardin Allende 113. Entre Ignacio Lopez Rayon y 27 de Septiembre. Col. Obregón. Cp. 37320,Tortillerías,38,21.131257,-101.682114
+860,Tortillerias Tradicionales,Tortillería el Serranito,Blvd. Fuentes del Valle No. 325. Entre Fuentes del Valle y Bucano. Col. Fuentes del Valle. Cp. 54910,Tortillerías,37,19.631175,-99.139368
+861,Tortillerias Tradicionales,Tortillería el Señor de Tila Sucursal Centro,Local 1. Modulo 54. Int. Mercado Jose Ma. Pino Suarez. Entre Amado Nervo y Hermanos Bastar Zozaya. Col. Centro. Cp. 86000,Tortillerías,61,17.996861,-92.914964
+862,Tortillerias Tradicionales,Tortillería el Señor de la Luz,Gamma No. 118. Esq. Corteza. Col. Mezquital de Jerez. Cp. 37545,Tortillerías,38,21.091399,-101.626763
+863,Tortillerias Tradicionales,Tortillería el Sol,Blvd. Hilario Medina 4710. Entre Frontón y Tenis. Col. Unidad Deportiva 1. Cp. 37237,Tortillerías,38,21.144591,-101.652429
+864,Tortillerias Tradicionales,Tortillería el Supremito,Calle 54 S/n. Area Carretilleros. Entre Calle 65 y Calle 67. Col. Centro. Cp. 97000,Tortillerías,67,20.962902,-89.620156
+865,Tortillerias Tradicionales,Tortillería el Tapatio,Mandujano No. 45. Esq. Av. 45 Metros. Col. San Bartolo Atepehuacan. Cp. 07730,Tortillerías,12,19.49154,-99.141307
+866,Tortillerias Tradicionales,Tortillería el Tapatio Sucursal Zona Centro,Benito Juarez 428. Esq. Larreategui. Col. Zona Centro. Cp. 20000,Tortillerías,1,21.885418,-102.29679
+867,Tortillerias Tradicionales,Tortillería el Tejaban,Zalatitan 212. Esq. Venustiano Carranza. Col. San Pedro. Cp. 45500,Tortillerías,42,20.641874,-103.305125
+868,Tortillerias Tradicionales,Tortillería el Vencedor,Av. 20 de Noviembre 107. Entre Blvd.16 de Septiembre y Calle 2 de Abril. Col. Centro. Cp. 90300,Tortillerías,63,19.413336,-98.135513
+869,Tortillerias Tradicionales,Tortillería el Yuca,Canal de Desagüe No. 4. Esq. Matamoros. Col. Centro. Cp. 39300,Tortillerías,39,16.852714,-99.904281
+870,Tortillerias Tradicionales,Tortillería la 10 Sucursal Lomas de Casa Blanca,Av. 10 S/n. Entre Av. 25 y Av. 27. Col. Lomas de Casa Blanca. Cp. 76080,Tortillerías,55,20.570415,-100.392998
+871,Tortillerias Tradicionales,Tortillería la Alteña,Acceso Sur No. 134-a. Entre Independencia y Emiliano Zapata. Col. San Juan de Dios. Cp. 37004,Tortillerías,38,21.113645,-101.683101
+872,Tortillerias Tradicionales,Tortillería la Alteña,Chuparrosa No. 219. Esq. Nueva. Col. San Juan de Dios. Cp. 37157,Tortillerías,38,21.113435,-101.683811
+873,Tortillerias Tradicionales,Tortillería la Alteña,Reforma No. 503 y 505. Entre Av. Miguel Aleman y Pirulito. Col. Bellavista. Cp. 37360,Tortillerías,38,21.121089,-101.687177
+874,Tortillerias Tradicionales,Tortillería la Antena,Mz. 8. Lt. 34. Col. Region 218. Cp. 77515,Tortillerías,56,21.177919,-86.83082
+875,Tortillerias Tradicionales,Tortillería la Aurora Sucursal Sn. Jorge,Leon Xiii 4324. Esq. Calle San Pablo. Col. Sn Jorge. Cp. 64330,Tortillerías,49,25.724669,-100.36632
+876,Tortillerias Tradicionales,Tortillería la Autentica,La Cauda 773. Entre la Noche y Hercules. Col. Jardines del Bosque. Cp. 45520,Tortillerías,41,20.66497,-103.38226
+877,Tortillerias Tradicionales,Tortillería la Aventurera,Pedro Moreno No. 208. Entre Esperanza y Vicente Guerrero. Col. San Rafael. Cp. 24090,Tortillerías,4,19.827118,-90.535064
+878,Tortillerias Tradicionales,Tortillería la Azteca,Arroyo de la Plata S/n. Int. Mercado Arroyo de la Plata. Col. Centro. Cp. 98000,Tortillerías,69,22.770958,-102.572439
+879,Tortillerias Tradicionales,Tortillería la Azteca,Ochoa 4216. Entre Calle 44 y Calle 42. Col. Dale. Cp. 31030,Tortillerías,6,28.6145,-106.071971
+880,Tortillerias Tradicionales,Tortillería la Balanza,Calle de Mina No 34. Entre Cuahutemosc y Melchor Ocampo. Col. Centro. Cp. 39300,Tortillerías,39,16.853203,-99.90607
+881,Tortillerias Tradicionales,Tortillería la Balanza,Jose López Portillo Mza. 52 Lte. 18. Casi Esq. Fresno. Col. San Miguel Teotongo. Cp. 09630,Tortillerías,14,19.34306,-98.988692
+882,Tortillerias Tradicionales,Tortillería la Bochita Sucursal Unica,Guadalupe Victoria Int 21. Int. Mercado Hidalgo. Col. Zona Rio. Cp. 22010,Tortillerías,2,32.527707,-117.025505
+883,Tortillerias Tradicionales,Tortillería la Bufa,De los Montes Urales 6250. Esq. Sierra los Frailes. Col. la Cuesta. Cp. 32650,Tortillerías,7,31.670933,-106.435883
+884,Tortillerias Tradicionales,Tortillería la Cabaña Sucursal Indeco,Misioneros Combonianos 111-e. Entre Miguel Venegas y Santiago Ortega. Col. Agustin Arreola. Cp. 23075,Tortillerías,3,24.11668,-110.31974
+885,Tortillerias Tradicionales,Tortillería la Calentana,Av. Morelos No. 604-b. Entre San Juan y Gral. Mariano Arista. Col. Centro. Cp. 62000,Tortillerías,46,18.925176,-99.238103
+886,Tortillerias Tradicionales,Tortillería la Canasta,Blvd. Mineria No. 211. Esq. Berillo. Col. Bonanza. Cp. 25296,Tortillerías,20,25.44436,-100.95133
+887,Tortillerias Tradicionales,Tortillería la Canasta,Rio Danubio 171. Esq. Camargo. Col. Mitras Norte. Cp. 64320,Tortillerías,49,25.712417,-100.34509
+888,Tortillerias Tradicionales,Tortillería la Candelaria,Cimatario 401. Esq. Arquitectos. Col. Marques. Cp. 76047,Tortillerías,55,20.580895,-100.374219
+889,Tortillerias Tradicionales,Tortillería la Chiquita,Guadalupe Patoni 615. Entre Ruiz Cortines y Manuel Avila Camacho. Col. Santa Fe. Cp. 34240,Tortillerías,21,24.031737,-104.632829
+890,Tortillerias Tradicionales,Tortillería la Chiquita,Zamora No. 123. Esq. Fernando Montes de Oca. Col. Condesa. Cp. 06140,Tortillerías,11,19.415149,-99.178635
+891,Tortillerias Tradicionales,Tortillería la Cijarra,Calle D 25. Entre Victoria y Corona. Col. Modelo. Cp. 53330,Tortillerías,32,19.485123,-99.226792
+892,Tortillerias Tradicionales,Tortillería la Cruz,Av. Francisco I. Madero S/n. Esq. 10 de Abril. Col. Revolución. Cp. 56370,Tortillerías,24,19.401927,-98.92579
+893,Tortillerias Tradicionales,Tortillería la Cruz,De la Cruz 9. Entre Jose Maria Rodriguez y Colegio Militar. Col. Centro. Cp. 98600,Tortillerías,69,22.750167,-102.520612
+894,Tortillerias Tradicionales,Tortillería la Esperanza,Lazaro Cardenas 1. Esq. Calle 1. Col. Linda Vista. Cp. 94295,Tortillerías,65,19.152847,-96.1259
+895,Tortillerias Tradicionales,Tortillería la Esperanza,Lucas Alaman 8. Entre Ignacio Zaragoza y Privada Guerrero. Col. Centro. Cp. 76000,Tortillerías,55,20.587479,-100.392635
+896,Tortillerias Tradicionales,Tortillería la Esperanza,Rufino Tamayo 209. Esq. Diego Rivera. Col. Jardines de San Nicolas. Cp. 66414,Tortillerías,50,25.75712,-100.277294
+897,Tortillerias Tradicionales,Tortillería la Espiga,Jose Ma. Pino Suarez 695. Bastar Zozaya y Pedro Fuentes. Col. Centro. Cp. 86000,Tortillerías,61,17.996259,-92.915256
+898,Tortillerias Tradicionales,Tortillería la Espiga,Loma de las Palomas 112. Esq. Blvd. Otilio Gonzalez. Col. Lomas de San Javier. Cp. 25057,Tortillerías,20,25.39928,-100.966702
+899,Tortillerias Tradicionales,Tortillería la Estrella,Jose Maria Morelos Local 673. Mercado Cabecera Municipal. Col. Naucalpan Centro. Cp. 53000,Tortillerías,32,19.471544,-99.237152
+900,Tortillerias Tradicionales,Tortillería la Estrella Azul,Calle 12 de Octubre 291. Entre José María Mendoza y Rafaela Rodríguez. Col. Balderrama. Cp. 83180,Tortillerías,60,29.104141,-110.973316
+901,Tortillerias Tradicionales,Tortillería la Fama Sucursal Centro,Mariano Matamoros 150 Sur. Esq. Morelia. Col. Centro. Cp. 83000,Tortillerías,60,29.07956,-110.952564
+902,Tortillerias Tradicionales,Tortillería la Favorita,Calle 20 Norte 272. Entre Avenida 40 Nte y Avenida 45 Nte.. Col. Gonzalo Guerrero. Cp. 77710,Tortillerías,57,20.635019,-87.076523
+903,Tortillerias Tradicionales,Tortillería la Favorita,Calle 27 Manuel Gómez Morin No. 4430. Esq. e. Urueta. Col. San Rafael. Cp. 31060,Tortillerías,6,28.632964,-106.053692
+904,Tortillerias Tradicionales,Tortillería la Fe,Av. Fuente del Tauro No. 33. Entre Isla de los Cedros e Isla Ceilán. Col. Fuentes del Valle. Cp. 54910,Tortillerías,37,19.63815,-99.13206
+905,Tortillerias Tradicionales,Tortillería la Fe,Benito Juarez 8. Entre Pedro Ruiz González y Fernando Pamanes Escobedo. Col. la Fe. Cp. 98615,Tortillerías,68,22.758407,-102.506696
+906,Tortillerias Tradicionales,Tortillería la Flecha,C. 67 Int.merc. Lucas de Galvez. Entre 54 y 56. Col. Centro. Cp. 97000,Tortillerías,67,20.962902,-89.620156
+907,Tortillerias Tradicionales,Tortillería la Fortuna,Av. Valle del Volga No. 270. Esq. Valle de Finalledo. Col. Valle Aragón 1a. Sección. Cp. 57100,Tortillerías,33,19.492586,-99.057548
+908,Tortillerias Tradicionales,Tortillería la Fuente,Progreso 311. Entre 20 de Noviembre y 5 de Febrero. Col. Centro. Cp. 34000,Tortillerías,21,24.024711,-104.665703
+909,Tortillerias Tradicionales,Tortillería la Fé,Av. Francisco I. Madero S/n. Esq. Plan de Ayala. Col. Revolución. Cp. 56370,Tortillerías,24,19.401174,-98.925175
+910,Tortillerias Tradicionales,Tortillería la Fé,Calle Coyuca Mz. 124 Lt. 1659. Entre Tecpan de Galeana y Tixtla. Col. San Felipe de Jesús. Cp. 07510,Tortillerías,12,19.492591,-99.074487
+911,Tortillerias Tradicionales,Tortillería la Gloria,Av. Tulum 212. Esq. Calle 30 Poniente. Col. Sm 67. Cp. 77510,Tortillerías,56,21.178031,-86.829138
+912,Tortillerias Tradicionales,Tortillería la Gloria Sucursal Centro,Eusebio Castillo No. 927. Casi Esq. Cnel. Lino Merino. Col. Centro. Cp. 86000,Tortillerías,61,17.995533,-92.92007
+913,Tortillerias Tradicionales,Tortillería la Granada,Yuriria No. 30. Esq. Lago de Guadalupe. Col. Granada. Cp. 11520,Tortillerías,15,19.441552,-99.192416
+914,Tortillerias Tradicionales,Tortillería la Guadalupana,Amalia No.173. Entre C. Saúl y Av. Henry Ford. Col. Guadalupe Tepeyac. Cp. 07840,Tortillerías,12,19.47043,-99.12139
+915,Tortillerias Tradicionales,Tortillería la Guadalupana,Opalo 104. Entre Joyas y Euzkaro. Col. la Estrella. Cp. 07810,Tortillerías,12,19.475448,-99.115625
+916,Tortillerias Tradicionales,Tortillería la Guadalupana,Rayon No. 1204. Entre Eclipse 70 y Periferico. Col. Barrio Trinidad de las Huertas. Cp. 68000,Tortillerías,51,17.055775,-96.713474
+917,Tortillerias Tradicionales,Tortillería la Guadalupana,Venustiano Carranza 245-a. Hornos y Pintores. Col. San Pedro. Cp. 45500,Tortillerías,42,20.643525,-103.305258
+918,Tortillerias Tradicionales,Tortillería la Guadalupana Sucursal Palmas,Nevado de Colima 234 Esq. Calle Chimborazo. Col. Palmas. Cp. 76040,Tortillerías,55,20.584546,-100.376116
+919,Tortillerias Tradicionales,Tortillería la Guerrerence,Acequia No. 7. Entre Prol. División del Norte y Calz. Acoxpa. Col. Narciso Mendoza. Cp. 14390,Tortillerías,16,19.292046,-99.130406
+920,Tortillerias Tradicionales,Tortillería la Herradura,Av. Chapultepec 806. Esq. Av. Realito. Col. la Herradura. Cp. 67140,Tortillerías,48,25.664739,-100.265737
+921,Tortillerias Tradicionales,Tortillería la Herradura,Calle 45 S/n. Esq. Calle 50. Col. Cordemex. Cp. 97180,Tortillerías,67,21.037554,-89.627972
+922,Tortillerias Tradicionales,Tortillería la Hidalguense,Prolongacion de la 11 Sur 9339. Esq. Municipio Libre. Interior Mercado Independencia. Col. el Mayorazgo. Cp. 72456,Tortillerías,54,19.004354,-98.239042
+923,Tortillerias Tradicionales,Tortillería la Higiene Sucursal Gonzalo Guerrero,Av. 35 Norte 543. Entre C. 30 Norte y C. 32 Norte. Col. Gonzalo Guerrero. Cp. 77710,Tortillerías,57,20.63674,-87.07318
+924,Tortillerias Tradicionales,Tortillería la Higienica,Calle 56 No. 579 Plaza 56. Entre 67 y 69. Col. Centro. Cp. 97000,Tortillerías,67,20.962857,-89.62179
+925,Tortillerias Tradicionales,Tortillería la Higienica,Prolongacion de Refugio # 400. Norte 1 y Norte 2. Col. Victor Bravo Ahuja. Cp. 68100,Tortillerías,51,17.063316,-96.709889
+926,Tortillerias Tradicionales,Tortillería la Hormiga Sucursal Centro,Independencia 371 Nte.. Esq. Gomez Palacio. Col. Centro. Cp. 34000,Tortillerías,21,24.030718,-104.675112
+927,Tortillerias Tradicionales,Tortillería la India Bonita,Domingo Diez 416. Entre Lago de Chapala y Estrada Cajigal. Col. Empleado,Tortillerías,46,18.94088,-99.235086
+928,Tortillerias Tradicionales,Tortillería la Inmaculada,Pedro Montoya 300. Esq. 16 de Septiembre. Col. Centro. Cp. 78000,Tortillerías,58,22.160505,-100.97731
+929,Tortillerias Tradicionales,Tortillería la Jalisciense,Av. Plaza Central No. 813. Entre Hacienda Corralejo y Hacienda Nopala. Col. Impulsora. Cp. 57130,Tortillerías,33,19.483806,-99.039363
+930,Tortillerias Tradicionales,Tortillería la Jerezana,Rafael Arellano #506. Frente Mercado Guillermo Prieto. Col. Altavista. Cp. 20040,Tortillerías,1,21.891818,-102.306465
+931,Tortillerias Tradicionales,Tortillería la Lupita,Campeche 11. Esq. Medellin. Col. Roma Sur. Cp. 06760,Tortillerías,11,19.409949,-99.163952
+932,Tortillerias Tradicionales,Tortillería la Lupita,Mariano Arista 420. Entre Manuel Doblado e Ignacio Allende. Col. Centro. Cp. 86077,Tortillerías,61,17.986218,-92.921559
+933,Tortillerias Tradicionales,Tortillería la Lupita,Morelos 303. Entre 27 de Febrero y Buena Vista. Col. Atasta. Cp. 86100,Tortillerías,61,17.98478,-92.947721
+934,Tortillerias Tradicionales,Tortillería la Lupita,Mz. 1 Lt. 35. por Prolongacion Tulum. Col. Sm.- 67. Cp. 77500,Tortillerías,56,21.177749,-86.829522
+935,Tortillerias Tradicionales,Tortillería la Mami,Rodrigo Gómez 1200. Entre Papagayo y Guayalejo. Col. Central. Cp. 64320,Tortillerías,49,25.714614,-100.3427
+936,Tortillerias Tradicionales,Tortillería la Maxima,Av. Cruz Gálvez 25. Esq. Agustin Vildósola. Col. Villa de Seris. Cp. 83280,Tortillerías,60,29.053385,-110.955992
+937,Tortillerias Tradicionales,Tortillería la Mazorca,Ignacio Herrera y Cairo 198. Entre Venustiano Carranza y Humbol. Col. Centro Barranquitas. Cp. 44280,Tortillerías,41,20.683012,-103.344299
+938,Tortillerias Tradicionales,Tortillería la Mazorquita,Calle 71. Mz. 18. Lt. 1. Loc.-6. Entre Calle 20 y Calle 18 Pte.. Col. Sm.-92. Cp. 77500,Tortillerías,56,21.165769,-86.846785
+939,Tortillerias Tradicionales,Tortillería la Mejor,General Piña 144. Entre Tabasco y Campeche. Col. San Benito. Cp. 83190,Tortillerías,60,29.098608,-110.964403
+940,Tortillerias Tradicionales,Tortillería la Mexicana,Guerrero 131 Sur. Entre Aramberri y Modesto Arreola. Col. Centro. Cp. 64000,Tortillerías,49,25.675694,-100.313266
+941,Tortillerias Tradicionales,Tortillería la Mexicana,Negrete 714. Esq. Calle 4a.. Col. Zona Centro. Cp. 22000,Tortillerías,2,32.533077,-117.033365
+942,Tortillerias Tradicionales,Tortillería la Milpa,Blvd. Gomez Morin 8431. Entre San Antonio y Priv. de Porvenir. Col. Partido Senecu. Cp. 32459,Tortillerías,7,31.706172,-106.40427
+943,Tortillerias Tradicionales,Tortillería la Modelo,Calle 57 S/n Depto. 42. Entre Calle 70 y Calle 70-a. Col. Centro. Cp. 97000,Tortillerías,67,20.970582,-89.629399
+944,Tortillerias Tradicionales,Tortillería la Montana,Blvd. Cuzco No. 546 Loc. D2. Entre Santiago y Mar de Plata. Col. la Carmona. Cp. 37250,Tortillerías,38,21.132913,-101.662449
+945,Tortillerias Tradicionales,Tortillería la Morena,Colegio de Niñas No. 27. Colegio Mineria y Jalpillo. Col. Ex Hacienda San Juan de Dios. Cp. 14387,Tortillerías,16,19.28683,-99.13146
+946,Tortillerias Tradicionales,Tortillería la Más Querida,Blvd. Salvador Alvarado 2587. Esq. C. Primera. Col. los Sauces. Cp. 80028,Tortillerías,59,24.826056,-107.419878
+947,Tortillerias Tradicionales,Tortillería la Nacional,Defensa Popular 89. Esq. Liberación Nacional. Col. 2 de Octubre. Cp. 31375,Tortillerías,6,28.638957,-106.038118
+948,Tortillerias Tradicionales,Tortillería la Nacional,Nacional 8525. Entre Mayas y 85 Pte.. Col. los Pinos Mayorazgo. Cp. 72480,Tortillerías,54,19.002514,-98.235881
+949,Tortillerias Tradicionales,Tortillería la No.1 Sucursal Colosio,30 Avenida Norte. Entre C. 64 Norte y C. 66 Norte. Col. Luis Donaldo Colosio. Cp. 77710,Tortillerías,57,20.64462,-87.06601
+950,Tortillerias Tradicionales,Tortillería la Nueva,Av. Veracruz No. 38. Entre Durango y Sinaloa. Col. Roma Norte. Cp. 06700,Tortillerías,11,19.41866,-99.17518
+951,Tortillerias Tradicionales,Tortillería la Oriental,Galio 401. Esq. Paladio. Col. Luis Echeverria. Cp. 34250,Tortillerías,21,24.030562,-104.624925
+952,Tortillerias Tradicionales,Tortillería la Oriental Sucursal Casa Blanca,Calle 25 No. 404. Entre Av. 8 y Calle 10. Col. Lomas de Casa Blanca. Cp. 76080,Tortillerías,55,20.571283,-100.393128
+953,Tortillerias Tradicionales,Tortillería la Oriental Sucursal Palmas,Del Cimatario 508. Andador Agapito Pozo y Nevado de Toluca. Col. Palmas. Cp. 76040,Tortillerías,55,20.582477,-100.374414
+954,Tortillerias Tradicionales,Tortillería la Original,1a Av. Norte Pte 659. Entre 5a y 6a Pte. Col. Centro. Cp. 29000,Tortillerías,5,16.75531,-93.12091
+955,Tortillerias Tradicionales,Tortillería la Palmita,Madrigales de las Altas Torres 390. Entre L. Uruapan y a. Capula. Col. Vasco de Quiroga. Cp. 58232,Tortillerías,45,19.700067,-101.171953
+956,Tortillerias Tradicionales,Tortillería la Paz,La Paz No. 524. Entre Tres Guerras y Gutiérrez Najera. Col. Barrio de Santiago. Cp. 37240,Tortillerías,38,21.126232,-101.677169
+957,Tortillerias Tradicionales,Tortillería la Pilarica,Calle 58 a Local 36. Entre Calle 47 y 45 Int. Mercado Santa Ana. Col. Centro. Cp. 97000,Tortillerías,67,20.975758,-89.620745
+958,Tortillerias Tradicionales,Tortillería la Poblanita,Calle 7a. Galeana 1810. Entre Niños Heroes y Constitucion. Col. Zona Centro. Cp. 22000,Tortillerías,2,32.529351,-117.038981
+959,Tortillerias Tradicionales,Tortillería la Princesa,Agustín de Iturbide 794. Entre Carmen Serdan y Ricardo Flores Magón. Col. Centro. Cp. 91700,Tortillerías,66,19.18695,-96.13084
+960,Tortillerias Tradicionales,Tortillería la Providencia,7 Sur 1909. Entre 19 Pte. y 21 Pte.. Col. Centro. Cp. 72000,Tortillerías,54,19.039577,-98.207428
+961,Tortillerias Tradicionales,Tortillería la Providencia,Viena 111. Esq. Dinamarca. Col. San Marcos. Cp. 20070,Tortillerías,1,21.876962,-102.320908
+962,Tortillerias Tradicionales,Tortillería la Pureza,Nicolas Bravo 1001. Entre Hernan Cortes y Francisco Canal. Col. Centro. Cp. 91700,Tortillerías,66,19.193472,-96.139004
+963,Tortillerias Tradicionales,Tortillería la Pureza,Salvador Diaz Miron 393. Entre Jose Mariano Abasolo y Paso y Troncoso. Col. Centro. Cp. 91700,Tortillerías,66,19.19054,-96.135287
+964,Tortillerias Tradicionales,Tortillería la Pureza Sucursal Centro,Hidalgo 1177. Entre Juan Soto y Cañones Tampico. Col. Centro. Cp. 91700,Tortillerías,66,19.192677,-96.136968
+965,Tortillerias Tradicionales,Tortillería la Purisima,Jose Maria Mendoza 353. Esq. Simón Bley. Col. Olivares. Cp. 83180,Tortillerías,60,29.104104,-110.977242
+966,Tortillerias Tradicionales,Tortillería la Queretana,Fernando de Tapia 46. Esq. Guerrero. Col. Centro. Cp. 76000,Tortillerías,55,20.58653,-100.393667
+967,Tortillerias Tradicionales,Tortillería la Ranchera,Colegio Civil 114 Sur. Entre Aramberri y Modesto Arreola. Col. Centro. Cp. 64000,Tortillerías,49,25.676083,-100.31542
+968,Tortillerias Tradicionales,Tortillería la Región,Los Pinos 3520. Entre Av. Aztlán y las Colinas. Col. Burocratas Moctezuma. Cp. 64240,Tortillerías,49,25.734988,-100.348665
+969,Tortillerias Tradicionales,Tortillería la Romana,Zumpago 10. Entre Aztecas y Teotihuacan. Col. la Romana. Cp. 54030,Tortillerías,35,19.543995,-99.191429
+970,Tortillerias Tradicionales,Tortillería la Rosita,Calle 14 No. 27. Entre Abasolo y Victoria. Col. Barrio de San Roman. Cp. 24040,Tortillerías,4,19.836422,-90.547906
+971,Tortillerias Tradicionales,Tortillería la Santa Cruz,Playa de Hornos 1176-a. Entre Av. del Colli y Playa la Condesa. Col. la Primavera Infonavit. Cp. 45057,Tortillerías,44,20.646931,-103.431175
+972,Tortillerias Tradicionales,Tortillería la Segunda,Av. Centro Urbano Poniente 18 Local 393. Entre Circuito P. Albatros y Tectipac. Col. Infonavit Zona Norte. Cp. 54720,Tortillerías,27,19.67705,-99.21633
+973,Tortillerias Tradicionales,Tortillería la Segura,Guillermo Marconi 2304. Entre Manuel Ma. Lombardi y Luis Quintanar. Col. Progreso. Cp. 64420,Tortillerías,49,25.69833,-100.332253
+974,Tortillerias Tradicionales,Tortillería la Sombrilla Sucursal Campeche,Calle 18 No. 99. Departamento 14 Bazar Selem. Col. Santa Ana. Cp. 24050,Tortillerías,4,19.842103,-90.534725
+975,Tortillerias Tradicionales,Tortillería la Subidita,Calle 57 a No. 50. Esq. Melchor Guaspe. Col. 2 de Octubre. Cp. 31375,Tortillerías,6,28.641429,-106.040843
+976,Tortillerias Tradicionales,Tortillería la T Sucursal Querétaro,Carlos Pellicer No. 101. Esq. Calle Pasteur. Col. Prados del Mirador. Cp. 76070,Tortillerías,55,20.574543,-100.382572
+977,Tortillerias Tradicionales,Tortillería la Torti (esmeralda),Quetzal 13 Local 1. Entre Av. Luis Monrroy e Isidro Camarena. Col. San Miguel. Cp. 09630,Tortillerías,14,19.35496,-99.07478
+978,Tortillerias Tradicionales,Tortillería la Tradicional Sucursal Himalaya,Himalaya 711-c. Entre Cord. Central y Cord. del Marquez. Col. Lomas 4a. Sección. Cp. 78216,Tortillerías,58,22.142439,-101.033463
+979,Tortillerias Tradicionales,Tortillería la Tradición,Joyas No. 80. Entre Jade y Granate. Col. Estrella. Cp. 07810,Tortillerías,12,19.475678,-99.11665
+980,Tortillerias Tradicionales,Tortillería la Trinidad,Adolfo Ruiz Cortines No. 104. Esq. Gregorio Torres Q.. Col. Santa Fe. Cp. 34240,Tortillerías,21,24.034604,-104.633335
+981,Tortillerias Tradicionales,Tortillería la Universal,Av. Mexico Tacuba No. 1405. Pasando Paradero Cuatro Caminos. Col. Argentina Poniente. Cp. 11230,Tortillerías,15,19.458222,-99.201296
+982,Tortillerias Tradicionales,Tortillería la Unión,Centenario No. 115. Esq. Ricardo Linares. Col. Carolina. Cp. 62190,Tortillerías,46,18.932941,-99.241103
+983,Tortillerias Tradicionales,Tortillería la Vencedora Sucursal Oceania,Islas Marianas 731. Esq. Polinesia. Col. Oceania. Cp. 25283,Tortillerías,20,25.440974,-100.966362
+984,Tortillerias Tradicionales,Tortillería la Victoria,5 de Mayo 60-a. Entre 24 de Febrero y 21 de Marzo. Col. Centro. Cp. 98614,Tortillerías,68,22.753445,-102.517479
+985,Tortillerias Tradicionales,Tortillería la Victoria,Paseo de Leones 381. Esq. Av. Hermosillo . Col. Mitras Centro. Cp. 64460,Tortillerías,49,25.696455,-100.343095
+986,Tortillerias Tradicionales,Tortillería la Virgen,Toluca 47. Esq. Romilo O´farril. Col. Olivar de los Padres. Cp. 01780,Tortillerías,19,19.341142,-99.20677
+987,Tortillerias Tradicionales,Tortillería la Xiqueña,Av. Lazaro Cardenas No. 20. Entre Hacienda y Agraria. Col. Estatuto Juridico. Cp. 94294,Tortillerías,65,19.155799,-96.11609
+988,Tortillerias Tradicionales,Tortillería la Zacatecana,Blvd. Hermanos Aldama 4102. Int. Central de Abastos. Col. Cd. Industrial. Cp. 37490,Tortillerías,38,21.072084,-101.682955
+989,Tortillerias Tradicionales,Tortillería las Azucenas,Tulipanes 262. Esq. Avenida Azucenas. Col. Valle de las Azucenas. Cp. 25290,Tortillerías,20,25.434637,-100.960084
+990,Tortillerias Tradicionales,Tortillería las Blancas,Victoria No. 12. Esq. Calle C. Col. Modelo. Cp. 53330,Tortillerías,32,19.485478,-99.227102
+991,Tortillerias Tradicionales,Tortillería las Brisas Sucursal Unica,Dionisio Sanchez Villaseñor No. 887. Blvd. Eulalio Gutiérrez y Calle Frijol. Col. Magisterio. Cp. 25294,Tortillerías,20,25.437312,-100.957673
+992,Tortillerias Tradicionales,Tortillería las Cositias,2a Poniente Sur No. 613. Entre 5a y 6a Sur Pte. Col. Centro. Cp. 29000,Tortillerías,5,16.74946,-93.11864
+993,Tortillerias Tradicionales,Tortillería las Delicias,Veracruz 24. Entre Delicias y Luis Donaldo Colosio. Col. Santa Ana. Cp. 24050,Tortillerías,4,19.838067,-90.516881
+994,Tortillerias Tradicionales,Tortillería las Gemelas,Gabriel G. Marquez S/n. Casi Esq. Av. Valentin Fuentes. Col. Infonavit Casas Grandes. Cp. 32600,Tortillerías,7,31.703624,-106.436753
+995,Tortillerias Tradicionales,Tortillería las Maravillas,12 de Octubre 303. Entre Periferico Norte y W. Villa. Col. Balderrama. Cp. 83180,Tortillerías,60,29.111605,-110.974429
+996,Tortillerias Tradicionales,Tortillería las Palmas,Nevado de Toluca 202. Popocatepet e Iztaccihuatl. Col. Fraccionamiento las Palmas. Cp. 76040,Tortillerías,55,20.582819,-100.375184
+997,Tortillerias Tradicionales,Tortillería las Tres Rosas Sucursal 2,Mineros No.13. C. Mineros y Carpinteros. Col. Tres Cruces. Cp. 98064,Tortillerías,69,22.763516,-102.546902
+998,Tortillerias Tradicionales,Tortillería los Arcos,Del Derecho 24. Entre Universidad y Stuaz. Col. S.t.u.a.z.. Cp. 98613,Tortillerías,68,22.755001,-102.498847
+999,Tortillerias Tradicionales,Tortillería los Comales,Aquiles Elourdy No. 16. Entre Centenario y Av. Azcapotzalco. Col. Nextengo. Cp. 02070,Tortillerías,8,19.4743,-99.18769
+1000,Tortillerias Tradicionales,Tortillería los Laureles Sucursal Centro,Pereyra 100. Esq. Zarco. Col. Centro. Cp. 34000,Tortillerías,21,24.033748,-104.666279
+1001,Tortillerias Tradicionales,Tortillería los del Roble,Melchor Muzquiz 2601. Esq. Roble. Col. Talleres. Cp. 64480,Tortillerías,49,25.692846,-100.337282
+1002,Tortillerias Tradicionales,Tortillería y Carnicería Santa Rita,Av. Cristobal Colón 934. Esq. Diego de Ordaz. Col. Reforma. Cp. 91919,Tortillerías,66,19.171662,-96.12855
+1003,Tortillerias Tradicionales,Tortillería y Minisuper las Garzas,Blvd. Francisco J Mujica 194. Entre Misioneros Combonianos y Naranja. Col. Indeco. Cp. 23070,Tortillerías,3,24.119001,-110.322748
+1004,Tortillerias Tradicionales,Tortillería y Molino Carmelita,Plan de Ayala S/n Local 363. Entre Plazuela Revolucion y Revolucion (int. Mercado Revolucion). Col. Centro. Cp. 58000,Tortillerías,45,19.70581,-101.1844
+1005,Tortillerias Tradicionales,Tortillería y Molino Castillo,De las Fuentes 309. Entre Fuentes de Cleo y Av. José López Portillo. Col. Fuentes del Valle. Cp. 54910,Tortillerías,37,19.630694,-99.139451
+1006,Tortillerias Tradicionales,Tortillería y Molino Hermanos Orozco,Av. Garambullo No. 214. Esq. Calle Caramicua. Col. Nicolas Romero. Cp. 58258,Tortillerías,45,19.70332,-101.1492
+1007,Tortillerias Tradicionales,Tortillería y Molino Infona,Av. Citlaltepec S/n. Casi Esquina Av. Nevado de Toluca. Col. Infonavit Norte. Cp. 54720,Tortillerías,27,19.672441,-99.218794
+1008,Tortillerias Tradicionales,Tortillería y Molino Ruiz,Manuel Acuña 352. Esq. Liceo. Col. Centro Barranquitas. Cp. 44200,Tortillerías,41,20.683676,-103.346898
+1009,Tortillerias Tradicionales,Tortillería y Molino Salmo 23,Ctm S/n. Entre 30 Avenida Norte y 25 Avenida Norte. Col. Luis Donaldo Colosio. Cp. 77728,Tortillerías,57,20.634593,-87.078559
+1010,Tortillerias Tradicionales,Tortillería y Molino Salmo 23 Sucursal Colosio,Av. Luis Donaldo Colosio Mz. 374 Lt. 20. Entre Av. 25 Norte y Av. 30 Norte. Col. Luis Donaldo Colosio. Cp. 77728,Tortillerías,57,20.6456,-87.06408
+1011,Tortillerias Tradicionales,Tortillería y Molino Salmo 23 Sucursal Ii,Calle 110 Norte Mz. 538 Lt. 1. Entre Avenida 30 Norte y Avenida 25 Norte. Col. Luis Donaldo Colosio. Cp. 77728,Tortillerías,57,20.653428,-87.057849
+1012,Tortillerias Tradicionales,Tortillería y Molino Salmo 23 Sucursal Iii,30 Avenida Norte Mz. 456 Lt. 12. Entre Calle 88 Norte y Calle 90 Norte. Col. Luis Donaldo Colosio. Cp. 77728,Tortillerías,57,20.649639,-87.061984
+1013,Tortillerias Tradicionales,Tortillería y Molino Santa Monica,Pino Suarez 396. Joaquin Angulo y Herrera y Cairo. Col. Centro. Cp. 44100,Tortillerías,41,20.682731,-103.346054
+1014,Tortillerias Tradicionales,Tortillería y Molino Virgen de la Soledad,Fresno 2088 a. Entre Limon y Durazno. Col. el Fresno. Cp. 44900,Tortillerías,41,20.658226,-103.372233
+1015,Tortillerias Tradicionales,"Tortillería y Molino de Nixtamal ""bolsena""",Lago Bolsena No. 186. Entre Lago Mask y Lago Como. Col. los Manzanos. Cp. 11460,Tortillerías,15,19.445789,-99.184534
+1016,Tortillerias Tradicionales,Tortillería y Molino la Morena,Norte 64-a No. 3705. Esq. Oriente 87. Col. Mártires de Río Blanco. Cp. 07880,Tortillerías,12,19.45915,-99.11187
+1017,Tortillerias Tradicionales,Tortillería y Molino la Rosa de Guadalupe,Av Moctezuma 5538 a. Entre Playa de Hornos y Playa Yelapa. Col. Nueva Primavera. Cp. 45058,Tortillerías,44,20.65073,-103.43016
+1018,U.n.a.m.,U.n.a.m. Sucursal 02 Cd Universitaria,Dalias S/n Cerca Metro Universidad. Col. Copilco el Alto. Cp. 04360,Supermercado / Tienda de Autoservicio,10,19.322043,-99.176224
+1019,Wal-mart,Wal Mart,Calle. 56 a Paseo de Montejo No. 379. Col. Centro. Cp. 97000,Supermercado / Tienda de Autoservicio,67,20.986878,-89.617292
+1020,Wal-mart,Wal Mart,Coba Sm. 21 Mz. 2 Lt. 2. Costado Sams Club. Col. Centro. Cp. 77500,Supermercado / Tienda de Autoservicio,56,21.154958,-86.833802
+1021,Wal-mart,Wal Mart,Regional 1330. Entre Proy. Tres Rios. Col. Centro. Cp. 80000,Supermercado / Tienda de Autoservicio,59,24.814679,-107.410047
+1022,Wal-mart,Wal Mart Sucursal Cloutier,Blvd. Manuel J. Clouthier No. 302. Entre Blvd. Bosques del Campestre y Felipe B. Martínez Chapa. Col. Fraccionamiento Predio Rústico Cerro Gordo. Cp. 37125,Supermercado / Tienda de Autoservicio,38,21.16178,-101.691262
+1023,Wal-mart,Wal Mart Sucursal Combo Pachuca,Blvd. Luis Donaldo Colosio Mza. 1 Fracc. 1 2009. Plaza G. Patio. Col. Ex Hacienda Coscotitlan. Cp. 42064,Supermercado / Tienda de Autoservicio,40,20.094526,-98.758178
+1024,Wal-mart,Wal Mart Sucursal Metepec,Leona Vicario 502 . a Un Lado de Plaza las Americas. Col. la Purisima Metepc. Cp. 50150,Supermercado / Tienda de Autoservicio,31,19.286558,-99.645503
+1025,Wal-mart,Wal Mart Sucursal Miramontes,Escuela Naval Militar 753. Esq. Canal de Miramontes. Col. los Cipreses. Cp. 04830,Supermercado / Tienda de Autoservicio,10,19.32007,-99.122148
+1026,Wal-mart,Wal Mart Sucursal Revolucion,Ramon Lopez Velarde 821. Esq. Calzada Revolucion. Col. Lomas del Paradero. Cp. 44900,Supermercado / Tienda de Autoservicio,41,20.649684,-103.310506
+1027,Wal-mart,Wal Mart Sucursal Universidad,Adolfo Ruiz Cortinez No.496. Entre Universidad y Fco. J. Mina. Col. Casa Blanca. Cp. 86060,Supermercado / Tienda de Autoservicio,61,18.000933,-92.925282
+1028,Wal-mart,Wal Mart Supercenter Nueva Antequera,Blvd. Atlixco 3304. Col. Nueva Antequera. Cp. 72400,Supermercado / Tienda de Autoservicio,54,19.044427,-98.236332
+1029,Wal-mart,Walmart Sucursal 2432,Felipe Pescador 1101 al Lado de Paseo Durango. Col. Primer Cuadro. Cp. 34200,Supermercado / Tienda de Autoservicio,21,24.035039,-104.653552
+1030,Wal-mart,Walmart Sucursal 3506,Simbolos Patrios 1319. Entre Fresnos y Cda. Simbolos Patrios. Col. Exhacienda Candiani. Cp. 68130,Supermercado / Tienda de Autoservicio,51,17.031725,-96.714557
+1031,Wal-mart,Walmart Sucursal 45-46,Boulevard Francisco Garcia Salinas No.203 Fracc. Club Campestre. Col. Fraccionamiento Club Campestre. Cp. 98600,Supermercado / Tienda de Autoservicio,69,22.761679,-102.549391
+1032,Wal-mart,Walmart Sucursal Acapulco,Costera Miguel Aleman 500. Entre Eduardo Neri y Castillo Breton. Col. Icacos. Cp. 39860,Supermercado / Tienda de Autoservicio,39,16.844983,-99.848599
+1033,Wal-mart,Walmart Sucursal Blvd. Belisario,Blvd. Belisario Dominguez 2058. Entre 19a Poniente y 20 Poniente. Col. Fraccionamiento Arboledas. Cp. 29030,Supermercado / Tienda de Autoservicio,5,16.754403,-93.136066
+1034,Wal-mart,Walmart Sucursal Boca del Rio,Viveros 280 Esq. Palmeras. Col. Fraccionamiento Jardines de Virginia. Cp. 94298,Supermercado / Tienda de Autoservicio,65,19.156398,-96.109943
+1035,Wal-mart,Walmart Sucursal Boulevard Morelos,Blvd. Jose Maria Morelos 355. Esq. Congreso. Col. Zona Militar. Cp. 83145,Supermercado / Tienda de Autoservicio,60,29.121467,-110.950883
+1036,Wal-mart,Walmart Sucursal Campeche,Maria Lavalle Urbina. Entre Joaquin Clausel y Ricardo Castillo o.. Col. Ah Kin Peach. Cp. 24014,Supermercado / Tienda de Autoservicio,4,19.853148,-90.529077
+1037,Wal-mart,Walmart Sucursal Cd. Juárez,Ejer. Nacional 7445. Entre Pdras. Negras y Misión Diego de a. Col. Partido Iglesias. Cp. 38618,Supermercado / Tienda de Autoservicio,7,31.702838,-106.417007
+1038,Wal-mart,Walmart Sucursal Cola de Ballena,Agustin Olachea S/n. Entre Ctra. Transpeninsular y Libramiento Su. Col. el Zacatal. Cp. 23088,Supermercado / Tienda de Autoservicio,3,24.119123,-110.343808
+1039,Wal-mart,Walmart Sucursal Cuitlahuac,Cuitlahuac 3651. Entre Toronjil y Ferrocarril C.. Col. Hogar y Seguridad. Cp. 02820,Supermercado / Tienda de Autoservicio,8,19.471594,-99.16484
+1040,Wal-mart,Walmart Sucursal Domingo Diez,Domingo Diez 727. Entre Paseo del Conquistador y de las Piedras. Col. el Empleado. Cp. 62250,Supermercado / Tienda de Autoservicio,46,18.956058,-99.237623
+1041,Wal-mart,Walmart Sucursal Echegaray,Emiliano Zapata No. 7. Entre Hacienda de Cristo y Cuauhtémoc. Col. Santa Ma. Nativitas. Cp. 53338,Supermercado / Tienda de Autoservicio,32,19.483909,-99.23318
+1042,Wal-mart,Walmart Sucursal Fuentes Mares,Blvd. Jose Fuentes Mares 8820. Entre T. Ortega y Francisco Villa. Col. Sector Reloj. Cp. 31064,Supermercado / Tienda de Autoservicio,6,28.619468,-106.028951
+1043,Wal-mart,Walmart Sucursal Galerias Saltillo,Blvd. Nazario Ortz Garza 2345. Entre Lopez Mateos y Pisa. Col. Tanque de Peña. Cp. 25000,Supermercado / Tienda de Autoservicio,20,25.456624,-100.981683
+1044,Wal-mart,Walmart Sucursal Hermosillo,Paseo Río Sonora No. 37a Sur. Esq. Blvd. Solidaridad. Col. Proyecto Río Sonora. Cp. 83289,Supermercado / Tienda de Autoservicio,60,29.066837,-110.967247
+1045,Wal-mart,Walmart Sucursal Hipodromo,Blvd. Agua Caliente No. 11999. Esq. Blvd. de las Americas. Col. Hipodromo Agua Caliente. Cp. 22024,Supermercado / Tienda de Autoservicio,2,32.508306,-116.992565
+1046,Wal-mart,Walmart Sucursal Interlomas,Blvd. Magnocentro S/n. Entre Palma de Mayorca y Av. de las Palmas. Col. la Herradura. Cp. 52765,Supermercado / Tienda de Autoservicio,29,19.404757,-99.271875
+1047,Wal-mart,Walmart Sucursal Lomas,Blvd. Manuel Avila Camacho 491. Col. Periodistas. Cp. 11220,Supermercado / Tienda de Autoservicio,15,19.450353,-99.219659
+1048,Wal-mart,Walmart Sucursal Mil Cumbres,Perif. Paseo de la República 3352. Esq. Av. Camelinas. Col. Oculusen. Cp. 58270,Supermercado / Tienda de Autoservicio,45,19.692969,-101.149428
+1049,Wal-mart,Walmart Sucursal Multiplaza Arboledas,Autopista Mexico Queretaro 3985. Col. Centro Industrial Tlalnepantla. Cp. 54030,Supermercado / Tienda de Autoservicio,35,19.547246,-99.209564
+1050,Wal-mart,Walmart Sucursal Nextengo,Nextengo 78. Entre Ferrocarriles Nacionales y Santa Cruz Acayucan. Col. Santa Cruz Acayucan. Cp. 02770,Supermercado / Tienda de Autoservicio,8,19.47127,-99.19268
+1051,Wal-mart,Walmart Sucursal Parque Vertice,Guillermo Valle 111. Int. Centro Comercial Parque Vertice. Col. Centro. Cp. 90000,Supermercado / Tienda de Autoservicio,64,19.323653,-98.229397
+1052,Wal-mart,Walmart Sucursal Perinorte,Carr. Mex. Queretaro Km. 30.5. Entre Av. Central y C. Cuaut-tlaln. Col. Hacienda el Parque. Cp. 54763,Supermercado / Tienda de Autoservicio,27,19.515342,-99.232299
+1053,Wal-mart,Walmart Sucursal Pirules,Blvd. Manuel Avila Camacho 2550. Casi Esq. Cumbres de Acutzingo. Col. los Pirules. Cp. 54050,Supermercado / Tienda de Autoservicio,35,19.542606,-99.213402
+1054,Wal-mart,Walmart Sucursal Playa del Carmen,Region 1 Mz. 40 Lt. 1-1 S/n. Esq. 30 Avenida Norte. Col. Gonzalo Guerrero. Cp. 77720,Supermercado / Tienda de Autoservicio,57,20.629611,-87.076585
+1055,Wal-mart,Walmart Sucursal Plaza Aragon,Carlos Hank Gonzalez 120. Esq. Blvd. Guerreros. Col. Ciudad Azteca. Cp. 55120,Supermercado / Tienda de Autoservicio,28,19.532646,-99.027852
+1056,Wal-mart,Walmart Sucursal Plaza Centrika,Vicente Guerrero 2500. Esq. Av. Ruiz Cortinez. Col. Victoria. Cp. 64520,Supermercado / Tienda de Autoservicio,49,25.701716,-100.309929
+1057,Wal-mart,Walmart Sucursal Plaza Galerias,Independencia 2351. Centro Comercial Galerias. Col. la Concepcion. Cp. 20128,Supermercado / Tienda de Autoservicio,1,21.922922,-102.297692
+1058,Wal-mart,Walmart Sucursal Plaza Oriente,Canal de Tezontle 1520. Esq Eje 5 Ote. Rojo Gomez. Col. U.h. Cuchilla del Moral Ii. Cp. 09319,Supermercado / Tienda de Autoservicio,14,19.38251,-99.079949
+1059,Wal-mart,Walmart Sucursal Portal Centro,Av. Lorenzo Boturini 258. Entre Francisco Javier Clavijero y Xocongo. Col. Transito. Cp. 06820,Supermercado / Tienda de Autoservicio,11,19.419472,-99.130269
+1060,Wal-mart,Walmart Sucursal Rentería,Blvd. Francisco Villa No. 1402. Entre Fray Daniel Mireles y Nenúfar. Col. Villa de las Flores. Cp. 37278,Supermercado / Tienda de Autoservicio,38,21.123435,-101.64776
+1061,Wal-mart,Walmart Sucursal San Luis Potosi,Salvador Nava 3135. Esq. Parque Chapultepec. Col. Colinas del Parque. Cp. 78110,Supermercado / Tienda de Autoservicio,58,22.138927,-101.002616
+1062,Wal-mart,Walmart Sucursal Santa Maria Coacalco,Jose Lopez Portillo 2. Dentro de la Plaza Comercial. Col. San Francisco Coacalco. Cp. 55712,Supermercado / Tienda de Autoservicio,25,19.630532,-99.12426
+1063,Wal-mart,Walmart Sucursal Super Plaza Ecatepec,Carlos Hank González S/n. Entre Oaxaca y Gobernadora. Col. Santa María Tulpetlac. Cp. 55400,Supermercado / Tienda de Autoservicio,28,19.558071,-99.019923
+1064,Wal-mart,Walmart Sucursal Taxqueña,Miguel Angel de Quevedo 175. Oxtopulco y Paseo del Rio. Col. Oxtopulco Universidad. Cp. 04318,Supermercado / Tienda de Autoservicio,10,19.345068,-99.181137
+1065,Wal-mart,Walmart Sucursal Tepeyac,Calz. de Guadalupe 431. Entre Henry Ford y Victoria. Col. Guadalupe Tepeyac. Cp. 07840,Supermercado / Tienda de Autoservicio,12,19.47275,-99.121635
+1066,Wal-mart,Walmart Sucursal Tlalpan,Calz. de Tlalpan 1037. Col. Nativitas. Cp. 03500,Supermercado / Tienda de Autoservicio,9,19.357925,-99.152347
+1067,Wal-mart,Walmart Sucursal Unidad Plaza de Toros,Autopista Queretaro Celaya 5501. Int. del Centro Comercial Plaza Esfera. Col. el Jacal. Cp. 76187,Supermercado / Tienda de Autoservicio,55,20.574076,-100.408704
+1068,Wal-mart,Walmart Sucursal Universidad,Universidad 936. Esq. Parroquia. Col. Santa Cruz Atoyac. Cp. 03310,Supermercado / Tienda de Autoservicio,9,19.368269,-99.164848
+1069,Wal-mart,Walmart Sucursal Vallarta,Vallarta No.5455 Esquina Rafael Sancio. Col. Fraccionamiento la Estancia. Cp. 44030,Supermercado / Tienda de Autoservicio,44,20.678954,-103.429244
+1070,Wal-mart,Walmart Sucursal el Molinito,Carr. Apizaco-puebla 3. Int. Centro Comercial el Gran Patio. Col. Tlatempa. Cp. 90610,Supermercado / Tienda de Autoservicio,64,19.339892,-98.198857
+1071,Wal-mart Express,Walmart Express Sucursal Galerias,Av. Prol. 27 de Febrero 3016. Esq. Planetario. Col. Galaxia. Cp. 86035,Supermercado / Tienda de Autoservicio,61,18.000354,-92.948032
+1072,Wal-mart Express,Walmart Express Sucursal Girasoles,Rancho San Lorenzo 6. Esq. Calzada de las Bombas (int. Centro Comercial los Girasoles). Col. Girasoles Iii. Cp. 04920,Supermercado / Tienda de Autoservicio,10,19.310714,-99.124857
+1073,Wal-mart Express,Walmart Express Sucursal Lindavista,Montevideo 360. Esq. Instituto Politecnico Nacional. Col. Lindavista Sur. Cp. 07300,Supermercado / Tienda de Autoservicio,12,19.49075,-99.133904
+1074,Wal-mart Express,Walmart Express Sucursal Lomas Anahuac,De los Bosques No. 234. Entre Av. Universidad Anahuac y Fuentes del Mirador. Col. Lomas Anahuac. Cp. 52786,Supermercado / Tienda de Autoservicio,29,19.40663,-99.25683
+1075,Wal-mart Express,Walmart Express Sucursal Manuel Acuña,Av. Manuel Acuña 3200. Esq. Aztecas. Col. Residencial San Jorge. Cp. 44690,Supermercado / Tienda de Autoservicio,41,20.68555,-103.39549
+1076,Wal-mart Express,Walmart Express Sucursal Michoacan,Michoacan 38. Entre Amsterdam y Av. Mexico. Col. Hipodromo Condesa. Cp. 06170,Supermercado / Tienda de Autoservicio,11,19.411332,-99.171232
+1077,Wal-mart Express,Walmart Express Sucursal Parques Polanco,Lago Alberto No. 320. Esq. Mariano Escobedo. Col. Granada. Cp. 11520,Supermercado / Tienda de Autoservicio,15,19.440598,-99.183798
+1078,Wal-mart Express,Walmart Express Sucursal Patio Universidad,Popocatepetl 546. Esq. Universidad. Col. Xoco. Cp. 03330,Supermercado / Tienda de Autoservicio,9,19.36587,-99.16681
+1079,Wal-mart Express,Walmart Express Sucursal Periferico,Calz. de Tlalpan No. 4467. Entre Periferico Sur y Huipulco. Col. Toriello Guerra. Cp. 14050,Supermercado / Tienda de Autoservicio,16,19.29588,-99.15535
+1080,Wal-mart Express,Walmart Express Sucursal Rio Churubusco,Ajusco 126. Entre Lazaro Cardenas y Rio Churubusco. Col. Portales. Cp. 03300,Supermercado / Tienda de Autoservicio,9,19.35815,-99.15197
+1081,Wal-mart Express,Walmart Express Sucursal Ruben Dario,Turin 2828. Esq. Ruben Dario. Col. Lomas de Guevara. Cp. 44657,Supermercado / Tienda de Autoservicio,41,20.69467,-103.38432
+1082,Wal-mart Express,Walmart Express Sucursal San Mateo,Camino a San Mateo Nopala 20. Casi Esq. Pirul. Col. Santa Cruz Acatlan. Cp. 53240,Supermercado / Tienda de Autoservicio,32,19.48841,-99.24644
+1083,Wal-mart Express,Walmart Express Sucursal Unidad Acoxpa,Calzada Acoxpa No. 438. Esq. Av. de Guadalupe. Col. Ex Hacienda de Coapa. Cp. 14300,Supermercado / Tienda de Autoservicio,16,19.29749,-99.13692
+1084,Wal-mart Express,Walmart Express Sucursal Unidad Av. Toluca,Toluca 511. Entre Privada de los Angeles y Cerrada de Seminario. Col. Olivar de los Padres. Cp. 01780,Supermercado / Tienda de Autoservicio,19,19.338921,-99.218854
+1085,Wal-mart Express,Walmart Express Sucursal Unidad Revolucion,Revolucion 1151. Entre Juan Tinoco y Luis Alconedo. Col. Mixcoac. Cp. 03910,Supermercado / Tienda de Autoservicio,9,19.364826,-99.189127
+1086,Wal-mart Express,Walmart Express Sucursal Unidad Viveros,Calle 8 No. 1. Blvd. Manuel Avila Camacho y Viveros de la Hacienda. Col. Viveros del Valle. Cp. 54080,Supermercado / Tienda de Autoservicio,35,19.531579,-99.219979
+1087,Wal-mart Express,Walmart Express Sucursal Virreyes,Aguilar y Seijas 123. Esq. Acueducto Rio Hondo. Col. Molino del Rey. Cp. 11040,Supermercado / Tienda de Autoservicio,15,19.422081,-99.205675
+1088,Wal-mart Express,Walmart Express Sucursal del Valle,Heriberto Frias 1107. Esq. Ángel Urraza. Col. del Valle. Cp. 03100,Supermercado / Tienda de Autoservicio,9,19.381873,-99.162335
